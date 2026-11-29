@@ -1,0 +1,118 @@
+{
+  "slug": "2026-11-29-deepseekmath-v2-open-source-imo-gold",
+  "date": "2026-11-29",
+  "tags": ["ai", "open-source"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "AI Weekly — DeepSeek Ships Math-V2, First Open-Weight IMO Gold Model",
+      "url": "https://aiweekly.co/alerts/deepseek-ships-math-v2-first-open-weight-imo-gold-model"
+    },
+    {
+      "title": "AI Weekly — AI News Today, November 29, 2026",
+      "url": "https://aiweekly.co/ai-news-today"
+    },
+    {
+      "title": "CodeLabs Academy — DeepSeekMath-V2: Self-Verifiable Open-Source Math LLM",
+      "url": "https://codelabsacademy.com/en/news/deepseekmath-v2-open-source-math-llm-imo-gold/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "What free Olympic-level math AI changes for anyone building technical products",
+      "summary": "DeepSeek just released an open-source AI that solves elite competition math problems free for anyone to use, which means teams can now build products with frontier-level mathematical reasoning without paying a big company for access.",
+      "body": [
+        "On Thursday, DeepSeek released an AI that solved five of six problems from the 2025 International Mathematical Olympiad — one of the hardest math competitions in the world — at gold-medal level. It also scored 118 out of 120 on the Putnam Exam, where the best human competitors have never topped 90. The model is called DeepSeekMath-V2, it has 685 billion parameters — think of parameters as the knobs inside the AI that let it adjust how it thinks — and **it is free for any company to use, modify, and ship in a product** under the Apache 2.0 open-source license.",
+        "Until now, math at this level only came from paid, closed systems. If you wanted an AI that could reason through complex equations or verify proofs, you paid per token — a small charge for each chunk of text the AI reads or writes — to a big company and worked within their rules. DeepSeekMath-V2 changes that. Because it carries an open commercial license, **any team can now run this level of math reasoning on their own servers**, without sending data to a third party and without a bill that grows with every query.",
+        "Think about what this unlocks. A startup building financial modeling software can embed a math engine that checks its own work. An edtech company can offer students a tutor that walks through competition-level proofs step by step. The model is designed with a verifier that rates proof quality and a meta-verifier that catches the verifier's own mistakes — meaning **it is built to flag when it is not sure**, which most AI math tools still cannot do reliably.",
+        "The practical move is straightforward: if you are building anything that involves numbers, formulas, structured reasoning, or technical documents, put DeepSeekMath-V2 on your evaluation list. The weights are on Hugging Face and the code is on GitHub. One honest note: at 685 billion parameters, running it yourself needs serious computing power, so most teams will start with **a cloud inference provider rather than local hardware**. But that option now exists — and until this week, it did not."
+      ],
+      "keyFacts": [
+        { "value": "5 of 6", "label": "IMO 2025 problems solved at gold level" },
+        { "value": "118/120", "label": "Putnam 2024 score (best human ever: 90)" },
+        { "value": "685B", "label": "parameters (Mixture-of-Experts architecture)" },
+        { "value": "Apache 2.0", "label": "open-source license, free for commercial use" }
+      ]
+    },
+    "de": {
+      "title": "Was kostenlose KI auf Olympianiveau für alle bedeutet, die technische Produkte bauen",
+      "summary": "DeepSeek hat ein Open-Source-KI-Modell veröffentlicht, das olympische Mathematikaufgaben löst und kostenlos nutzbar ist — Teams können damit jetzt Produkte mit hochwertigem mathematischen Denkvermögen entwickeln, ohne dafür an ein großes Unternehmen zu zahlen.",
+      "body": [
+        "DeepSeek hat am Donnerstag ein KI-System veröffentlicht, das fünf von sechs Aufgaben der Internationalen Mathematikolympiade 2025 — einem der schwersten Mathematikwettbewerbe der Welt — auf Goldmedaillenniveau gelöst hat. Außerdem erreichte es 118 von 120 Punkten beim Putnam Exam, wo die besten menschlichen Teilnehmer nie mehr als 90 erzielt haben. Das Modell heißt DeepSeekMath-V2, hat 685 Milliarden Parameter — stell dir Parameter als die Einstellrädchen vor, mit denen die KI ihr Denken anpasst — und **ist für jedes Unternehmen kostenlos nutzbar und in Produkte einbaubar** unter der Apache-2.0-Open-Source-Lizenz.",
+        "Bis jetzt gab es Mathematik auf diesem Niveau nur über bezahlte, geschlossene Systeme. Wer eine KI wollte, die komplexe Gleichungen durchdenkt oder Beweise prüft, zahlte pro Token — eine kleine Gebühr für jeden Textbaustein, den die KI liest oder schreibt — an ein großes Unternehmen und arbeitete nach deren Regeln. DeepSeekMath-V2 ändert das. Da es eine offene kommerzielle Lizenz trägt, **kann jedes Team dieses Denkvermögen jetzt auf eigenen Servern betreiben**, ohne Daten an Dritte zu senden und ohne eine Rechnung, die mit jeder Abfrage wächst.",
+        "Denk daran, was das ermöglicht. Ein Startup, das Finanzsoftware baut, kann eine Rechenmaschine integrieren, die ihre eigene Arbeit prüft. Ein EdTech-Unternehmen kann Schülerinnen und Schülern einen Tutor anbieten, der Schritt für Schritt durch olympiataugliche Beweise führt. Das Modell ist bewusst mit einem Prüfer ausgestattet, der Beweisqualität bewertet, und einem Meta-Prüfer, der die Fehler des ersten Prüfers erkennt — was bedeutet, **es ist darauf ausgelegt zu signalisieren, wenn es sich nicht sicher ist**, was die meisten KI-Mathewerkzeuge noch immer nicht zuverlässig können.",
+        "Der praktische Schritt ist klar: Wenn du etwas baust, das Zahlen, Formeln, strukturiertes Schlussfolgern oder technische Dokumente beinhaltet, setze DeepSeekMath-V2 auf deine Prüfliste. Die Gewichte sind auf Hugging Face, der Code auf GitHub. Ein ehrlicher Hinweis: Mit 685 Milliarden Parametern braucht das Modell erhebliche Rechenleistung für den eigenen Betrieb, daher starten die meisten Teams mit **einem Cloud-Anbieter statt eigener lokaler Hardware**. Aber diese Option gibt es jetzt — und bis diese Woche gab es sie nicht."
+      ],
+      "keyFacts": [
+        { "value": "5 of 6", "label": "IMO-2025-Aufgaben auf Goldniveau gelöst" },
+        { "value": "118/120", "label": "Putnam-2024-Ergebnis (bestes Menschenergebnis: 90)" },
+        { "value": "685B", "label": "Parameter (Mixture-of-Experts-Architektur)" },
+        { "value": "Apache 2.0", "label": "Open-Source-Lizenz, kostenlos für kommerzielle Nutzung" }
+      ]
+    },
+    "nl": {
+      "title": "Wat gratis AI op olympisch wiskundeniveau verandert voor iedereen die technische producten bouwt",
+      "summary": "DeepSeek heeft een open-source AI gepubliceerd die olympische wiskundeproblemen oplost en gratis te gebruiken is — teams kunnen nu producten bouwen met geavanceerd wiskundig redeneren zonder hiervoor te betalen aan een groot bedrijf.",
+      "body": [
+        "DeepSeek heeft donderdag een AI gepubliceerd die vijf van de zes opgaven van de Internationale Wiskunde Olympiade 2025 — een van de zwaarste wiskundewedstrijden ter wereld — op goudmedailleniveau heeft opgelost. Het model scoorde ook 118 van de 120 punten op het Putnam Exam, waar de beste menselijke deelnemers nooit meer dan 90 haalden. Het model heet DeepSeekMath-V2, heeft 685 miljard parameters — parameters zijn als de knoppen waarmee de AI zijn denken bijstelt — en **is voor elk bedrijf gratis te gebruiken, aan te passen en in producten te verwerken** onder de Apache 2.0 open-source licentie.",
+        "Tot nu toe was wiskunde op dit niveau alleen beschikbaar via betaalde, gesloten systemen. Als je een AI wilde die complexe vergelijkingen kon doordenken of bewijzen kon controleren, betaalde je per token — een kleine vergoeding voor elk stukje tekst dat de AI leest of schrijft — aan een groot bedrijf en werkte je binnen hun regels. DeepSeekMath-V2 verandert dat. Omdat het een open commerciële licentie heeft, **kan elk team dit redeneervernogen nu op eigen servers draaien**, zonder data naar derden te sturen en zonder een rekening die met elke zoekopdracht groeit.",
+        "Bedenk wat dit mogelijk maakt. Een startup die software voor financiële modellering bouwt, kan een rekenengine integreren die zijn eigen werk controleert. Een edtech-bedrijf kan studenten een tutor aanbieden die stap voor stap olympiadewaardige bewijzen doorloopt. Het model is bewust ontworpen met een verificator die bewijskwaliteit beoordeelt en een meta-verificator die de fouten van de verificator opspoort — wat betekent **het is gebouwd om te melden wanneer het niet zeker is**, iets waar de meeste AI-wiskundetools nog steeds niet betrouwbaar in zijn.",
+        "De praktische stap is eenvoudig: als je iets bouwt met getallen, formules, gestructureerd redeneren of technische documenten, zet DeepSeekMath-V2 dan op je evaluatielijst. De gewichten staan op Hugging Face en de code op GitHub. Eerlijke kanttekening: met 685 miljard parameters heeft het model serieuze rekenkracht nodig om zelf te draaien, dus de meeste teams beginnen met **een cloudprovider in plaats van lokale hardware**. Maar die keuze bestaat nu — en tot deze week was dat niet zo."
+      ],
+      "keyFacts": [
+        { "value": "5 of 6", "label": "IMO 2025 opgaven opgelost op goudmedailleniveau" },
+        { "value": "118/120", "label": "Putnam 2024 score (beste mens ooit: 90)" },
+        { "value": "685B", "label": "parameters (Mixture-of-Experts architectuur)" },
+        { "value": "Apache 2.0", "label": "open-source licentie, gratis voor commercieel gebruik" }
+      ]
+    },
+    "es": {
+      "title": "Qué cambia la IA matemática olímpica gratuita para quienes construyen productos técnicos",
+      "summary": "DeepSeek acaba de publicar una IA de código abierto que resuelve problemas matemáticos de competición de élite de forma gratuita, lo que significa que cualquier equipo puede ahora construir productos con razonamiento matemático de primer nivel sin pagar a una gran empresa.",
+      "body": [
+        "El jueves, DeepSeek publicó una IA capaz de resolver cinco de los seis problemas de la Olimpiada Internacional de Matemáticas 2025 — una de las competencias matemáticas más exigentes del mundo — a nivel de medalla de oro. También obtuvo 118 de 120 puntos en el Putnam Exam, donde los mejores participantes humanos nunca han superado los 90. El modelo se llama DeepSeekMath-V2, tiene 685.000 millones de parámetros — piensa en los parámetros como las perillas con las que la IA ajusta su forma de pensar — y **cualquier empresa puede usarlo, modificarlo e incluirlo en sus productos de forma gratuita** bajo la licencia de código abierto Apache 2.0.",
+        "Hasta ahora, las matemáticas a este nivel solo estaban disponibles a través de sistemas de pago cerrados. Si querías una IA que pudiera razonar sobre ecuaciones complejas o verificar demostraciones, pagabas por token — un pequeño cargo por cada fragmento de texto que la IA lee o escribe — a una gran empresa y trabajabas con sus reglas. DeepSeekMath-V2 cambia eso. Como tiene una licencia comercial abierta, **cualquier equipo puede ahora ejecutar este nivel de razonamiento en sus propios servidores**, sin enviar datos a terceros y sin una factura que crece con cada consulta.",
+        "Piensa en lo que esto permite. Una startup que desarrolla software de modelado financiero puede integrar un motor matemático que verifica su propio trabajo. Una empresa de edtech puede ofrecer a sus estudiantes un tutor que explica paso a paso demostraciones de nivel olímpico. El modelo está diseñado con un verificador que evalúa la calidad de las demostraciones y un meta-verificador que detecta los errores del primero — lo que significa **está diseñado para avisar cuando no está seguro**, algo que la mayoría de las herramientas matemáticas de IA aún no hacen bien.",
+        "El paso práctico es sencillo: si estás construyendo algo con números, fórmulas, razonamiento estructurado o documentos técnicos, agrega DeepSeekMath-V2 a tu lista de evaluación. Los pesos están en Hugging Face y el código en GitHub. Una nota honesta: con 685.000 millones de parámetros, ejecutarlo por tu cuenta requiere una potencia de cómputo considerable, así que la mayoría de los equipos comenzarán con **un proveedor en la nube en lugar de hardware local**. Pero esa opción ya existe — y hasta esta semana no existía."
+      ],
+      "keyFacts": [
+        { "value": "5 of 6", "label": "problemas del IMO 2025 resueltos a nivel de medalla de oro" },
+        { "value": "118/120", "label": "puntuación en Putnam 2024 (mejor humano: 90)" },
+        { "value": "685B", "label": "parámetros (arquitectura Mixture-of-Experts)" },
+        { "value": "Apache 2.0", "label": "licencia de código abierto, gratuita para uso comercial" }
+      ]
+    },
+    "fr": {
+      "title": "Ce que change une IA mathématique de niveau olympique gratuite pour ceux qui construisent des produits techniques",
+      "summary": "DeepSeek vient de publier une IA open source qui résout des problèmes mathématiques de compétition d'élite gratuitement, ce qui signifie que n'importe quelle équipe peut désormais créer des produits avec un raisonnement mathématique de pointe sans payer un grand groupe.",
+      "body": [
+        "Jeudi, DeepSeek a publié une IA capable de résoudre cinq des six problèmes de l'Olympiade Internationale de Mathématiques 2025 — l'une des compétitions mathématiques les plus difficiles au monde — au niveau de la médaille d'or. Elle a également obtenu 118 sur 120 au Putnam Exam, où les meilleurs participants humains n'ont jamais dépassé 90 points. Ce modèle s'appelle DeepSeekMath-V2, comporte 685 milliards de paramètres — les paramètres sont comme les réglages qui permettent à l'IA d'ajuster sa façon de raisonner — et **toute entreprise peut l'utiliser, le modifier et l'intégrer dans ses produits gratuitement** sous la licence open source Apache 2.0.",
+        "Jusqu'ici, les mathématiques à ce niveau n'étaient disponibles que via des systèmes payants et fermés. Si vous vouliez une IA capable de raisonner sur des équations complexes ou de vérifier des preuves, vous payiez par token — une petite somme pour chaque bout de texte que l'IA lit ou écrit — à une grande entreprise, selon leurs règles. DeepSeekMath-V2 change cela. Grâce à sa licence open source commerciale, **n'importe quelle équipe peut désormais faire tourner ce niveau de raisonnement sur ses propres serveurs**, sans envoyer de données à un tiers et sans une facture qui grossit à chaque requête.",
+        "Pensez à ce que cela ouvre. Une startup qui développe des logiciels de modélisation financière peut intégrer un moteur mathématique qui vérifie son propre travail. Une entreprise d'edtech peut proposer aux étudiants un tuteur qui démontre des preuves de niveau olympique étape par étape. Le modèle est délibérément conçu avec un vérificateur qui évalue la qualité des preuves et un méta-vérificateur qui détecte les erreurs du premier — ce qui signifie **il est conçu pour signaler quand il n'est pas sûr**, ce que la plupart des outils IA en mathématiques ne savent toujours pas faire de manière fiable.",
+        "Le geste pratique est simple : si vous construisez quelque chose impliquant des chiffres, des formules, du raisonnement structuré ou des documents techniques, ajoutez DeepSeekMath-V2 à votre liste d'évaluation. Les poids sont sur Hugging Face et le code sur GitHub. Un avertissement honnête : avec 685 milliards de paramètres, le faire tourner soi-même demande une puissance de calcul sérieuse, donc la plupart des équipes commenceront avec **un fournisseur cloud plutôt que du matériel local**. Mais cette option existe désormais — et jusqu'à cette semaine, ce n'était pas le cas."
+      ],
+      "keyFacts": [
+        { "value": "5 of 6", "label": "problèmes de l'OIM 2025 résolus au niveau médaille d'or" },
+        { "value": "118/120", "label": "score au Putnam 2024 (meilleur humain : 90)" },
+        { "value": "685B", "label": "paramètres (architecture Mixture-of-Experts)" },
+        { "value": "Apache 2.0", "label": "licence open source, gratuite pour usage commercial" }
+      ]
+    },
+    "ar": {
+      "title": "ما الذي يغيّره ذكاء اصطناعي رياضي مجاني على مستوى الأولمبياد لكل من يبني منتجات تقنية",
+      "summary": "أطلقت DeepSeek للتو ذكاءً اصطناعياً مفتوح المصدر يحل مسائل رياضية على مستوى المنافسات النخبوية مجاناً، مما يعني أن أي فريق يستطيع الآن بناء منتجات بقدرات استدلال رياضي متقدم دون الدفع لشركة كبرى.",
+      "body": [
+        "في يوم الخميس، أطلقت شركة DeepSeek نموذجاً للذكاء الاصطناعي تمكّن من حل خمس من أصل ست مسائل في أولمبياد الرياضيات الدولي لعام 2025 — أحد أصعب مسابقات الرياضيات في العالم — بمستوى الميدالية الذهبية. كما سجّل النموذج 118 من أصل 120 درجة في امتحان Putnam، حيث لم يتجاوز أفضل المتسابقين البشريين 90 درجة قط. يُعرف هذا النموذج بـ DeepSeekMath-V2، ويحتوي على 685 مليار معامل — فكّر في المعاملات كضوابط ضبط تُمكّن الذكاء الاصطناعي من تعديل طريقة تفكيره — و**يمكن لأي شركة استخدامه وتعديله وتضمينه في منتجاتها مجاناً** بموجب رخصة المصدر المفتوح Apache 2.0.",
+        "حتى الآن، لم تكن الرياضيات بهذا المستوى متاحة إلا عبر أنظمة مدفوعة ومغلقة. إن أردت ذكاءً اصطناعياً قادراً على التعامل مع معادلات معقدة أو التحقق من البراهين، كنت تدفع رسوماً لكل «رمز» — وحدة صغيرة من النص يقرأها النموذج أو يكتبها — لشركة كبرى وفق شروطها. يُغيّر DeepSeekMath-V2 هذا الواقع. بفضل رخصته التجارية مفتوحة المصدر، **يستطيع أي فريق الآن تشغيل هذا المستوى من الاستدلال الرياضي على خوادمه الخاصة**، دون إرسال البيانات لطرف ثالث ودون فاتورة تتراكم مع كل استعلام.",
+        "فكّر فيما يفتحه ذلك من إمكانات. يمكن لشركة ناشئة تبني برامج نمذجة مالية أن تدمج محركاً رياضياً يتحقق من عمله بنفسه. ويمكن لشركة تعليم إلكتروني أن تقدّم للطلاب مرشداً يشرح البراهين على مستوى الأولمبياد خطوة بخطوة. صُمّم النموذج خصيصاً بمدقّق يقيّم جودة البراهين ومدقّق فوقي يرصد أخطاء المدقق الأول — مما يعني **أنه مصمّم للتنبيه حين يكون غير متأكد**، وهو ما تعجز عنه معظم أدوات الذكاء الاصطناعي الرياضية حتى اليوم.",
+        "الخطوة العملية بسيطة: إن كنت تبني أي منتج يتضمن أرقاماً أو معادلات أو استدلالاً منظماً أو وثائق تقنية، أضف DeepSeekMath-V2 إلى قائمة تقييمك. الأوزان متاحة على Hugging Face والكود على GitHub. تحذير صادق واحد: بـ685 مليار معامل، يتطلب تشغيله بنفسك قدرة حوسبة ضخمة، لذا ستبدأ معظم الفرق **بمزوّد سحابي بدلاً من تجهيز خوادم محلية**. لكن هذا الخيار بات متاحاً الآن — وحتى هذا الأسبوع لم يكن كذلك."
+      ],
+      "keyFacts": [
+        { "value": "5 of 6", "label": "مسائل أولمبياد 2025 حُلّت بمستوى الذهب" },
+        { "value": "118/120", "label": "نتيجة Putnam 2024 (أفضل إنسان: 90)" },
+        { "value": "685B", "label": "معاملات النموذج (بنية خليط الخبراء)" },
+        { "value": "Apache 2.0", "label": "رخصة مفتوحة المصدر، مجانية للاستخدام التجاري" }
+      ]
+    }
+  }
+}
