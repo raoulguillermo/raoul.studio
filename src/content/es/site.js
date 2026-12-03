@@ -1,7 +1,7 @@
 // Estructura del sitio: cabecera, menú a página completa, riel de pósteres, pie.
 
 export const header = {
-  wordmark: 'studio raoul',
+  wordmark: 'raoul.studio',
   tagline: 'software innovation, architecture & development',
   wordmarkHref: '/',
   ctaLabel: 'contacto',

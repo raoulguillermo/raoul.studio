@@ -1,7 +1,7 @@
 // Seitenrahmen (Deutsch): Header, Vollbild-Menü, Poster-Rail, Footer.
 
 export const header = {
-  wordmark: 'studio raoul',
+  wordmark: 'raoul.studio',
   tagline: 'software innovation, architecture & development',
   wordmarkHref: '/',
   ctaLabel: 'kontakt',
