@@ -1,0 +1,120 @@
+{
+  "slug": "2026-12-03-gemini-4-live-proactive-video",
+  "date": "2026-12-03",
+  "tags": ["ai", "voice"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "Google Blog — Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "XDA Developers — Google says its new Gemini 4 Live responds to voice queries over 3x faster",
+      "url": "https://www.xda-developers.com/google-says-new-gemini-4-live-responds-to-voice-queries-over-3x-faster/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "An AI that watches before you ask",
+      "summary": "Google's Gemini 4 Live now watches a live camera and speaks up without being asked, opening a genuinely new way to build AI products.",
+      "body": [
+        "On December 2, Google launched Gemini 4 Live, a voice AI that responds in 0.39 seconds — more than three times faster than its predecessor. That is fast enough to feel like a real conversation. But the speed is not the most important part. The bigger change is a new feature called proactive video: **the AI speaks up on its own**, without you asking anything.",
+        "Until now, every AI assistant worked the same way — you ask, it answers. Proactive video breaks that rule. Point a camera at something — a document, a room, a production line — and the AI will tell you what it notices as things change, **without waiting for a prompt**. Google is already testing this with Aira, an app that helps blind and low-vision users navigate the world, where the assistant calls out new details in a live scene automatically.",
+        "Google also launched Gemini 4 Live Translate on the same day. It works in more than 70 languages and **starts translating in under two seconds** — about half the previous wait. It runs in Google Meet and Google Translate on Android and iOS today. For any team working across languages, that is a real, usable upgrade right now.",
+        "Both models are available in Google AI Studio and the Gemini Live API — the developer tools where builders connect these features to their own products. The proactive video capability opens up **an entirely new kind of product**: one where the AI monitors and reacts, rather than waits. Think live visual checks in a warehouse, an assistant that notices you are stuck before you say anything, or accessibility tools that run without ever needing a user to ask.",
+        "If you build with voice or vision AI, the speed improvements alone are worth testing. But the bigger shift is about how interactions work. When the AI can initiate based on what it sees, you can design products where the AI starts the conversation. **Watch, not just listen** — that is the new capability, and it is a genuinely different idea."
+      ],
+      "keyFacts": [
+        { "value": "0.39 s", "label": "time to first voice response" },
+        { "value": "3×", "label": "speed improvement over previous version" },
+        { "value": "70+", "label": "languages for live translation" },
+        { "value": "Dec 10", "label": "intelligent eyewear launch date" }
+      ]
+    },
+    "de": {
+      "title": "Eine KI, die schaut, bevor du fragst",
+      "summary": "Googles Gemini 4 Live beobachtet jetzt eine Live-Kamera und spricht von sich aus — das eröffnet eine wirklich neue Art, KI-Produkte zu bauen.",
+      "body": [
+        "Am 2. Dezember hat Google Gemini 4 Live vorgestellt — ein Sprach-KI-Modell, das in 0,39 Sekunden antwortet, mehr als dreimal so schnell wie sein Vorgänger. Das ist schnell genug, um sich wie ein echtes Gespräch anzufühlen. Aber die Geschwindigkeit ist nicht das Wichtigste. Die größere Neuerung ist eine Funktion namens Proaktives Video: **die KI spricht von sich aus**, ohne dass du etwas fragen musst.",
+        "Bislang funktionierten alle KI-Assistenten gleich: du fragst, sie antwortet. Proaktives Video bricht diese Regel. Richte eine Kamera auf etwas — ein Dokument, einen Raum, eine Produktionslinie — und die KI teilt dir mit, was sie bemerkt, wenn sich etwas verändert, **ohne auf eine Anfrage zu warten**. Google testet das bereits mit Aira, einer App für blinde und sehbehinderte Menschen, bei der der Assistent automatisch neue Details in einer Live-Szene ansagt.",
+        "Am selben Tag hat Google auch Gemini 4 Live Translate veröffentlicht. Es unterstützt mehr als 70 Sprachen und **beginnt die Übersetzung in unter zwei Sekunden** — etwa halb so lang wie zuvor. Es läuft heute in Google Meet und Google Translate auf Android und iOS. Für jedes Team, das sprachübergreifend arbeitet, ist das ein praktisches Upgrade — sofort nutzbar.",
+        "Beide Modelle sind ab sofort in Google AI Studio und der Gemini Live API verfügbar — die Entwicklerwerkzeuge, mit denen Teams diese Funktionen in eigene Produkte integrieren. Die Proaktives-Video-Funktion eröffnet **eine völlig neue Art von Produkt**: eines, bei dem die KI überwacht und reagiert, anstatt zu warten. Denke an visuelle Live-Kontrollen im Lager, einen Assistenten, der bemerkt, dass du nicht weiterkommst, bevor du etwas sagst, oder Barrierefreiheits-Tools, die laufen, ohne dass ein Nutzer jemals fragen muss.",
+        "Wenn du mit Sprach- oder Bild-KI entwickelst, sind die Geschwindigkeitsverbesserungen allein schon einen Test wert. Aber die größere Veränderung betrifft die Art, wie Interaktionen funktionieren. Wenn die KI auf Basis dessen, was sie sieht, selbst die Initiative ergreifen kann, kannst du Produkte bauen, bei denen die KI das Gespräch beginnt. **Schauen, nicht nur zuhören** — das ist die neue Fähigkeit, und sie ist wirklich anders."
+      ],
+      "keyFacts": [
+        { "value": "0.39 s", "label": "Zeit bis zur ersten Sprachantwort" },
+        { "value": "3×", "label": "schneller als die Vorgängerversion" },
+        { "value": "70+", "label": "Sprachen für Live-Übersetzung" },
+        { "value": "Dec 10", "label": "Start der smarten Brille" }
+      ]
+    },
+    "nl": {
+      "title": "Een AI die kijkt vóór je vraagt",
+      "summary": "Googles Gemini 4 Live observeert nu een live camera en spreekt uit zichzelf — dat opent een nieuw soort AI-product.",
+      "body": [
+        "Op 2 december lanceerde Google Gemini 4 Live, een spraak-AI die reageert in 0,39 seconden — meer dan drie keer sneller dan zijn voorganger. Dat is snel genoeg om als een echt gesprek te voelen. Maar de snelheid is niet het belangrijkste. De grotere verandering is een nieuwe functie genaamd proactieve video: **de AI spreekt uit zichzelf**, zonder dat je iets hoeft te vragen.",
+        "Tot nu toe werkten alle AI-assistenten hetzelfde: jij vraagt, het antwoordt. Proactieve video doorbreekt die regel. Richt een camera op iets — een document, een ruimte, een productielijn — en de AI vertelt je wat het opmerkt als er iets verandert, **zonder op een vraag te wachten**. Google test dit al met Aira, een app die blinde en slechtziende gebruikers helpt, waarbij de assistent automatisch nieuwe details in een live beeld benoemt.",
+        "Google lanceerde op dezelfde dag ook Gemini 4 Live Translate. Het werkt in meer dan 70 talen en **begint te vertalen in minder dan twee seconden** — ongeveer de helft van de vorige wachttijd. Het draait vandaag in Google Meet en Google Translate op Android en iOS. Voor elk team dat over talen heen werkt, is dat een echte, bruikbare verbetering nu.",
+        "Beide modellen zijn vandaag beschikbaar in Google AI Studio en de Gemini Live API — de ontwikkelaarstools waarmee bouwers deze functies in hun eigen producten verwerken. De proactieve videofunctie opent **een heel nieuw type product**: één waarbij de AI monitort en reageert, in plaats van wacht. Denk aan live visuele controles in een magazijn, een assistent die merkt dat je vastloopt voordat je iets zegt, of toegankelijkheidstools die draaien zonder dat een gebruiker ooit hoeft te vragen.",
+        "Als je bouwt met spraak- of beeld-AI, zijn de snelheidsverbeteringen alleen al het testen waard. Maar de grotere verschuiving gaat over hoe interacties werken. Als de AI kan initiëren op basis van wat het ziet, kun je producten ontwerpen waarbij de AI het gesprek begint. **Kijken, niet alleen luisteren** — dat is de nieuwe mogelijkheid, en het is een echt ander idee."
+      ],
+      "keyFacts": [
+        { "value": "0.39 s", "label": "tijd tot eerste spraakrespons" },
+        { "value": "3×", "label": "sneller dan de vorige versie" },
+        { "value": "70+", "label": "talen voor live-vertaling" },
+        { "value": "Dec 10", "label": "lanceringsdatum slimme bril" }
+      ]
+    },
+    "es": {
+      "title": "Una IA que observa antes de que preguntes",
+      "summary": "El nuevo Gemini 4 Live de Google observa una cámara en vivo y habla por sí solo — eso cambia lo que se puede construir con IA.",
+      "body": [
+        "El 2 de diciembre, Google lanzó Gemini 4 Live, una IA de voz que responde en 0,39 segundos — más de tres veces más rápido que su predecesora. Eso es suficientemente rápido para sentirse como una conversación real. Pero la velocidad no es lo más importante. El cambio mayor es una nueva función llamada video proactivo: **la IA habla por sí sola**, sin que tú preguntes nada.",
+        "Hasta ahora, todos los asistentes de IA funcionaban igual: tú preguntas, ellos responden. El video proactivo rompe esa regla. Apunta una cámara a algo — un documento, una habitación, una línea de producción — y la IA te dirá lo que nota cuando algo cambia, **sin esperar una instrucción**. Google ya está probando esto con Aira, una app que ayuda a personas ciegas o con baja visión, donde el asistente anuncia automáticamente nuevos detalles en una escena en vivo.",
+        "Google también lanzó Gemini 4 Live Translate el mismo día. Funciona en más de 70 idiomas y **empieza a traducir en menos de dos segundos** — aproximadamente la mitad del tiempo anterior. Ya está disponible en Google Meet y Google Translate en Android e iOS. Para cualquier equipo que trabaje entre idiomas, es una mejora real y usable ahora mismo.",
+        "Ambos modelos están disponibles hoy en Google AI Studio y la Gemini Live API — las herramientas para desarrolladores donde los equipos integran estas capacidades en sus propios productos. La función de video proactivo abre **un tipo de producto completamente nuevo**: uno donde la IA monitorea y reacciona, en lugar de esperar. Piensa en controles visuales en tiempo real en un almacén, un asistente que nota que estás atascado antes de que digas nada, o herramientas de accesibilidad que funcionan sin que el usuario tenga que pedir nada.",
+        "Si construyes con IA de voz o visión, las mejoras de velocidad ya valen la pena de probar. Pero el cambio mayor tiene que ver con cómo funcionan las interacciones. Cuando la IA puede actuar según lo que ve, puedes diseñar productos donde la IA empiece la conversación. **Ver, no solo escuchar** — esa es la nueva capacidad, y es una idea genuinamente diferente."
+      ],
+      "keyFacts": [
+        { "value": "0.39 s", "label": "tiempo hasta la primera respuesta de voz" },
+        { "value": "3×", "label": "más rápido que la versión anterior" },
+        { "value": "70+", "label": "idiomas para traducción en vivo" },
+        { "value": "Dec 10", "label": "lanzamiento de las gafas inteligentes" }
+      ]
+    },
+    "fr": {
+      "title": "Une IA qui observe avant qu'on lui demande",
+      "summary": "Le nouveau Gemini 4 Live de Google observe une caméra en direct et prend la parole sans qu'on lui demande — ce qui ouvre un nouveau type de produit IA.",
+      "body": [
+        "Le 2 décembre, Google a lancé Gemini 4 Live, un modèle d'IA vocale qui répond en 0,39 seconde — plus de trois fois plus vite que son prédécesseur. C'est assez rapide pour ressembler à une vraie conversation. Mais la vitesse n'est pas l'essentiel. Le changement le plus important est une nouvelle fonctionnalité appelée vidéo proactive : **l'IA prend la parole d'elle-même**, sans que vous ayez à demander quoi que ce soit.",
+        "Jusqu'ici, tous les assistants IA fonctionnaient de la même façon : vous posez une question, il répond. La vidéo proactive brise cette règle. Pointez une caméra sur quelque chose — un document, une pièce, une chaîne de production — et l'IA vous dit ce qu'elle remarque au fur et à mesure que les choses changent, **sans attendre de sollicitation**. Google teste déjà cela avec Aira, une application qui aide les personnes aveugles ou malvoyantes, où l'assistant signale automatiquement les nouveaux détails dans une scène en direct.",
+        "Google a également lancé Gemini 4 Live Translate le même jour. Il fonctionne dans plus de 70 langues et **commence à traduire en moins de deux secondes** — environ deux fois plus vite qu'avant. Il est disponible aujourd'hui dans Google Meet et Google Translate sur Android et iOS. Pour toute équipe qui travaille dans plusieurs langues, c'est une amélioration concrète et utilisable dès maintenant.",
+        "Les deux modèles sont disponibles dès aujourd'hui dans Google AI Studio et la Gemini Live API — les outils pour développeurs permettant d'intégrer ces fonctionnalités dans ses propres produits. La vidéo proactive ouvre **un type de produit entièrement nouveau** : un produit où l'IA surveille et réagit, plutôt qu'elle n'attend. Pensez à des contrôles visuels en direct dans un entrepôt, un assistant qui détecte que vous êtes bloqué avant même que vous disiez quoi que ce soit, ou des outils d'accessibilité qui fonctionnent sans que l'utilisateur ait jamais besoin de demander.",
+        "Si vous développez avec de l'IA vocale ou visuelle, les gains de vitesse valent à eux seuls la peine d'être testés. Mais le changement le plus profond concerne la façon dont les interactions fonctionnent. Lorsque l'IA peut agir selon ce qu'elle voit, vous pouvez concevoir des produits où l'IA démarre la conversation. **Regarder, pas seulement écouter** — c'est la nouvelle capacité, et c'est une idée véritablement différente."
+      ],
+      "keyFacts": [
+        { "value": "0.39 s", "label": "délai avant la première réponse vocale" },
+        { "value": "3×", "label": "plus rapide que la version précédente" },
+        { "value": "70+", "label": "langues pour la traduction en direct" },
+        { "value": "Dec 10", "label": "lancement des lunettes connectées" }
+      ]
+    },
+    "ar": {
+      "title": "ذكاء اصطناعي يراقب قبل أن تسأله",
+      "summary": "نموذج Gemini 4 Live الجديد من جوجل يراقب كاميرا مباشرة ويتكلم دون أن تطلب منه — وهذا يفتح نوعاً جديداً كلياً من منتجات الذكاء الاصطناعي.",
+      "body": [
+        "في الثاني من ديسمبر، أطلقت جوجل Gemini 4 Live، نموذجاً للذكاء الاصطناعي الصوتي يستجيب في 0.39 ثانية — أسرع بأكثر من ثلاثة أضعاف من سابقه. هذا سريع بما يكفي ليبدو كمحادثة حقيقية. لكن السرعة ليست الجزء الأهم. التغيير الأكبر هو ميزة جديدة تُسمى الفيديو الاستباقي: **الذكاء الاصطناعي يتكلم من تلقاء نفسه**، دون أن تسأله أي شيء.",
+        "حتى الآن، كانت جميع مساعدات الذكاء الاصطناعي تعمل بنفس الطريقة — تسأل، فيجيب. الفيديو الاستباقي يكسر هذه القاعدة. وجّه كاميرا نحو شيء ما — مستند، غرفة، خط إنتاج — وسيخبرك الذكاء الاصطناعي بما يلاحظه حين تتغير الأشياء، **دون انتظار أي سؤال**. تختبر جوجل هذا بالفعل مع Aira، تطبيق يساعد المكفوفين وضعاف البصر، حيث يُعلن المساعد تلقائياً عن التفاصيل الجديدة في مشهد مباشر.",
+        "أطلقت جوجل أيضاً Gemini 4 Live Translate في نفس اليوم. يعمل في أكثر من 70 لغة و**يبدأ الترجمة في أقل من ثانيتين** — نحو نصف وقت الانتظار السابق. يعمل اليوم في Google Meet وGoogle Translate على أنظمة Android وiOS. لأي فريق يعمل عبر لغات متعددة، هذا تحسين حقيقي وقابل للاستخدام الآن.",
+        "كلا النموذجين متاحان اليوم في Google AI Studio وGemini Live API — أدوات المطورين التي تُستخدم لدمج هذه الإمكانيات في المنتجات الخاصة. تفتح ميزة الفيديو الاستباقي الباب أمام **نوع جديد كلياً من المنتجات**: منتج يراقب فيه الذكاء الاصطناعي ويتفاعل، بدلاً من الانتظار. فكّر في فحوصات بصرية مباشرة في مستودع، أو مساعد يلاحظ أنك عالق قبل أن تقول شيئاً، أو أدوات وصول تعمل دون أن يضطر المستخدم للسؤال.",
+        "إن كنت تبني باستخدام الذكاء الاصطناعي الصوتي أو البصري، فإن تحسينات السرعة وحدها تستحق الاختبار. لكن التحول الأكبر يتعلق بكيفية عمل التفاعلات. حين يستطيع الذكاء الاصطناعي أن يبادر بناءً على ما يراه، يمكنك تصميم منتجات يبدأ فيها الذكاء الاصطناعي المحادثة. **المراقبة، لا الاستماع فقط** — تلك هي الإمكانية الجديدة، وهي فكرة مختلفة حقاً."
+      ],
+      "keyFacts": [
+        { "value": "0.39 s", "label": "الوقت حتى أول استجابة صوتية" },
+        { "value": "3×", "label": "أسرع من الإصدار السابق" },
+        { "value": "70+", "label": "لغة للترجمة الحية" },
+        { "value": "Dec 10", "label": "تاريخ إطلاق النظارات الذكية" }
+      ]
+    }
+  }
+}
