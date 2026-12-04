@@ -1,0 +1,109 @@
+{
+  "slug": "2026-12-04-aws-greenlight-ai-agent-rules",
+  "date": "2026-12-04",
+  "tags": ["ai", "agents"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    { "title": "MLQ.ai — AWS launches Greenlight to check AI agents against business rules with math", "url": "https://mlq.ai/news/aws-launches-greenlight-to-check-ai-agents-against-business-rules-with-math/" },
+    { "title": "LavX News — AWS unveils Greenlight to constrain AI agents with automated reasoning", "url": "https://news.lavx.hu/article/aws-unveils-greenlight-to-constrain-ai-agents-with-automated-reasoning" },
+    { "title": "Amazon — AWS re:Invent 2026 AI news and launches", "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates" }
+  ],
+  "locales": {
+    "en": {
+      "title": "The rule your AI agent can't argue with",
+      "summary": "Amazon built a service that uses mathematical proof — not just instructions — to keep AI agents from breaking your business rules.",
+      "body": [
+        "When you build an AI agent, the obvious way to set rules is to write them in the prompt — never approve a refund over $500, don't touch production data. The problem is that prompts are just text, and reasoning models are good at finding exceptions. If a situation looks unusual enough, the agent can argue its way around the rule. **AI agents can rationalize their way past rules written in a prompt.** AWS Greenlight, launched this week at re:Invent, is a direct answer to that problem.",
+        "Greenlight works by moving the rules outside the agent entirely. You describe your rules in plain language. Greenlight converts them into mathematical policies using a new open-source language called Dogwood, then deploys them to a gateway that sits between the agent and every tool it calls. The agent never sees those policies and cannot change them. **Enforcement happens at the tool call**, not inside the model's reasoning — so there is nothing for the agent to argue with.",
+        "The key difference from regular testing is completeness. When you write test cases, you only cover the situations you thought to test. Greenlight uses mathematical proof — specifically a language called Lean — to check every possible sequence of actions the agent could take. It either proves a rule holds in every case, or it finds the exact sequence that would break it. This is the same kind of reasoning AWS already uses in IAM Access Analyzer, which checks that your cloud permissions don't accidentally open access you didn't intend. **A proof covers every case, not just the ones you thought to write.**",
+        "For teams running agents in production — processing refunds, handling customer requests, reviewing code — this changes two things. First, you can show compliance teams a formal proof that agents stayed within policy, not just logs they have to interpret themselves. Second, you can build more ambitious automations because you have a real safety boundary, not just a promise. Greenlight is currently in public preview and works as a plugin in Claude Code, Kiro, and Amazon's Codex. No pricing has been announced yet. **The harder the rule, the more a proof is worth** — a promise in a prompt is easy to make, and easy to break."
+      ],
+      "keyFacts": [
+        { "value": "300,000+", "label": "organizations running inference on Amazon Bedrock" },
+        { "value": "6,000+", "label": "agents and tools available in AWS Marketplace" },
+        { "value": "public preview", "label": "current availability, no pricing announced" },
+        { "value": "3", "label": "coding tools where Greenlight runs as a plugin" }
+      ]
+    },
+    "de": {
+      "title": "Die Regel, gegen die dein KI-Agent nicht argumentieren kann",
+      "summary": "Amazon hat einen Dienst gebaut, der mathematischen Beweis — nicht nur Anweisungen — nutzt, um KI-Agenten daran zu hindern, Geschäftsregeln zu brechen.",
+      "body": [
+        "Wenn du einen KI-Agenten baust, liegt es nahe, Regeln in den Prompt zu schreiben — keine Erstattung über 500 Dollar genehmigen, Produktionsdaten nicht anfassen. Das Problem: Prompts sind nur Text, und schlussfolgernde Modelle sind gut darin, Ausnahmen zu finden. Wirkt eine Situation ungewöhnlich genug, kann der Agent sich um die Regel herumargumentieren. **KI-Agenten können sich an Regeln im Prompt vorbeischlussfolgern.** AWS Greenlight, diese Woche auf dem re:Invent vorgestellt, ist die direkte Antwort darauf.",
+        "Greenlight funktioniert, indem es die Regeln ganz aus dem Agenten herausnimmt. Du beschreibst deine Regeln in normaler Sprache. Greenlight wandelt sie mithilfe einer neuen Open-Source-Sprache namens Dogwood in mathematische Richtlinien um und legt sie in einem Gateway ab, das zwischen dem Agenten und jedem Werkzeugaufruf sitzt. Der Agent sieht diese Richtlinien nie und kann sie nicht ändern. **Die Durchsetzung passiert beim Werkzeugaufruf**, nicht im Denken des Modells — es gibt also nichts, womit der Agent argumentieren könnte.",
+        "Der entscheidende Unterschied zu normalem Testen ist die Vollständigkeit. Wenn du Testfälle schreibst, deckst du nur Situationen ab, an die du gedacht hast. Greenlight nutzt mathematischen Beweis — konkret eine Sprache namens Lean — um jede mögliche Abfolge von Aktionen des Agenten zu prüfen. Es beweist entweder, dass eine Regel in jedem Fall gilt, oder findet die genaue Abfolge, die sie brechen würde. Das ist dieselbe Logik, die AWS im IAM Access Analyzer einsetzt, der prüft, ob Berechtigungen keinen ungewollten Zugriff ermöglichen. **Ein Beweis deckt jeden Fall ab, nicht nur die, an die du gedacht hast.**",
+        "Für Teams, die Agenten produktiv einsetzen — Erstattungen bearbeiten, Kundenanfragen beantworten, Code prüfen — ändert das zwei Dinge. Erstens kannst du Compliance-Teams einen formalen Beweis vorlegen, dass die Agenten die Richtlinien eingehalten haben, und nicht nur Logs, die jemand interpretieren muss. Zweitens kannst du ehrgeizigere Automatisierungen bauen, weil du eine echte Sicherheitsgrenze hast und kein bloßes Versprechen. Greenlight ist derzeit in der öffentlichen Vorschau und funktioniert als Plugin in Claude Code, Kiro und Amazons Codex. Kein Preis wurde bisher bekannt gegeben. **Je schwieriger die Regel, desto wertvoller der Beweis** — ein Versprechen im Prompt ist leicht gemacht und leicht gebrochen."
+      ],
+      "keyFacts": [
+        { "value": "300,000+", "label": "Organisationen nutzen Inferenz auf Amazon Bedrock" },
+        { "value": "6,000+", "label": "Agenten und Tools im AWS Marketplace" },
+        { "value": "Public Preview", "label": "aktuelle Verfügbarkeit, noch kein Preis" },
+        { "value": "3", "label": "Coding-Tools, in denen Greenlight als Plugin läuft" }
+      ]
+    },
+    "nl": {
+      "title": "De regel waar je AI-agent niet omheen kan redeneren",
+      "summary": "Amazon heeft een service gebouwd die wiskundig bewijs — niet alleen instructies — gebruikt om te voorkomen dat AI-agenten bedrijfsregels overtreden.",
+      "body": [
+        "Als je een AI-agent bouwt, is het verleidelijk om regels in de prompt te schrijven — keur nooit een terugbetaling boven $500 goed, raak de productiedata niet aan. Het probleem is dat prompts gewoon tekst zijn, en redenerende modellen zijn goed in het vinden van uitzonderingen. Als een situatie ongewoon genoeg lijkt, kan de agent zichzelf overtuigen dat de uitzondering geldt. **AI-agenten kunnen regels in een prompt omzeilen.** AWS Greenlight, deze week gelanceerd op re:Invent, is een direct antwoord op dat probleem.",
+        "Greenlight werkt door de regels volledig buiten de agent te plaatsen. Je beschrijft je regels in gewone taal. Greenlight zet ze om in wiskundige beleidsregels via een nieuwe open-source taal genaamd Dogwood, en zet ze in een gateway die tussen de agent en elke tool-aanroep zit. De agent ziet die beleidsregels nooit en kan ze niet wijzigen. **Handhaving gebeurt op het niveau van de tool-aanroep**, niet in het redeneerproces van het model — er is dus niets om tegenin te gaan.",
+        "Het sleutelsverschil met gewoon testen is volledigheid. Als je testgevallen schrijft, dek je alleen de situaties die je zelf hebt bedacht. Greenlight gebruikt wiskundig bewijs — specifiek een taal genaamd Lean — om elke mogelijke reeks acties die de agent kan nemen te controleren. Het bewijst ofwel dat een regel in elk geval geldt, of het vindt de exacte reeks die hem zou breken. Dit is hetzelfde soort redenering dat AWS al gebruikt in IAM Access Analyzer, dat controleert of cloudrechten niet per ongeluk ongewenste toegang openen. **Een bewijs dekt elk geval, niet alleen de gevallen die jij hebt bedacht.**",
+        "Voor teams die agents in productie draaien — terugbetalingen verwerken, klantvragen afhandelen, code reviewen — verandert dit twee dingen. Ten eerste kun je compliance-teams een formeel bewijs tonen dat agents binnen beleid zijn gebleven, niet alleen logboeken die ze zelf moeten interpreteren. Ten tweede kun je ambitieuzere automatiseringen bouwen omdat je een echte veiligheidsgrens hebt, geen belofte. Greenlight is nu in publieke preview en werkt als plugin in Claude Code, Kiro en Amazons Codex. Er is nog geen prijs bekendgemaakt. **Hoe moeilijker de regel, hoe meer een bewijs waard is** — een belofte in een prompt is makkelijk gemaakt en makkelijk gebroken."
+      ],
+      "keyFacts": [
+        { "value": "300,000+", "label": "organisaties die inferentie draaien op Amazon Bedrock" },
+        { "value": "6,000+", "label": "agents en tools in de AWS Marketplace" },
+        { "value": "public preview", "label": "huidige beschikbaarheid, nog geen prijs" },
+        { "value": "3", "label": "coding tools waar Greenlight als plugin werkt" }
+      ]
+    },
+    "es": {
+      "title": "La regla con la que tu agente de IA no puede discutir",
+      "summary": "Amazon construyó un servicio que usa demostración matemática — no solo instrucciones — para evitar que los agentes de IA rompan las reglas del negocio.",
+      "body": [
+        "Cuando construyes un agente de IA, lo más natural es escribir las reglas en el prompt — nunca apruebes un reembolso mayor de $500, no toques los datos de producción. El problema es que los prompts son solo texto, y los modelos que razonan son buenos encontrando excepciones. Si una situación parece lo bastante inusual, el agente puede argumentar que la excepción aplica. **Los agentes de IA pueden razonar alrededor de las reglas escritas en un prompt.** AWS Greenlight, lanzado esta semana en re:Invent, es una respuesta directa a ese problema.",
+        "Greenlight funciona moviendo las reglas completamente fuera del agente. Describes tus reglas en lenguaje normal. Greenlight las convierte en políticas matemáticas usando un nuevo lenguaje de código abierto llamado Dogwood, y las despliega en una pasarela que se sienta entre el agente y cada llamada de herramienta. El agente nunca ve esas políticas y no puede cambiarlas. **La aplicación ocurre en la llamada de herramienta**, no dentro del razonamiento del modelo — así que no hay nada con lo que el agente pueda discutir.",
+        "La diferencia clave respecto a las pruebas normales es la completitud. Cuando escribes casos de prueba, solo cubres las situaciones que se te ocurrieron. Greenlight usa demostración matemática — concretamente un lenguaje llamado Lean — para comprobar cada posible secuencia de acciones que el agente podría tomar. Demuestra que una regla se cumple en todos los casos, o encuentra la secuencia exacta que la rompería. Es el mismo tipo de razonamiento que AWS ya usa en IAM Access Analyzer, que verifica que los permisos de nube no abran accesos no deseados. **Una demostración cubre todos los casos, no solo los que pensaste en escribir.**",
+        "Para los equipos que ejecutan agentes en producción — procesando reembolsos, atendiendo solicitudes de clientes, revisando código — esto cambia dos cosas. Primero, puedes mostrar a los equipos de cumplimiento una demostración formal de que los agentes respetaron la política, no solo registros que tienen que interpretar. Segundo, puedes construir automatizaciones más ambiciosas porque tienes un límite de seguridad real, no solo una promesa. Greenlight está actualmente en vista previa pública y funciona como plugin en Claude Code, Kiro y Codex de Amazon. No se ha anunciado ningún precio todavía. **Cuanto más difícil sea la regla, más vale una demostración** — una promesa en un prompt es fácil de hacer y fácil de romper."
+      ],
+      "keyFacts": [
+        { "value": "300,000+", "label": "organizaciones ejecutando inferencia en Amazon Bedrock" },
+        { "value": "6,000+", "label": "agentes y herramientas en AWS Marketplace" },
+        { "value": "vista previa pública", "label": "disponibilidad actual, sin precio anunciado" },
+        { "value": "3", "label": "herramientas de código donde Greenlight funciona como plugin" }
+      ]
+    },
+    "fr": {
+      "title": "La règle que votre agent IA ne peut pas contester",
+      "summary": "Amazon a lancé un service qui utilise la preuve mathématique — et non de simples instructions — pour empêcher les agents IA de contourner les règles métier.",
+      "body": [
+        "Quand vous construisez un agent IA, le réflexe naturel est d'écrire les règles dans le prompt — n'approuve jamais un remboursement supérieur à 500 $, ne touche pas aux données de production. Le problème : les prompts ne sont que du texte, et les modèles de raisonnement sont habiles à trouver des exceptions. Si une situation semble suffisamment inhabituelle, l'agent peut se convaincre que l'exception s'applique. **Les agents IA peuvent contourner des règles écrites dans un prompt.** AWS Greenlight, lancé cette semaine à re:Invent, apporte une réponse directe à ce problème.",
+        "Greenlight fonctionne en déplaçant les règles entièrement hors de l'agent. Vous décrivez vos règles en langage courant. Greenlight les convertit en politiques mathématiques grâce à un nouveau langage open source appelé Dogwood, puis les déploie dans une passerelle qui s'interpose entre l'agent et chaque appel d'outil. L'agent ne voit jamais ces politiques et ne peut pas les modifier. **L'application des règles se fait au niveau de l'appel d'outil**, pas à l'intérieur du raisonnement du modèle — il n'y a donc rien que l'agent puisse contester.",
+        "La différence clé avec les tests ordinaires est la complétude. Quand vous écrivez des cas de test, vous ne couvrez que les situations auxquelles vous avez pensé. Greenlight utilise la preuve mathématique — plus précisément un langage appelé Lean — pour vérifier chaque séquence d'actions possible de l'agent. Il prouve soit que la règle tient dans tous les cas, soit il trouve la séquence exacte qui la briserait. C'est le même type de raisonnement qu'AWS utilise déjà dans IAM Access Analyzer, qui vérifie que vos permissions cloud n'ouvrent pas d'accès non voulu. **Une preuve couvre tous les cas, pas seulement ceux que vous avez pensé à écrire.**",
+        "Pour les équipes qui font tourner des agents en production — traitement des remboursements, gestion des demandes clients, révision de code — cela change deux choses. D'abord, vous pouvez présenter aux équipes de conformité une preuve formelle que les agents ont respecté les politiques, et non de simples journaux à interpréter. Ensuite, vous pouvez construire des automatisations plus ambitieuses parce que vous disposez d'une vraie barrière de sécurité, pas d'une promesse. Greenlight est actuellement en préversion publique et fonctionne comme plugin dans Claude Code, Kiro et Codex d'Amazon. Aucun tarif n'a encore été annoncé. **Plus la règle est difficile, plus une preuve a de valeur** — une promesse dans un prompt est facile à faire et facile à rompre."
+      ],
+      "keyFacts": [
+        { "value": "300,000+", "label": "organisations utilisant Amazon Bedrock pour l'inférence" },
+        { "value": "6,000+", "label": "agents et outils disponibles sur AWS Marketplace" },
+        { "value": "préversion publique", "label": "disponibilité actuelle, sans tarif annoncé" },
+        { "value": "3", "label": "outils de code où Greenlight fonctionne en plugin" }
+      ]
+    },
+    "ar": {
+      "title": "القاعدة التي لا يستطيع وكيل الذكاء الاصطناعي الجدال معها",
+      "summary": "بنت أمازون خدمةً تعتمد على الإثبات الرياضي — لا مجرد التعليمات — لمنع وكلاء الذكاء الاصطناعي من كسر قواعد الأعمال.",
+      "body": [
+        "حين تبني وكيل ذكاء اصطناعي، يبدو الأمر الطبيعي أن تكتب القواعد في الـ prompt — لا توافق على استرداد فوق 500 دولار، لا تلمس بيانات الإنتاج. المشكلة أن الـ prompt مجرد نص، والنماذج القادرة على الاستنتاج بارعة في إيجاد الاستثناءات. إذا بدا الموقف استثنائيًا بما يكفي، يمكن للوكيل أن يقنع نفسه بأن الاستثناء ينطبق. **يمكن لوكلاء الذكاء الاصطناعي التحايل على القواعد المكتوبة في الـ prompt.** AWS Greenlight، الذي أُطلق هذا الأسبوع في re:Invent، هو إجابة مباشرة على هذه المشكلة.",
+        "يعمل Greenlight بنقل القواعد إلى خارج الوكيل تمامًا. تصف قواعدك بلغة عادية. يحوّلها Greenlight إلى سياسات رياضية باستخدام لغة مفتوحة المصدر جديدة اسمها Dogwood، ثم ينشرها في بوابة تجلس بين الوكيل وكل استدعاء أداة. الوكيل لا يرى هذه السياسات أبدًا ولا يستطيع تغييرها. **يحدث التطبيق عند استدعاء الأداة**، لا داخل استنتاج النموذج — فلا شيء يمكن للوكيل الجدال فيه.",
+        "الفرق الجوهري عن الاختبار العادي هو الشمولية. حين تكتب حالات اختبار، لا تغطي سوى المواقف التي فكرت فيها. يستخدم Greenlight الإثبات الرياضي — تحديدًا لغة اسمها Lean — للتحقق من كل تسلسل ممكن من الأفعال التي قد يتخذها الوكيل. إما يُثبت أن القاعدة تصمد في كل الحالات، أو يجد التسلسل الذي سيكسرها. هذا هو نفس أسلوب الاستنتاج الذي تستخدمه AWS في IAM Access Analyzer، الذي يتحقق من أن الصلاحيات السحابية لا تفتح وصولًا غير مقصود. **الإثبات يغطي كل الحالات، لا تلك التي فكرت في كتابتها فحسب.**",
+        "بالنسبة للفرق التي تُشغّل وكلاء في الإنتاج — معالجة المبالغ المستردة، والرد على طلبات العملاء، ومراجعة الكود — يغير هذا شيئين. أولًا، يمكنك تقديم دليل رياضي لفرق الامتثال على أن الوكلاء التزموا بالسياسة، لا مجرد سجلات يجب تفسيرها. ثانيًا، يمكنك بناء أتمتة أكثر طموحًا لأن لديك حدًّا أمنيًا حقيقيًا، لا مجرد وعد. Greenlight متاح حاليًا في معاينة عامة ويعمل كإضافة في Claude Code وKiro وCodex من Amazon. لم يُعلَن عن أي تسعير بعد. **كلما كانت القاعدة أصعب، كان الإثبات أكثر قيمة** — الوعد في الـ prompt سهل الكتابة وسهل الكسر."
+      ],
+      "keyFacts": [
+        { "value": "300,000+", "label": "مؤسسة تُشغّل الاستنتاج على Amazon Bedrock" },
+        { "value": "6,000+", "label": "وكيل وأداة متاحة في AWS Marketplace" },
+        { "value": "معاينة عامة", "label": "التوافر الحالي، دون تسعير معلن" },
+        { "value": "3", "label": "أدوات برمجية يعمل فيها Greenlight إضافةً" }
+      ]
+    }
+  }
+}
