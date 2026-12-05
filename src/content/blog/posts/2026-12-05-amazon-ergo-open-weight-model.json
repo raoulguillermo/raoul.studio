@@ -1,0 +1,121 @@
+{
+  "slug": "2026-12-05-amazon-ergo-open-weight-model",
+  "date": "2026-12-05",
+  "tags": ["ai", "agents", "aws"],
+  "pillar": "ai-in-practice",
+  "image": {
+    "url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?w=1024",
+    "alt": "Abstract graphic representing data exhaust from AI cloud systems",
+    "credit": "TechCrunch"
+  },
+  "sources": [
+    { "title": "TechCrunch — Amazon releases its first open-weight model, Ergo, to protect enterprise 'exhaust'", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" },
+    { "title": "The Register — Amazon is back in the LLM race with open-weights Ergo", "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855" },
+    { "title": "The Next Web — Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model", "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium" },
+    { "title": "Interesting Engineering — Amazon's open-weight 1.1T Ergo model beats GPT-5.5 by 18% in coding", "url": "https://interestingengineering.com/ai-robotics/amazon-ergo-1-1-trillion-parameter-open-model" }
+  ],
+  "locales": {
+    "en": {
+      "title": "What Amazon's Free AI Model Means for Anyone Building Agents on AWS",
+      "summary": "Amazon released its first open AI model, Ergo, and it changes the cost and privacy math for teams building AI agents on the cloud.",
+      "body": [
+        "Amazon released its first open AI model on Monday. Ergo has 1.1 trillion total pieces — called parameters — that shape how it thinks. The clever part: **only 55 billion of those parameters switch on at a time**, saving computing power without losing quality. That is the same trick used by some of the world's fastest AI models today.",
+        "Until now, teams building AI agents on Amazon's cloud had to use models from other companies — Claude from Anthropic, GPT from OpenAI. That means your business data, the questions your users ask, the documents your agent reads, travels through someone else's system. With Ergo, **the data stays inside your own Amazon account**, full stop.",
+        "The price matters too. On Amazon's cloud service (called Bedrock), Ergo costs $1 for every million tokens — small chunks of text — fed in, and $3 per million out. That is **cheaper than most frontier models for the same kind of work**. A turbo mode runs at roughly 2,200 tokens per second on Amazon's Trainium3 chips, fast enough for real-time customer-facing tools.",
+        "The licence is worth reading. Anyone can download, fine-tune and use Ergo in a commercial product — rare for a model this size. **The only restriction targets Amazon's direct competitors**: companies earning more than $20 million a year from hosted AI models need a separate deal. That does not apply if you are building a product on top of AI, not reselling the model itself.",
+        "If you build AI agents on AWS — legal review, customer service, coding tools — test Ergo this week. Download the weights from Hugging Face or switch your Bedrock API call and **run a quick cost comparison against your current model**. The speed and the privacy story make it worth an afternoon."
+      ],
+      "keyFacts": [
+        { "value": "1.1T", "label": "total parameters in the model" },
+        { "value": "55B", "label": "parameters active per token" },
+        { "value": "$1", "label": "per million input tokens on Bedrock" },
+        { "value": "Dec 1, 2026", "label": "released at AWS re:Invent" }
+      ]
+    },
+    "de": {
+      "title": "Was Amazons kostenloses KI-Modell für alle bedeutet, die Agenten auf AWS bauen",
+      "summary": "Amazon hat sein erstes offenes KI-Modell, Ergo, veröffentlicht — und es verändert die Kosten- und Datenschutzrechnung für Teams, die KI-Agenten in der Cloud bauen.",
+      "body": [
+        "Amazon hat am Montag sein erstes offenes KI-Modell veröffentlicht. Ergo hat 1,1 Billionen sogenannte Parameter, die bestimmen, wie das Modell denkt. Der clevere Trick: **nur 55 Milliarden dieser Parameter sind gleichzeitig aktiv**, was Rechenleistung spart, ohne die Qualität zu mindern. Das ist dasselbe Verfahren, das einige der schnellsten KI-Modelle der Welt nutzen.",
+        "Bis jetzt mussten Teams, die auf Amazons Cloud KI-Agenten bauten, Modelle anderer Unternehmen verwenden — Claude von Anthropic, GPT von OpenAI. Das bedeutet, dass Ihre Geschäftsdaten, die Fragen Ihrer Nutzer, die Dokumente, die Ihr Agent liest, durch fremde Systeme laufen. Mit Ergo **bleiben die Daten in Ihrem eigenen Amazon-Konto** — Punkt.",
+        "Auch der Preis ist real. Bei Amazons Cloud-Service (Bedrock) kostet Ergo 1 Dollar pro Million Tokens — kleine Texteinheiten — in der Eingabe und 3 Dollar pro Million in der Ausgabe. Das ist **günstiger als die meisten Spitzenmodelle für dieselbe Art von Arbeit**. Ein Turbo-Modus läuft auf Amazons Trainium3-Chips mit rund 2.200 Tokens pro Sekunde — schnell genug für Echtzeit-Kundenwerkzeuge.",
+        "Das Lizenzmodell lohnt sich zu lesen. Jeder kann Ergo herunterladen, anpassen und in einem kommerziellen Produkt verwenden — das ist für ein Modell dieser Größe selten. **Die einzige Einschränkung richtet sich gegen Amazons direkte Konkurrenten**: Unternehmen, die mehr als 20 Millionen Dollar pro Jahr mit dem Betrieb gehosteter KI-Modelle verdienen, brauchen eine separate Vereinbarung. Das betrifft Sie nicht, wenn Sie ein Produkt auf Basis von KI bauen, statt das Modell selbst weiterzuverkaufen.",
+        "Wenn Sie auf AWS KI-Agenten bauen — für Rechtsrecherchen, Kundenservice oder Programmierwerkzeuge — testen Sie Ergo diese Woche. Laden Sie die Gewichte von Hugging Face herunter oder wechseln Sie Ihren Bedrock-API-Aufruf und **führen Sie einen schnellen Kostenvergleich mit Ihrem aktuellen Modell durch**. Allein Geschwindigkeit und Datenschutz sind einen Nachmittag wert."
+      ],
+      "keyFacts": [
+        { "value": "1.1T", "label": "Parameter insgesamt" },
+        { "value": "55B", "label": "aktive Parameter pro Token" },
+        { "value": "$1", "label": "pro Million Eingabe-Tokens auf Bedrock" },
+        { "value": "Dec 1, 2026", "label": "Veröffentlichung auf dem AWS re:Invent" }
+      ]
+    },
+    "nl": {
+      "title": "Wat Amazons gratis AI-model betekent voor iedereen die agents bouwt op AWS",
+      "summary": "Amazon lanceerde zijn eerste open AI-model, Ergo, en dat verandert de kosten- en privacycalculatie voor teams die AI-agents in de cloud bouwen.",
+      "body": [
+        "Amazon bracht maandag zijn eerste open AI-model uit. Ergo heeft 1,1 biljoen parameters — kleine bouwstenen die bepalen hoe het model denkt. Het slimme zit hier: **slechts 55 miljard van die parameters zijn tegelijk actief**, wat rekenkracht bespaart zonder kwaliteitsverlies. Dezelfde techniek gebruiken de snelste AI-modellen ter wereld.",
+        "Tot nu toe moesten teams die AI-agents bouwen op Amazon's cloud, modellen van andere bedrijven gebruiken — Claude van Anthropic, GPT van OpenAI. Dat betekent dat jouw bedrijfsdata, de vragen van je gebruikers, de documenten die je agent leest, door andermans systemen gaan. Met Ergo **blijft de data binnen je eigen Amazon-account**, punt.",
+        "De prijs telt ook mee. Op Amazons cloud-dienst (Bedrock) kost Ergo $1 per miljoen tokens — kleine stukjes tekst — aan invoer en $3 per miljoen aan uitvoer. Dat is **goedkoper dan de meeste toonaangevende modellen voor hetzelfde werk**. Een turbomodus draait op Amazons Trainium3-chips met zo'n 2.200 tokens per seconde, snel genoeg voor tools die klanten in real time bedienen.",
+        "De licentie is het lezen waard. Iedereen kan Ergo downloaden, finetunen en in een commercieel product gebruiken — zeldzaam voor een model van dit formaat. **De enige beperking richt zich op Amazons directe concurrenten**: bedrijven die meer dan $20 miljoen per jaar verdienen met het aanbieden van hosted AI-modellen, moeten een aparte deal sluiten. Dat geldt niet als je een product bouwt op basis van AI, niet het model zelf doorverkoopt.",
+        "Bouw je AI-agents op AWS — voor juridische controles, klantenservice of coderingstools — test Ergo dan deze week. Download de gewichten van Hugging Face of schakel je Bedrock API-aanroep over en **maak een snelle kostenvergelijking met je huidige model**. Alleen al de snelheid en de privacyvoordelen maken het een middag waard."
+      ],
+      "keyFacts": [
+        { "value": "1.1T", "label": "totaal aantal parameters" },
+        { "value": "55B", "label": "actieve parameters per token" },
+        { "value": "$1", "label": "per miljoen input-tokens op Bedrock" },
+        { "value": "Dec 1, 2026", "label": "gelanceerd op AWS re:Invent" }
+      ]
+    },
+    "es": {
+      "title": "Qué significa el modelo de IA gratuito de Amazon para quienes construyen agentes en AWS",
+      "summary": "Amazon lanzó su primer modelo de IA abierto, Ergo, y cambia la ecuación de costos y privacidad para los equipos que construyen agentes de IA en la nube.",
+      "body": [
+        "Amazon lanzó el lunes su primer modelo de IA abierto. Ergo tiene 1,1 billones de piezas llamadas parámetros que determinan cómo piensa. La parte inteligente: **solo 55 mil millones de esos parámetros se activan a la vez**, lo que ahorra potencia de cálculo sin perder calidad. Es el mismo truco que usan algunos de los modelos de IA más rápidos del mundo.",
+        "Hasta ahora, los equipos que construían agentes de IA en la nube de Amazon tenían que usar modelos de otras empresas — Claude de Anthropic, GPT de OpenAI. Eso significa que los datos de tu negocio, las preguntas de tus usuarios, los documentos que lee tu agente, pasan por sistemas ajenos. Con Ergo, **los datos se quedan dentro de tu propia cuenta de Amazon**, sin más.",
+        "El precio también importa. En el servicio en la nube de Amazon (llamado Bedrock), Ergo cuesta $1 por cada millón de tokens — pequeños fragmentos de texto — que entran, y $3 por cada millón que salen. Eso es **más barato que la mayoría de los modelos punteros para el mismo tipo de trabajo**. Un modo turbo corre a unos 2.200 tokens por segundo en los chips Trainium3 de Amazon, suficientemente rápido para herramientas de atención al cliente en tiempo real.",
+        "La licencia merece atención. Cualquiera puede descargar Ergo, ajustarlo y usarlo en un producto comercial — algo poco común para un modelo de este tamaño. **La única restricción apunta a los competidores directos de Amazon**: las empresas que ganan más de $20 millones al año ofreciendo modelos de IA alojados deben firmar un acuerdo aparte. Si estás construyendo un producto sobre IA, no revendiéndola, esto no te afecta.",
+        "Si construyes agentes de IA en AWS — para revisiones legales, atención al cliente o herramientas de programación — prueba Ergo esta semana. Descarga los pesos desde Hugging Face o cambia tu llamada a la API de Bedrock y **haz una comparación rápida de costos con tu modelo actual**. La velocidad y la privacidad justifican una tarde de pruebas."
+      ],
+      "keyFacts": [
+        { "value": "1.1T", "label": "parámetros totales del modelo" },
+        { "value": "55B", "label": "parámetros activos por token" },
+        { "value": "$1", "label": "por millón de tokens de entrada en Bedrock" },
+        { "value": "Dec 1, 2026", "label": "lanzado en AWS re:Invent" }
+      ]
+    },
+    "fr": {
+      "title": "Ce que le modèle d'IA gratuit d'Amazon change pour ceux qui construisent des agents sur AWS",
+      "summary": "Amazon a sorti son premier modèle d'IA ouvert, Ergo, et cela change le calcul des coûts et de la confidentialité pour les équipes qui construisent des agents IA dans le cloud.",
+      "body": [
+        "Amazon a publié lundi son premier modèle d'IA ouvert. Ergo compte 1 100 milliards de paramètres — de petites pièces qui déterminent comment il pense. L'astuce : **seulement 55 milliards de ces paramètres s'activent à la fois**, ce qui économise de la puissance de calcul sans perdre en qualité. C'est la même technique qu'utilisent certains des modèles d'IA les plus rapides au monde.",
+        "Jusqu'à présent, les équipes qui construisaient des agents IA sur le cloud d'Amazon devaient utiliser des modèles d'autres entreprises — Claude d'Anthropic, GPT d'OpenAI. Cela signifie que vos données professionnelles, les questions de vos utilisateurs, les documents que votre agent lit, transitent par des systèmes tiers. Avec Ergo, **les données restent dans votre propre compte Amazon**, tout simplement.",
+        "Le prix compte aussi. Sur le service cloud d'Amazon (appelé Bedrock), Ergo coûte 1 dollar par million de tokens — de petits fragments de texte — en entrée, et 3 dollars par million en sortie. C'est **moins cher que la plupart des modèles de pointe pour le même type de travail**. Un mode turbo tourne à environ 2 200 tokens par seconde sur les puces Trainium3 d'Amazon, assez rapide pour des outils clients en temps réel.",
+        "La licence mérite d'être lue. Tout le monde peut télécharger Ergo, l'affiner et l'utiliser dans un produit commercial — c'est rare pour un modèle de cette taille. **La seule restriction vise les concurrents directs d'Amazon** : les entreprises qui gagnent plus de 20 millions de dollars par an en hébergeant des modèles d'IA doivent conclure un accord séparé. Cela ne vous concerne pas si vous construisez un produit sur l'IA, et non si vous revendez le modèle lui-même.",
+        "Si vous construisez des agents IA sur AWS — pour de la revue juridique, du service client ou des outils de codage — testez Ergo cette semaine. Téléchargez les poids depuis Hugging Face ou changez votre appel API Bedrock et **faites une comparaison rapide des coûts avec votre modèle actuel**. La vitesse et la protection des données justifient à elles seules une après-midi d'essais."
+      ],
+      "keyFacts": [
+        { "value": "1.1T", "label": "paramètres au total" },
+        { "value": "55B", "label": "paramètres actifs par token" },
+        { "value": "$1", "label": "par million de tokens en entrée sur Bedrock" },
+        { "value": "Dec 1, 2026", "label": "lancé à AWS re:Invent" }
+      ]
+    },
+    "ar": {
+      "title": "ما الذي يعنيه نموذج الذكاء الاصطناعي المجاني من أمازون لمن يبني وكلاء على AWS",
+      "summary": "أطلقت أمازون أول نموذج ذكاء اصطناعي مفتوح لها، Ergo، وهو يغيّر حسابات التكلفة والخصوصية للفرق التي تبني وكلاء الذكاء الاصطناعي في السحابة.",
+      "body": [
+        "أطلقت أمازون يوم الاثنين أول نموذج ذكاء اصطناعي مفتوح لها. يحتوي Ergo على 1.1 تريليون وحدة تُسمى المعاملات، وهي التي تحدد طريقة تفكيره. الذكاء يكمن هنا: **55 مليار معامل فقط تعمل في آنٍ واحد**، مما يوفر طاقة الحوسبة دون فقدان الجودة. وهذه هي نفس الحيلة التي تستخدمها بعض أسرع نماذج الذكاء الاصطناعي في العالم.",
+        "حتى الآن، كانت الفرق التي تبني وكلاء الذكاء الاصطناعي على سحابة أمازون مضطرة لاستخدام نماذج شركات أخرى — Claude من Anthropic وGPT من OpenAI. هذا يعني أن بيانات عملك، وأسئلة مستخدميك، والمستندات التي يقرأها وكيلك، تمر جميعها عبر أنظمة خارجية. مع Ergo، **تبقى البيانات داخل حسابك في أمازون** فحسب.",
+        "السعر مهم أيضاً. على خدمة أمازون السحابية (Bedrock)، يكلّف Ergo دولاراً واحداً لكل مليون رمز — قطع صغيرة من النص — في المدخلات، وثلاثة دولارات لكل مليون في المخرجات. وهذا **أرخص من معظم النماذج المتطورة لنفس النوع من العمل**. يوفر وضع توربو ما يقارب 2200 رمز في الثانية على شرائح Trainium3 الخاصة بأمازون، بسرعة كافية لأدوات خدمة العملاء الفورية.",
+        "الترخيص يستحق القراءة. يمكن لأي شخص تنزيل Ergo وتعديله واستخدامه في منتج تجاري — وهذا نادر لنموذج بهذا الحجم. **القيد الوحيد يستهدف منافسي أمازون المباشرين**: الشركات التي تجني أكثر من 20 مليون دولار سنوياً من استضافة نماذج الذكاء الاصطناعي تحتاج إلى اتفاقية منفصلة. أما إذا كنت تبني منتجاً فوق الذكاء الاصطناعي لا تعيد بيع النموذج نفسه، فهذا لا يعنيك.",
+        "إن كنت تبني وكلاء الذكاء الاصطناعي على AWS — لأتمتة المراجعات القانونية، أو خدمة العملاء، أو أدوات البرمجة — فجرّب Ergo هذا الأسبوع. نزّل الأوزان من Hugging Face أو بدّل استدعاء Bedrock API و**أجرِ مقارنة سريعة بالتكلفة مع نموذجك الحالي**. السرعة وحماية البيانات وحدهما تستحقان بعض ساعات من الاختبار."
+      ],
+      "keyFacts": [
+        { "value": "1.1T", "label": "إجمالي المعاملات في النموذج" },
+        { "value": "55B", "label": "معاملات نشطة لكل رمز" },
+        { "value": "$1", "label": "لكل مليون رمز مُدخَل على Bedrock" },
+        { "value": "Dec 1, 2026", "label": "الإطلاق في مؤتمر AWS re:Invent" }
+      ]
+    }
+  }
+}
