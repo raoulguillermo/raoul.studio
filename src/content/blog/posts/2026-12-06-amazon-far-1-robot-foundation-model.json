@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-06-amazon-far-1-robot-foundation-model",
+  "date": "2026-12-06",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "Amazon FAR — FAR-1: a robotics-native omni model",
+      "url": "https://far.amazon/blog/far-1-base/"
+    },
+    {
+      "title": "AI Insider — Amazon Introduces FAR-1 Robotics AI Model Already Running on 500 Robots",
+      "url": "https://theaiinsider.tech/2026/12/05/amazon-introduces-far-1-robotics-ai-model-already-running-on-500-robots/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "One AI model for every robot task — and it's already running in Amazon's warehouses",
+      "summary": "Amazon's FAR-1 replaces a stack of separate robot software with one AI brain, and it's already steering about 500 real warehouse robots.",
+      "body": [
+        "Until now, most robots needed separate software for every job: one system to recognize objects, another to judge distances, another to plan a route. Amazon's new AI model, FAR-1, does all of that in one system. It is **already running on about 500 real robots** in Amazon's warehouses — not a lab demo, but live, working production.",
+        "FAR-1 is what researchers call a 'foundation model for robotics' — the same idea as behind AI chatbots, but built for machines that move in the physical world. It reads camera images, determines where objects sit in 3D space, and can even predict what a scene will look like a few seconds from now. All of this happens **in under 200 milliseconds** — fast enough to steer a robot in motion.",
+        "The real change is what happens when you replace many specialist tools with one. Teams no longer have to stitch different systems together and hope they agree. One model is easier to test, easier to improve, and cheaper to run. Amazon plans to **scale its robot fleet tenfold in 2027** — a clear sign of how much it already trusts the system.",
+        "For founders and operators thinking about automation, the gap between 'warehouse robot' and 'general-purpose robot' is closing fast. Amazon says it plans to eventually open FAR-1 to outside developers, which will make building capable robot systems much cheaper. The practical step now: map which physical, repetitive tasks in your business are handled by someone who could be doing higher-value work instead — the technology to automate them **arrives sooner than most people expect**."
+      ],
+      "keyFacts": [
+        { "value": "62B", "label": "parameters in FAR-1" },
+        { "value": "~500", "label": "warehouse robots running it today" },
+        { "value": "<200 ms", "label": "time to process a camera image" },
+        { "value": "10×", "label": "planned robot fleet scale-up in 2027" }
+      ]
+    },
+    "de": {
+      "title": "Ein KI-Modell für alle Roboteraufgaben — und es läuft bereits in Amazons Lagerhäusern",
+      "summary": "Amazons FAR-1 ersetzt einen ganzen Stapel getrennter Roboter-Software durch ein einziges KI-Gehirn, das bereits rund 500 echte Lagerroboter steuert.",
+      "body": [
+        "Bisher brauchten die meisten Roboter für jede Aufgabe eigene Software: ein System zum Erkennen von Objekten, ein weiteres zum Einschätzen von Abständen, ein drittes zur Wegplanung. Amazons neues KI-Modell FAR-1 erledigt all das in einem einzigen System. Es **läuft bereits auf rund 500 echten Robotern** in Amazons Lagerhäusern — kein Labordemo, sondern echter Produktionsbetrieb.",
+        "FAR-1 ist ein sogenanntes 'Foundation Model für Robotik' — dasselbe Prinzip wie hinter modernen KI-Chatbots, aber für Maschinen entwickelt, die sich in der physischen Welt bewegen. Es liest Kamerabilder, bestimmt die 3D-Position von Objekten und kann sogar vorhersagen, wie eine Szene einige Sekunden später aussieht. Das alles geschieht **in unter 200 Millisekunden** — schnell genug, um einen fahrenden Roboter zu steuern.",
+        "Der eigentliche Wandel liegt darin, was passiert, wenn man viele Spezialprogramme durch eines ersetzt. Teams müssen nicht mehr verschiedene Systeme zusammenflicken und hoffen, dass sie sich einig sind. Ein einziges Modell ist einfacher zu testen, leichter zu verbessern und günstiger im Betrieb. Amazon plant, **seine Roboterflotte 2027 zu verzehnfachen** — ein klares Signal, wie sehr das System bereits vertraut wird.",
+        "Für Gründerinnen und Betreiber, die über Automatisierung nachdenken, schließt sich die Lücke zwischen 'Lagerroboter' und 'Allzweckroboter' rasant. Amazon kündigt an, FAR-1 künftig auch für externe Entwickler zu öffnen — das wird den Aufbau leistungsfähiger Robotersysteme deutlich günstiger machen. Der praktische Schritt jetzt: Legt fest, welche körperlichen Routineaufgaben in eurem Betrieb von jemandem erledigt werden, der eigentlich wertvollere Arbeit leisten könnte — die Technologie, um sie zu automatisieren, **kommt schneller als die meisten erwarten**."
+      ],
+      "keyFacts": [
+        { "value": "62B", "label": "Parameter von FAR-1" },
+        { "value": "~500", "label": "Lagerroboter, die es heute nutzen" },
+        { "value": "<200 ms", "label": "Reaktionszeit bei einem Kamerabild" },
+        { "value": "10×", "label": "geplante Vergrößerung der Roboterflotte 2027" }
+      ]
+    },
+    "nl": {
+      "title": "Één AI-model voor elke robottaak — en het draait al in Amazon's magazijnen",
+      "summary": "Amazon's FAR-1 vervangt een stapel losse robotsoftware door één AI-brein dat nu al zo'n 500 echte magazijnrobots aanstuurt.",
+      "body": [
+        "Tot nu toe hadden de meeste robots voor elke taak aparte software nodig: één systeem om objecten te herkennen, een ander voor afstandsbepaling, een derde voor het plannen van een route. Amazon's nieuwe AI-model FAR-1 doet dit alles in één systeem. Het **draait al op zo'n 500 echte robots** in Amazon's magazijnen — geen labodemo, maar live productie.",
+        "FAR-1 is wat onderzoekers een 'foundation model voor robotica' noemen — hetzelfde principe als achter AI-chatbots, maar dan gebouwd voor machines die zich in de fysieke wereld bewegen. Het leest camerabeelden, bepaalt waar objecten zich in 3D bevinden en kan zelfs voorspellen hoe een scène er een paar seconden later uitziet. Dit alles gebeurt **in minder dan 200 milliseconden** — snel genoeg om een rijdende robot te besturen.",
+        "De echte verandering zit in wat er gebeurt als je meerdere specialistische tools door één vervangt. Teams hoeven niet meer verschillende systemen aan elkaar te knopen en maar te hopen dat ze het eens zijn. Één model is makkelijker te testen, makkelijker te verbeteren en goedkoper te draaien. Amazon plant **zijn robotvloot in 2027 te vertienvoudigen** — een duidelijk signaal van hoeveel vertrouwen het systeem nu al geniet.",
+        "Voor founders en operators die nadenken over automatisering: de kloof tussen 'magazijnrobot' en 'algemeen inzetbare robot' wordt snel kleiner. Amazon heeft plannen om FAR-1 straks ook open te stellen voor externe ontwikkelaars, wat het bouwen van krachtige robotsystemen een stuk goedkoper zal maken. De praktische stap nu: breng in kaart welke fysieke, repetitieve taken in jouw bedrijf worden gedaan door iemand die eigenlijk waardevoller werk zou kunnen doen — de technologie om die te automatiseren **komt eerder dan de meeste mensen verwachten**."
+      ],
+      "keyFacts": [
+        { "value": "62B", "label": "parameters van FAR-1" },
+        { "value": "~500", "label": "magazijnrobots die het vandaag gebruiken" },
+        { "value": "<200 ms", "label": "tijd om een camerabeeld te verwerken" },
+        { "value": "10×", "label": "geplande groei van de robotvloot in 2027" }
+      ]
+    },
+    "es": {
+      "title": "Un solo modelo de IA para todas las tareas de un robot — y ya funciona en los almacenes de Amazon",
+      "summary": "FAR-1 de Amazon reemplaza una pila de software robótico independiente con un único cerebro de IA que ya controla unos 500 robots reales en sus almacenes.",
+      "body": [
+        "Hasta ahora, la mayoría de los robots necesitaban software distinto para cada tarea: un sistema para reconocer objetos, otro para medir distancias y otro para trazar rutas. El nuevo modelo de IA de Amazon, FAR-1, hace todo eso en un único sistema. **Ya funciona en unos 500 robots reales** en los almacenes de Amazon — no es una demo de laboratorio, sino trabajo de producción real.",
+        "FAR-1 es lo que los investigadores llaman un 'modelo base para robótica' — la misma idea que hay detrás de los chatbots de IA, pero adaptada para máquinas que se mueven en el mundo físico. Lee imágenes de cámara, determina dónde están los objetos en el espacio tridimensional e incluso puede predecir cómo lucirá una escena unos segundos después. Todo esto ocurre **en menos de 200 milisegundos** — lo suficientemente rápido para guiar a un robot en movimiento.",
+        "El verdadero cambio es lo que ocurre cuando reemplazas múltiples herramientas especializadas con una sola. Los equipos ya no tienen que conectar distintos sistemas y esperar que coincidan. Un solo modelo es más fácil de probar, mejorar y menos costoso de ejecutar. Amazon planea **multiplicar por diez su flota de robots en 2027** — señal clara del nivel de confianza que ya deposita en el sistema.",
+        "Para fundadores y operadores que piensan en automatización, la distancia entre un 'robot de almacén' y un 'robot de propósito general' se acorta rápidamente. Amazon anuncia que tiene previsto abrir FAR-1 a desarrolladores externos, lo que hará que construir sistemas robóticos capaces sea mucho más barato. El paso práctico ahora: identifica qué tareas físicas y repetitivas en tu negocio las realiza alguien que podría estar haciendo trabajo de mayor valor — la tecnología para automatizarlas **llega antes de lo que la mayoría espera**."
+      ],
+      "keyFacts": [
+        { "value": "62B", "label": "parámetros de FAR-1" },
+        { "value": "~500", "label": "robots en almacenes que ya lo usan" },
+        { "value": "<200 ms", "label": "tiempo para procesar una imagen de cámara" },
+        { "value": "10×", "label": "aumento planeado de la flota de robots en 2027" }
+      ]
+    },
+    "fr": {
+      "title": "Un seul modèle d'IA pour toutes les tâches d'un robot — et il tourne déjà dans les entrepôts d'Amazon",
+      "summary": "FAR-1 d'Amazon remplace une pile de logiciels robotiques distincts par un seul cerveau IA qui pilote déjà environ 500 vrais robots dans ses entrepôts.",
+      "body": [
+        "Jusqu'à présent, la plupart des robots avaient besoin d'un logiciel différent pour chaque tâche : un système pour reconnaître les objets, un autre pour estimer les distances, un troisième pour planifier un trajet. Le nouveau modèle IA d'Amazon, FAR-1, fait tout cela en un seul système. Il **tourne déjà sur environ 500 robots réels** dans les entrepôts d'Amazon — pas une démo de laboratoire, mais de la production réelle.",
+        "FAR-1 est ce que les chercheurs appellent un 'modèle de fondation pour la robotique' — le même principe que derrière les chatbots IA, mais conçu pour des machines qui évoluent dans le monde physique. Il lit des images de caméra, détermine où se trouvent les objets dans l'espace en 3D et peut même prédire à quoi ressemblera une scène quelques secondes plus tard. Tout cela se passe **en moins de 200 millisecondes** — assez vite pour piloter un robot en mouvement.",
+        "Le vrai changement, c'est ce qui se passe quand on remplace plusieurs outils spécialisés par un seul. Les équipes n'ont plus besoin d'assembler différents systèmes en espérant qu'ils s'accordent. Un seul modèle est plus facile à tester, à améliorer et moins coûteux à faire tourner. Amazon prévoit de **multiplier par dix sa flotte de robots en 2027** — un signe net de la confiance qu'il accorde déjà au système.",
+        "Pour les fondateurs et les opérateurs qui réfléchissent à l'automatisation, l'écart entre 'robot d'entrepôt' et 'robot polyvalent' se réduit vite. Amazon annonce qu'il prévoit d'ouvrir FAR-1 aux développeurs externes, ce qui rendra la construction de systèmes robotiques performants bien moins chère. L'étape concrète dès maintenant : identifiez quelles tâches physiques et répétitives dans votre activité sont réalisées par quelqu'un qui pourrait faire un travail à plus haute valeur ajoutée — la technologie pour les automatiser **arrive plus vite que la plupart ne l'imaginent**."
+      ],
+      "keyFacts": [
+        { "value": "62B", "label": "paramètres de FAR-1" },
+        { "value": "~500", "label": "robots en entrepôt qui l'utilisent aujourd'hui" },
+        { "value": "<200 ms", "label": "temps pour traiter une image de caméra" },
+        { "value": "10×", "label": "multiplication prévue de la flotte de robots en 2027" }
+      ]
+    },
+    "ar": {
+      "title": "نموذج ذكاء اصطناعي واحد لكل مهام الروبوت — ويعمل بالفعل في مستودعات أمازون",
+      "summary": "يستبدل FAR-1 من أمازون حزمة برامج الروبوتات المنفصلة بعقل ذكاء اصطناعي واحد يتحكم بالفعل في نحو 500 روبوت حقيقي في مستودعاتها.",
+      "body": [
+        "حتى وقت قريب، كانت معظم الروبوتات تحتاج إلى برنامج مختلف لكل مهمة: نظام للتعرف على الأشياء، وآخر لتقدير المسافات، وثالث لتخطيط المسارات. نموذج الذكاء الاصطناعي الجديد من أمازون، FAR-1، يؤدي كل ذلك في نظام واحد. **وهو يعمل بالفعل على نحو 500 روبوت حقيقي** في مستودعات أمازون — ليس عرضًا تجريبيًا، بل إنتاجًا فعليًا ومباشرًا.",
+        "FAR-1 هو ما يسميه الباحثون 'نموذجًا أساسيًا للروبوتات' — الفكرة نفسها التي تقف وراء روبوتات المحادثة الذكية، لكن معدّلة لآلات تتحرك في العالم المادي. يقرأ النموذج صور الكاميرا، ويحدد مواضع الأجسام في الفضاء ثلاثي الأبعاد، بل يستطيع التنبؤ بكيفية تغيُّر المشهد خلال ثوانٍ قليلة. كل هذا يحدث **في أقل من 200 ميلي ثانية** — سرعة كافية لتوجيه روبوت متحرك في الوقت الفعلي.",
+        "التغيير الحقيقي يكمن فيما يحدث حين تستبدل أدوات متخصصة متعددة بأداة واحدة. لم تعد الفرق بحاجة إلى ربط أنظمة مختلفة معًا والأمل في تناسقها. نموذج واحد أسهل في الاختبار والتحسين، وأقل تكلفة في التشغيل. تخطط أمازون **لمضاعفة أسطول روبوتاتها عشر مرات في 2027** — وهو ما يعكس مدى الثقة الكبيرة التي يحظى بها النظام بالفعل.",
+        "بالنسبة للمؤسسين والمشغّلين الذين يفكرون في الأتمتة، تتضيق الهوة بين 'روبوت المستودع' و'الروبوت متعدد الأغراض' بسرعة. تعلن أمازون عن خططها لفتح FAR-1 أمام المطورين الخارجيين، مما سيجعل بناء أنظمة روبوتية مرنة وفعّالة أرخص بكثير. الخطوة العملية الآن: حدّد المهام الجسدية المتكررة في عملك التي يؤديها شخص كان بإمكانه القيام بعمل أعلى قيمة — التقنية اللازمة لأتمتتها **تصل أسرع مما يتوقع معظم الناس**."
+      ],
+      "keyFacts": [
+        { "value": "62B", "label": "معامل في نموذج FAR-1" },
+        { "value": "~500", "label": "روبوتات في المستودعات تستخدمه اليوم" },
+        { "value": "<200 ms", "label": "الوقت اللازم لمعالجة صورة كاميرا" },
+        { "value": "10×", "label": "مضاعفة أسطول الروبوتات المخطط لها في 2027" }
+      ]
+    }
+  }
+}
