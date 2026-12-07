@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-07-ai-found-encryption-flaws",
+  "date": "2026-12-07",
+  "tags": ["ai", "security"],
+  "pillar": "industry-insights",
+  "sources": [
+    {
+      "title": "Anthropic — Joint Statement on Recent Advances in Cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "TechCrunch — OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "The encryption running your business just got an earlier deadline",
+      "summary": "Two AI companies found hidden flaws in the secret codes that protect most of the internet, and the whole tech industry is now rushing to switch to safer codes before someone else finds the same thing.",
+      "body": [
+        "The internet runs on secret codes. Every time you log in, make a payment, or send a private message, your data is scrambled by encryption — a type of maths that makes it unreadable to anyone without the right key. This week, researchers at OpenAI and Anthropic announced something surprising: **they found weaknesses while testing unreleased AI models**, not by using a quantum computer as many experts had expected.",
+        "The companies say these flaws are buried in the underlying maths of widely used encryption — the kind protecting most websites, banks, and messaging apps. The Cloudflare CEO noted that RSA and elliptic curve encryption may be affected. Both companies told the U.S. government, which then issued a warning: **businesses need to upgrade their encryption** now, before someone less responsible finds the same thing.",
+        "Nine of the world's biggest tech companies — Amazon, Apple, Google, Meta, Microsoft, OpenAI, Anthropic, Cloudflare, and Oracle — have pledged to move to a newer, safer approach called post-quantum cryptography. The U.S. standards body NIST published those new standards last year. What changed this week is urgency: **Anthropic and OpenAI are rushing to finish migrating** their own critical systems by the first half of 2027, much sooner than originally planned.",
+        "If your business handles sensitive data — payments, medical records, legal contracts, or customer accounts — this affects you directly. Most cloud providers already support post-quantum encryption. The upgrade path exists. The step most teams skip is **auditing which systems still run on old encryption**, and that is worth scheduling now."
+      ],
+      "keyFacts": [
+        { "value": "9", "label": "tech companies pledging to switch to safer encryption" },
+        { "value": "H1 2027", "label": "target to finish migrating critical systems" },
+        { "value": "2", "label": "AI labs that independently found the flaw" },
+        { "value": "Dec 5, 2026", "label": "date both companies went public" }
+      ]
+    },
+    "de": {
+      "title": "Die Verschlüsselung in deinem Unternehmen hat jetzt eine frühere Deadline",
+      "summary": "Zwei KI-Unternehmen fanden versteckte Schwachstellen in den Codes, die das Internet schützen, und die gesamte Tech-Branche beeilt sich nun, früher als geplant auf sicherere Verschlüsselung umzusteigen.",
+      "body": [
+        "Das Internet läuft über geheime Codes. Jedes Mal, wenn du dich anmeldest, eine Zahlung tätigst oder eine private Nachricht sendest, wird deine Nachricht durch Verschlüsselung in unlesbares Rauschen umgewandelt. Diese Woche gaben Forscher bei OpenAI und Anthropic etwas Überraschendes bekannt: **sie fanden Schwachstellen beim Testen unveröffentlichter KI-Modelle**, nicht durch einen Quantencomputer, wie viele Experten erwartet hatten.",
+        "Die Unternehmen sagen, die Schwachstellen stecken in der Mathematik hinter weit verbreiteten Verschlüsselungsverfahren — jenen, die heute die meisten Websites, Bankensysteme und Messaging-Apps schützen. Der Cloudflare-CEO wies darauf hin, dass RSA und Elliptische-Kurven-Kryptografie betroffen sein könnten. Beide Unternehmen meldeten die Erkenntnisse der US-Regierung, die daraufhin eine Warnung ausgab: **Unternehmen müssen ihre Verschlüsselung jetzt upgraden**, bevor jemand weniger Verantwortungsvolles dasselbe findet.",
+        "Neun der größten Technologieunternehmen der Welt — Amazon, Apple, Google, Meta, Microsoft, OpenAI, Anthropic, Cloudflare und Oracle — haben sich verpflichtet, auf einen neueren, sichereren Ansatz umzusteigen: Post-Quanten-Kryptografie. Das US-Normierungsinstitut NIST hat diese neuen Standards letztes Jahr bereits veröffentlicht. Was sich diese Woche änderte, ist die Dringlichkeit: **Anthropic und OpenAI wollen die Migration ihrer kritischen Systeme abschließen** — bis zur ersten Hälfte 2027, viel früher als ursprünglich geplant.",
+        "Wenn dein Unternehmen sensible Daten verarbeitet — Zahlungen, Gesundheitsdaten, Verträge oder Kundenkonten — betrifft dich das direkt. Die meisten Cloud-Anbieter unterstützen Post-Quanten-Verschlüsselung bereits. Der Upgrade-Pfad existiert. Was die meisten Teams überspringen, ist **zu prüfen, welche Systeme noch alte Verschlüsselung nutzen** — und das ist jetzt den Kalendertermin wert."
+      ],
+      "keyFacts": [
+        { "value": "9", "label": "Tech-Unternehmen verpflichten sich zur sichereren Verschlüsselung" },
+        { "value": "H1 2027", "label": "Ziel für die Migration kritischer Systeme" },
+        { "value": "2", "label": "KI-Labore, die die Schwachstelle unabhängig fanden" },
+        { "value": "Dec 5, 2026", "label": "Datum der gemeinsamen Erklärung" }
+      ]
+    },
+    "nl": {
+      "title": "De versleuteling van je bedrijf heeft nu een vroegere deadline gekregen",
+      "summary": "Twee AI-bedrijven vonden verborgen zwakten in de codes die het internet beschermen, en de hele techsector haast zich nu om eerder dan gepland over te stappen op veiligere versleuteling.",
+      "body": [
+        "Het internet werkt met geheime codes. Elke keer dat je inlogt, een betaling doet of een privébericht verstuurt, wordt je data door versleuteling omgezet in onleesbare ruis. Deze week maakten onderzoekers bij OpenAI en Anthropic iets verrassends bekend: **ze ontdekten zwakheden tijdens het testen van onuitgebrachte AI-modellen**, niet via een kwantumcomputer zoals veel experts hadden verwacht.",
+        "De bedrijven zeggen dat de zwakheden verstopt zitten in de wiskunde achter veelgebruikte versleuteling — de soort die de meeste websites, banksystemen en berichtenapps vandaag beschermt. De CEO van Cloudflare liet weten dat RSA en elliptische-curve-versleuteling getroffen kunnen zijn. Beide bedrijven meldden hun bevindingen aan de Amerikaanse overheid, die vervolgens een waarschuwing uitvaardigde: **bedrijven moeten hun versleuteling nu upgraden**, voordat iemand minder verantwoordelijk hetzelfde ontdekt.",
+        "Negen van de grootste techbedrijven ter wereld — Amazon, Apple, Google, Meta, Microsoft, OpenAI, Anthropic, Cloudflare en Oracle — hebben toegezegd over te stappen op een nieuwere, veiligere aanpak: post-kwantumcryptografie. Het Amerikaanse norminstituut NIST publiceerde die nieuwe standaarden vorig jaar al. Wat deze week veranderde, is de urgentie: **Anthropic en OpenAI haasten zich om de migratie af te ronden** voor hun eigen kritieke systemen vóór de eerste helft van 2027, veel eerder dan oorspronkelijk gepland.",
+        "Als je bedrijf gevoelige data verwerkt — betalingen, medische dossiers, contracten of klantaccounts — raakt dit je direct. De meeste cloudproviders ondersteunen post-kwantumversleuteling al. Het upgradepad bestaat. De stap die de meeste teams overslaan, is **controleren welke systemen nog op oude versleuteling draaien** — en dat is nu het plannen waard."
+      ],
+      "keyFacts": [
+        { "value": "9", "label": "techbedrijven die overstappen op veiligere versleuteling" },
+        { "value": "H1 2027", "label": "doelstelling voor migratie van kritieke systemen" },
+        { "value": "2", "label": "AI-labs die de fout onafhankelijk vonden" },
+        { "value": "Dec 5, 2026", "label": "datum van de gezamenlijke verklaring" }
+      ]
+    },
+    "es": {
+      "title": "El cifrado de tu negocio acaba de recibir un plazo más urgente",
+      "summary": "Dos empresas de IA encontraron fallas ocultas en los códigos que protegen la mayoría de internet, y toda la industria tecnológica corre ahora para cambiar a métodos más seguros antes de lo planeado.",
+      "body": [
+        "Internet funciona con códigos secretos. Cada vez que inicias sesión, haces un pago o envías un mensaje privado, tu información es cifrada — un tipo de matemáticas que la convierte en ruido ilegible para cualquiera que no tenga la clave correcta. Esta semana, investigadores en OpenAI y Anthropic anunciaron algo sorprendente: **encontraron debilidades al probar modelos de IA no publicados**, no usando una computadora cuántica como muchos expertos esperaban.",
+        "Las empresas dicen que estas fallas están en las matemáticas de los métodos de cifrado más usados — los que protegen hoy la mayoría de los sitios web, los bancos y las aplicaciones de mensajería. El CEO de Cloudflare señaló que el cifrado RSA y de curva elíptica podría estar afectado. Ambas empresas informaron sus hallazgos al gobierno de EE. UU., que luego emitió una advertencia: **las empresas deben actualizar su cifrado** ahora, antes de que alguien menos responsable encuentre lo mismo.",
+        "Nueve de las mayores empresas tecnológicas del mundo — Amazon, Apple, Google, Meta, Microsoft, OpenAI, Anthropic, Cloudflare y Oracle — se comprometieron a migrar a un enfoque más nuevo y seguro llamado criptografía post-cuántica. El organismo de estándares de EE. UU., NIST, ya publicó esos nuevos estándares el año pasado. Lo que cambió esta semana es la urgencia: **Anthropic y OpenAI se apresuran a terminar la migración** de sus propios sistemas críticos antes de la primera mitad de 2027, mucho antes de lo planeado.",
+        "Si tu negocio maneja datos sensibles — pagos, historiales médicos, contratos legales o cuentas de clientes — esto te afecta directamente. La mayoría de los proveedores de nube ya admiten el cifrado post-cuántico. El camino de actualización existe. El paso que la mayoría de los equipos omite es **auditar qué sistemas siguen con el cifrado antiguo** — y eso vale la pena hacer pronto."
+      ],
+      "keyFacts": [
+        { "value": "9", "label": "empresas tecnológicas comprometidas a mejorar su cifrado" },
+        { "value": "H1 2027", "label": "meta para migrar sistemas críticos" },
+        { "value": "2", "label": "laboratorios de IA que encontraron el fallo de forma independiente" },
+        { "value": "Dec 5, 2026", "label": "fecha de la declaración conjunta" }
+      ]
+    },
+    "fr": {
+      "title": "Le chiffrement de votre entreprise vient de recevoir un délai plus urgent",
+      "summary": "Deux entreprises d'IA ont trouvé des failles cachées dans les codes qui protègent la majeure partie d'internet, et toute l'industrie tech se précipite désormais pour adopter des méthodes plus sûres plus tôt que prévu.",
+      "body": [
+        "Internet fonctionne avec des codes secrets. Chaque fois que vous vous connectez, effectuez un paiement ou envoyez un message privé, vos données sont brouillées par le chiffrement — un type de mathématiques qui les rend illisibles pour quiconque ne possède pas la bonne clé. Cette semaine, des chercheurs chez OpenAI et Anthropic ont annoncé quelque chose de surprenant : **ils ont trouvé des faiblesses en testant des modèles d'IA non publiés**, et non en utilisant un ordinateur quantique comme beaucoup d'experts l'avaient redouté.",
+        "Les entreprises disent que ces failles sont enfouies dans les mathématiques du chiffrement largement utilisé — celui qui protège aujourd'hui la plupart des sites web, des banques et des applications de messagerie. Le PDG de Cloudflare a signalé que le chiffrement RSA et à courbe elliptique pourrait être concerné. Les deux entreprises ont informé le gouvernement américain, qui a alors lancé un avertissement : **les entreprises doivent mettre à niveau leur chiffrement** maintenant, avant que quelqu'un de moins responsable ne fasse la même découverte.",
+        "Neuf des plus grandes entreprises technologiques mondiales — Amazon, Apple, Google, Meta, Microsoft, OpenAI, Anthropic, Cloudflare et Oracle — se sont engagées à passer à une approche plus récente et plus sûre appelée cryptographie post-quantique. L'organisme de normalisation américain NIST a publié ces nouveaux standards l'année dernière. Ce qui a changé cette semaine, c'est l'urgence : **Anthropic et OpenAI se précipitent pour terminer la migration** de leurs systèmes critiques avant le premier semestre 2027, bien plus tôt que prévu initialement.",
+        "Si votre entreprise traite des données sensibles — paiements, dossiers médicaux, contrats juridiques ou comptes clients — cela vous concerne directement. La plupart des fournisseurs cloud modernes prennent déjà en charge la cryptographie post-quantique. Le chemin de mise à niveau existe. L'étape que la plupart des équipes négligent est **d'auditer quels systèmes utilisent encore l'ancien chiffrement** — et cela vaut la peine d'être planifié maintenant."
+      ],
+      "keyFacts": [
+        { "value": "9", "label": "entreprises tech s'engageant à passer au chiffrement sécurisé" },
+        { "value": "H1 2027", "label": "objectif pour migrer les systèmes critiques" },
+        { "value": "2", "label": "laboratoires d'IA ayant trouvé la faille indépendamment" },
+        { "value": "Dec 5, 2026", "label": "date de la déclaration commune" }
+      ]
+    },
+    "ar": {
+      "title": "تشفير أعمالك حصل للتو على موعد نهائي أقرب",
+      "summary": "وجدت شركتا ذكاء اصطناعي ثغرات خفية في الرموز التي تحمي معظم الإنترنت، وتتسارع صناعة التقنية الآن للتحول إلى طرق أكثر أماناً قبل الموعد المخطط.",
+      "body": [
+        "يعمل الإنترنت برموز سرية. في كل مرة تسجّل دخولاً أو تجري دفعة أو ترسل رسالة خاصة، يحوّل التشفير بياناتك إلى ضوضاء غير مفهومة، لا يستطيع قراءتها أحد بدون المفتاح الصحيح. هذا الأسبوع، أعلن باحثون في OpenAI وAnthropic عن شيء مفاجئ: **وجدوا ثغرات أثناء اختبار نماذج ذكاء اصطناعي غير منشورة**، لا باستخدام حاسوب كمّي كما توقع كثير من الخبراء.",
+        "تقول الشركتان إن هذه الثغرات مدفونة في رياضيات التشفير المستخدم على نطاق واسع — النوع الذي يحمي معظم المواقع والبنوك وتطبيقات الرسائل اليوم. أشار الرئيس التنفيذي لشركة Cloudflare إلى أن تشفير RSA والمنحنيات الإهليلجية قد يتأثران. أبلغت الشركتان الحكومة الأمريكية بالنتائج، فأصدرت تحذيراً: **يجب على الشركات ترقية تشفيرها** الآن، قبل أن يجد شخص أقل مسؤولية الشيء ذاته.",
+        "تعهّدت تسع من أكبر شركات التقنية في العالم — Amazon وApple وGoogle وMeta وMicrosoft وOpenAI وAnthropic وCloudflare وOracle — بالانتقال إلى نهج أحدث وأكثر أماناً يُسمى التشفير ما بعد الكمّي. المعهد الوطني الأمريكي للمعايير والتقنية NIST نشر هذه المعايير الجديدة العام الماضي. ما تغيّر هذا الأسبوع هو الإلحاح: **Anthropic وOpenAI تتسارعان لإنهاء الترحيل** لأنظمتهما الحساسة بحلول النصف الأول من عام 2027، أسرع بكثير مما كان مخططاً.",
+        "إن كان عملك يتعامل مع بيانات حساسة — مدفوعات، سجلات طبية، عقود قانونية أو حسابات عملاء — فهذا يمسّك مباشرة. معظم مزودي الخدمات السحابية الحديثة يدعمون التشفير ما بعد الكمّي بالفعل. مسار الترقية موجود. الخطوة التي تتجاهلها معظم الفرق هي **مراجعة أي أنظمة لا تزال تعمل بالتشفير القديم** — وهذا يستحق الجدولة الآن."
+      ],
+      "keyFacts": [
+        { "value": "9", "label": "شركات تقنية تتعهد بالانتقال إلى تشفير أكثر أماناً" },
+        { "value": "H1 2027", "label": "الهدف لإنهاء ترحيل الأنظمة الحساسة" },
+        { "value": "2", "label": "مختبرا ذكاء اصطناعي وجدا الثغرة بشكل مستقل" },
+        { "value": "Dec 5, 2026", "label": "تاريخ البيان المشترك" }
+      ]
+    }
+  }
+}
