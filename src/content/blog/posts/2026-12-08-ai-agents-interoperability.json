@@ -1,0 +1,122 @@
+{
+  "slug": "2026-12-08-ai-agents-interoperability",
+  "date": "2026-12-08",
+  "tags": ["ai", "agents", "standards"],
+  "pillar": "industry-insights",
+  "sources": [
+    {
+      "title": "Reuters — Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable",
+      "url": "https://ca.finance.yahoo.com/news/nvidia-openai-microsoft-form-consortium-173107909.html"
+    },
+    {
+      "title": "MLQ.ai — Nvidia, Microsoft, OpenAI and Notion pledge shared standards for AI agents",
+      "url": "https://mlq.ai/news/nvidia-openai-microsoft-and-notion-form-consortium-to-standardize-ai-agent-data-and-context-sharing/"
+    },
+    {
+      "title": "Briefs — Nvidia, Microsoft, OpenAI and Notion Form Consortium to Let AI Agents Share Data",
+      "url": "https://www.briefs.co/news/nvidia-microsoft-openai-and-notion-form-consortium-to-let-ai/"
+    },
+    {
+      "title": "TLDR Daily News — Nvidia, Microsoft, OpenAI and Notion Launch Interoperable Context Consortium",
+      "url": "https://tldrdailynews.com/news/technology/technology/nvidia-microsoft-openai-and-notion-launch-interoperable-context-consortium-bdxgchk0xk"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Your AI tools keep starting from scratch. Four companies just agreed to change that.",
+      "summary": "Nvidia, Microsoft, OpenAI, and Notion signed a letter on December 7 to build shared standards so AI agents from different companies can carry your work context — your preferences and style — from one tool to the next.",
+      "body": [
+        "If you use more than one AI tool at work — Notion for notes, Microsoft Copilot for email, ChatGPT for research — none of them know what the others know about you. **AI agents today work in isolation**: they do not share your preferences, your past work, or your style. Every new tool starts from zero.",
+        "On December 7, four big tech companies — Nvidia, Microsoft, OpenAI, and Notion — signed a letter to change this. They are committing to shared rules, using existing standards like Anthropic's MCP (a protocol that lets AI tools connect to your data) and OpenAI's AGENTS.md. The goal is to **let your work context travel between tools**: your preferences, your skills, your working style.",
+        "There is a catch. **Anthropic and Google are not signing**, even though Anthropic built MCP — one of the core standards this group wants to build on — and Google built a competing standard called Agent2Agent. Any company can adopt the shared rules without joining the group. But a standard that its own authors haven't formally backed is still fragile.",
+        "If this works, **the switching cost starts to disappear** — the time you spend re-teaching every new AI tool who you are and how you work. For anyone building AI-powered workflows today, the clearest move is to pick tools that already support open standards like MCP. That way, your work travels with you, whatever the big companies eventually agree on."
+      ],
+      "keyFacts": [
+        { "value": "4", "label": "companies signing the letter" },
+        { "value": "4", "label": "existing standards they're backing" },
+        { "value": "2", "label": "major AI labs not in the group" },
+        { "value": "Dec 7, 2026", "label": "date the letter was published" }
+      ]
+    },
+    "de": {
+      "title": "Deine KI-Tools fangen immer wieder von vorne an. Vier Unternehmen haben gerade versprochen, das zu ändern.",
+      "summary": "Nvidia, Microsoft, OpenAI und Notion haben am 7. Dezember einen Brief unterzeichnet, um gemeinsame Standards zu schaffen, damit KI-Agenten verschiedener Hersteller deinen Arbeitskontext — deine Präferenzen und deinen Stil — von einem Tool zum nächsten mitnehmen können.",
+      "body": [
+        "Wenn du bei der Arbeit mehrere KI-Tools nutzt — Notion für Notizen, Microsoft Copilot für E-Mails, ChatGPT für Recherchen — weiß keines davon, was die anderen über dich wissen. **KI-Agenten arbeiten heute im Silo**: Sie teilen weder Präferenzen noch frühere Arbeit noch persönlichen Stil. Jedes neue Tool fängt bei null an.",
+        "Am 7. Dezember unterzeichneten vier große Technologieunternehmen — Nvidia, Microsoft, OpenAI und Notion — einen Brief, um das zu ändern. Sie verpflichten sich zu gemeinsamen Regeln auf Basis bestehender Standards wie Anthropics MCP (ein Protokoll, das KI-Tools mit deinen Daten verbindet) und OpenAIs AGENTS.md. Das Ziel: **deinen Arbeitskontext zwischen Tools übertragbar machen** — deine Präferenzen, Fähigkeiten und Arbeitsweise.",
+        "Es gibt einen Haken. **Anthropic und Google sind nicht dabei**, obwohl Anthropic MCP entwickelt hat — einen der Kernstandards, auf den sich diese Gruppe stützen will — und Google einen konkurrierenden Standard namens Agent2Agent geschaffen hat. Unternehmen können die gemeinsamen Regeln übernehmen, ohne der Gruppe beizutreten. Doch ein Standard, den seine eigenen Entwickler nicht offiziell unterstützen, bleibt fragil.",
+        "Wenn das funktioniert, **sinken die Wechselkosten spürbar** — die Zeit, die du damit verbringst, jedem neuen KI-Tool von Grund auf beizubringen, wer du bist und wie du arbeitest. Wer heute KI-gestützte Workflows aufbaut, fährt am besten mit Tools, die bereits offene Standards wie MCP unterstützen. So bleibt dein Kontext portabel — egal worauf sich die Konzerne letztlich einigen."
+      ],
+      "keyFacts": [
+        { "value": "4", "label": "Unternehmen hinter der Initiative" },
+        { "value": "4", "label": "unterstützte gemeinsame Standards" },
+        { "value": "2", "label": "fehlende KI-Labore (Anthropic, Google)" },
+        { "value": "Dec 7, 2026", "label": "Datum des gemeinsamen Briefs" }
+      ]
+    },
+    "nl": {
+      "title": "Jouw AI-tools beginnen telkens van nul. Vier bedrijven hebben net beloofd dat te veranderen.",
+      "summary": "Nvidia, Microsoft, OpenAI en Notion ondertekenden op 7 december een brief om standaarden te bouwen waarmee AI-agents van verschillende bedrijven jouw werkcontext — je voorkeuren en stijl — van het ene naar het andere tool kunnen meenemen.",
+      "body": [
+        "Als je meerdere AI-tools gebruikt voor je werk — Notion voor notities, Microsoft Copilot voor e-mail, ChatGPT voor onderzoek — weet elk van hen niets van de anderen. **AI-agents werken vandaag in silo's**: ze delen geen voorkeuren, geen eerder werk en geen werkstijl. Elk nieuw tool begint bij nul.",
+        "Op 7 december ondertekenden vier grote techbedrijven — Nvidia, Microsoft, OpenAI en Notion — een brief om dit te veranderen. Ze committeren zich aan gedeelde regels op basis van bestaande standaarden zoals Anthropics MCP (een protocol dat AI-tools verbindt met je data) en OpenAIs AGENTS.md. Het doel: **je werkcontext overdraagbaar maken tussen tools** — je voorkeuren, vaardigheden en werkstijl.",
+        "Er is een kanttekening. **Anthropic en Google tekenen niet mee**, ook al maakte Anthropic MCP — een van de kernstandaarden waarop deze groep wil voortbouwen — en ontwikkelde Google een concurrent genaamd Agent2Agent. Bedrijven kunnen de gedeelde regels overnemen zonder lid te worden. Maar een standaard waarvan de eigen makers hem niet formeel steunen, blijft kwetsbaar.",
+        "Als dit slaagt, **verdwijnt de verborgen overstapkost** — de tijd die je besteedt aan het opnieuw inleren van elk nieuw AI-tool wie je bent en hoe je werkt. Voor iedereen die vandaag AI-workflows bouwt: kies tools die al open standaarden zoals MCP ondersteunen. Dan reist je werk met je mee, wat de techgiganten ook uiteindelijk besluiten."
+      ],
+      "keyFacts": [
+        { "value": "4", "label": "bedrijven die de brief ondertekenden" },
+        { "value": "4", "label": "ondersteunde gedeelde standaarden" },
+        { "value": "2", "label": "grote AI-labs die ontbreken (Anthropic, Google)" },
+        { "value": "Dec 7, 2026", "label": "datum van de gezamenlijke brief" }
+      ]
+    },
+    "es": {
+      "title": "Tus herramientas de IA empiezan desde cero cada vez. Cuatro empresas acaban de acordar cambiar eso.",
+      "summary": "Nvidia, Microsoft, OpenAI y Notion firmaron el 7 de diciembre una carta para crear estándares que permitan a los agentes de IA llevar tu contexto de trabajo — tus preferencias y estilo — de una herramienta a la siguiente.",
+      "body": [
+        "Si usas más de una herramienta de IA en el trabajo — Notion para notas, Microsoft Copilot para el correo, ChatGPT para investigar — ninguna sabe lo que las demás saben de ti. **Los agentes de IA trabajan en silos**: no comparten tus preferencias, tu trabajo anterior ni tu estilo. Cada herramienta nueva empieza desde cero.",
+        "El 7 de diciembre, cuatro grandes empresas tecnológicas — Nvidia, Microsoft, OpenAI y Notion — firmaron una carta para cambiar esto. Se comprometen a seguir reglas compartidas usando estándares existentes como el MCP de Anthropic (un protocolo que conecta herramientas de IA con tus datos) y el AGENTS.md de OpenAI. El objetivo: **que tu contexto de trabajo viaje entre herramientas** — tus preferencias, habilidades y forma de trabajar.",
+        "Hay un problema. **Anthropic y Google no están firmando**, aunque Anthropic creó el MCP — uno de los estándares centrales en los que este grupo quiere apoyarse — y Google creó un estándar competidor llamado Agent2Agent. Cualquier empresa puede adoptar las reglas sin unirse al grupo. Pero un estándar que sus propios creadores no respaldan formalmente sigue siendo frágil.",
+        "Si funciona, **el coste de cambiar de herramienta empieza a bajar** — el tiempo que dedicas a enseñarle a cada nueva herramienta de IA quién eres y cómo trabajas. Para quien esté construyendo flujos de trabajo con IA hoy, la mejor jugada es elegir herramientas que ya soporten estándares abiertos como el MCP. Así, tu trabajo viaja contigo, sea lo que sea que los grandes acuerden."
+      ],
+      "keyFacts": [
+        { "value": "4", "label": "empresas que firmaron la carta" },
+        { "value": "4", "label": "estándares existentes que respaldan" },
+        { "value": "2", "label": "grandes laboratorios ausentes (Anthropic, Google)" },
+        { "value": "Dec 7, 2026", "label": "fecha de la carta conjunta" }
+      ]
+    },
+    "fr": {
+      "title": "Vos outils IA repartent de zéro à chaque fois. Quatre entreprises viennent de s'engager à changer ça.",
+      "summary": "Nvidia, Microsoft, OpenAI et Notion ont signé le 7 décembre une lettre pour créer des standards permettant aux agents IA de transporter votre contexte de travail — vos préférences et votre style — d'un outil à l'autre.",
+      "body": [
+        "Si vous utilisez plusieurs outils d'IA au travail — Notion pour les notes, Microsoft Copilot pour les mails, ChatGPT pour vos recherches — aucun d'eux ne sait ce que les autres savent de vous. **Les agents IA travaillent en silos**: ils ne partagent ni vos préférences, ni votre travail passé, ni votre style. Chaque nouvel outil repart de zéro.",
+        "Le 7 décembre, quatre grandes entreprises tech — Nvidia, Microsoft, OpenAI et Notion — ont signé une lettre pour changer ça. Elles s'engagent à adopter des règles communes fondées sur des standards existants comme le MCP d'Anthropic (un protocole qui connecte les outils IA à vos données) et le AGENTS.md d'OpenAI. L'objectif : **faire voyager votre contexte de travail entre les outils** — vos préférences, compétences et façon de travailler.",
+        "Il y a un bémol. **Anthropic et Google ne signent pas**, alors qu'Anthropic a créé le MCP — l'un des standards centraux que ce groupe veut adopter — et que Google a développé un standard concurrent appelé Agent2Agent. Les entreprises peuvent adopter les règles sans rejoindre le groupe. Mais un standard que ses propres auteurs n'ont pas formellement soutenu reste fragile.",
+        "Si ça fonctionne, **le coût de changer d'outil IA commence à disparaître** — le temps passé à réapprendre à chaque nouvel outil qui vous êtes et comment vous travaillez. Pour ceux qui construisent aujourd'hui des workflows IA, le réflexe le plus sûr est de choisir des outils qui supportent déjà des standards ouverts comme le MCP. C'est la meilleure façon de garder le contrôle, quoi qu'il arrive."
+      ],
+      "keyFacts": [
+        { "value": "4", "label": "entreprises signataires de la lettre" },
+        { "value": "4", "label": "standards existants soutenus" },
+        { "value": "2", "label": "grands labos absents (Anthropic, Google)" },
+        { "value": "Dec 7, 2026", "label": "date de la lettre commune" }
+      ]
+    },
+    "ar": {
+      "title": "أدوات الذكاء الاصطناعي تبدأ من الصفر في كل مرة. أربع شركات وافقت للتو على تغيير ذلك.",
+      "summary": "وقّعت Nvidia وMicrosoft وOpenAI وNotion رسالة في 7 ديسمبر لبناء معايير مشتركة تتيح لوكلاء الذكاء الاصطناعي نقل سياق عملك — تفضيلاتك وأسلوبك — من أداة إلى أخرى.",
+      "body": [
+        "إذا كنت تستخدم أكثر من أداة ذكاء اصطناعي في عملك — Notion للملاحظات، وMicrosoft Copilot للبريد الإلكتروني، وChatGPT للبحث — فإن كلًّا منها لا تعلم شيئًا عمّا تعرفه الأخريات عنك. **وكلاء الذكاء الاصطناعي يعملون في عزلة**: لا يتشاركون تفضيلاتك، ولا عملك السابق، ولا أسلوبك. كل أداة جديدة تبدأ من الصفر.",
+        "في السابع من ديسمبر، وقّعت أربع شركات تقنية كبرى — Nvidia وMicrosoft وOpenAI وNotion — رسالة مشتركة لتغيير هذا الواقع. تلتزم هذه الشركات بقواعد مشتركة مبنية على معايير قائمة مثل MCP من Anthropic (بروتوكول يربط أدوات الذكاء الاصطناعي ببياناتك) وAGENTS.md من OpenAI. الهدف: **نقل سياق عملك بين الأدوات** — تفضيلاتك ومهاراتك وطريقة عملك.",
+        "ثمة تحفظ مهم. **Anthropic وGoogle لم تنضمّا إلى الموقّعين**، رغم أن Anthropic هي من طوّرت معيار MCP — أحد المعايير الأساسية التي تعتمد عليها هذه المجموعة — كما طوّرت Google معيارًا منافسًا يُسمى Agent2Agent. يمكن لأي شركة اعتماد القواعد المشتركة دون الانضمام إلى المجموعة. لكن معيارًا لا يدعمه مطوّروه الأصليون بشكل رسمي يظل هشًّا.",
+        "إذا نجح هذا المسعى، **تبدأ تكلفة التبديل بين أدوات الذكاء الاصطناعي في الانخفاض** — الوقت الذي تقضيه في تعليم كل أداة جديدة من أنت وكيف تعمل. لمن يبني سير عمل مدعومة بالذكاء الاصطناعي اليوم، الخطوة الأذكى هي اختيار أدوات تدعم بالفعل معايير مفتوحة مثل MCP. بذلك، يبقى عملك وسياقك معك، مهما اتفق العمالقة في نهاية المطاف."
+      ],
+      "keyFacts": [
+        { "value": "4", "label": "شركات وقّعت الرسالة" },
+        { "value": "4", "label": "معايير مشتركة مدعومة" },
+        { "value": "2", "label": "مختبرات ذكاء اصطناعي غائبة (Anthropic، Google)" },
+        { "value": "Dec 7, 2026", "label": "تاريخ نشر الرسالة المشتركة" }
+      ]
+    }
+  }
+}
