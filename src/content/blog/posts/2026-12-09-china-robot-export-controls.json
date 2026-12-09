@@ -1,0 +1,128 @@
+{
+  "slug": "2026-12-09-china-robot-export-controls",
+  "date": "2026-12-09",
+  "tags": ["ai", "robotics", "policy"],
+  "pillar": "industry-insights",
+  "sources": [
+    {
+      "title": "Humanoids Daily — China Adds Legged Robots to Its Export Control List, Sending Unitree Shares Down 8%",
+      "url": "https://www.humanoidsdaily.com/news/china-export-controls-legged-robots-unitree"
+    },
+    {
+      "title": "Heise Online — China restricts exports of humanoid robots, parts and software",
+      "url": "https://www.heise.de/en/news/China-restricts-exports-of-humanoid-robots-parts-and-software-11545232.html"
+    },
+    {
+      "title": "The CODEW — Autonomous & Robotics Watch: December 8, 2026",
+      "url": "https://www.thecodew.com/2026/12/autonomous-robotics-watch-december-8.html"
+    },
+    {
+      "title": "Zawya — GITEX World RobotiX 2026 brings humanoid debuts and next-gen embodied AI to Dubai",
+      "url": "https://www.zawya.com/en/press-release/events-conferences/gitex-world-robotix-2026-brings-humanoid-debuts-and-next-gen-embodied-ai-to-dubai-2152505"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "China Just Made Fast Robots a Licensed Export — Here Is What That Changes",
+      "summary": "China is now requiring export licenses for fast and heavy legged robots, a sign that humanoid machines are becoming as strategically sensitive as computer chips.",
+      "body": [
+        "China just changed the rules for selling robots to other countries, **and the market noticed immediately**. Starting December 29, any company in China that wants to export certain legged robots needs a government license first. Shares in Unitree, China's biggest robot maker, fell 8% the day the rules were announced.",
+        "The rules catch robots that can move faster than 20 km/h or carry more than 80 kg. That means Unitree's B2 industrial quadruped — a dog-like factory robot — now needs a license to ship overseas. The cheaper and lighter Unitree R1, a $5,900 humanoid weighing just 25 kg, is currently exempt from the hardware rules. But **software controls cover all legged robots**, including humanoids, regardless of weight. That is the part with the longest reach.",
+        "This matters because China dominates this market. Unitree alone accounts for about 31% of all humanoid robots shipped worldwide. About 40% of its revenue comes from outside China. Citi analysts said there is no immediate impact on supply chains — but they were careful to add that **geopolitical risk to the sector is growing**. Hardware licenses plus software controls together are a signal, not just a new rule.",
+        "This follows a U.S. ban in July 2026 on importing certain foreign-made advanced robots. The timing is also notable: China's new rules kick in two weeks before a Trump–Xi bilateral summit in Miami. Robots are being treated the way semiconductors were in 2022 — as strategic technology, not just commercial goods. The humanoid market shipped more than 22,000 units globally in the first half of 2026, **up 300% from a year earlier**.",
+        "If your business buys, integrates, or builds software for Chinese robotics hardware, now is the moment to check which products cross the new thresholds and how much lead time a license might add. The controls are still narrow in scope. But **the window for unregulated cross-border robotics trade is narrowing**, and planning horizons need to extend to match."
+      ],
+      "keyFacts": [
+        { "value": "Dec 29", "label": "controls take effect" },
+        { "value": "8%", "label": "Unitree share drop on announcement" },
+        { "value": "40%", "label": "Unitree revenue from overseas markets" },
+        { "value": "22,000+", "label": "humanoids shipped globally in H1 2026" }
+      ]
+    },
+    "de": {
+      "title": "China macht schnelle Roboter zur genehmigungspflichtigen Exportware — was das ändert",
+      "summary": "China verlangt ab Ende Dezember Exportgenehmigungen für schnelle und schwere Laufroboter — ein Zeichen dafür, dass Humanoide strategisch so bedeutsam werden wie Computerchips.",
+      "body": [
+        "China hat die Regeln für den Roboterexport gerade geändert, **und die Märkte haben sofort reagiert**. Ab dem 29. Dezember brauchen chinesische Unternehmen eine staatliche Genehmigung, bevor sie bestimmte Laufroboter ins Ausland liefern dürfen. Die Aktien von Unitree, Chinas größtem Roboterhersteller, fielen am Tag der Ankündigung um 8 Prozent.",
+        "Betroffen sind Roboter, die schneller als 20 km/h fahren oder mehr als 80 kg tragen. Damit fällt Unitrees industrieller Vierbeiner B2 unter die neuen Regeln. Das günstigere Modell R1 — ein Humanoider für 5.900 Dollar und nur 25 kg — ist von den Hardware-Vorschriften vorerst ausgenommen. Doch **Software-Kontrollen gelten für alle Laufroboter**, Humanoide eingeschlossen, unabhängig vom Gewicht. Das ist der Teil mit der weitreichendsten Wirkung.",
+        "Das ist deshalb bedeutsam, weil China diesen Markt dominiert. Unitree allein macht rund 31 Prozent aller weltweit verschifften Humanoiden aus. Etwa 40 Prozent des Umsatzes erwirtschaftet das Unternehmen außerhalb Chinas. Citi-Analysten sagten, die Kontrollen haben keine unmittelbaren Auswirkungen auf die Lieferketten — betonten aber ausdrücklich, dass **das geopolitische Risiko für den Sektor wächst**. Hardware-Lizenzen und Software-Kontrollen zusammen sind ein Signal, keine bloße Vorschrift.",
+        "Dem geht ein US-Verbot vom Juli 2026 für den Import bestimmter ausländischer Roboter voraus. Der Zeitpunkt ist auch deshalb bemerkenswert, weil Chinas neue Regeln zwei Wochen vor einem Trump–Xi-Gipfel in Miami in Kraft treten. Roboter werden zunehmend wie Halbleiter im Jahr 2022 behandelt — als strategische Güter, nicht nur als Handelsware. Der Humanoiden-Markt hat im ersten Halbjahr 2026 weltweit mehr als 22.000 Einheiten verschifft — **300 Prozent mehr als im Vorjahreszeitraum**.",
+        "Wer chinesische Roboterhardware kauft, integriert oder Software dafür entwickelt, sollte jetzt prüfen, welche Produkte die neuen Schwellenwerte überschreiten und wie viel Vorlaufzeit eine Genehmigung in Anspruch nehmen kann. Die Kontrollen sind noch begrenzt. Doch **das Fenster für unregulierten Roboterhandel wird enger**, und die Planungshorizonte müssen entsprechend ausgedehnt werden."
+      ],
+      "keyFacts": [
+        { "value": "Dec 29", "label": "Kontrollen treten in Kraft" },
+        { "value": "8%", "label": "Kursrückgang von Unitree bei Ankündigung" },
+        { "value": "40%", "label": "Unitrees Auslandsanteil am Umsatz" },
+        { "value": "22,000+", "label": "weltweit verschiffte Humanoide in H1 2026" }
+      ]
+    },
+    "nl": {
+      "title": "China maakt snelle robots exportvergunningsplichtig — wat dat verandert",
+      "summary": "China vereist voortaan exportvergunningen voor snelle en zware loproboters, een teken dat humanoïden strategisch even gevoelig worden als computerchips.",
+      "body": [
+        "China heeft zojuist de regels voor het exporteren van robots veranderd, **en de markten reageerden meteen**. Vanaf 29 december hebben Chinese bedrijven een overheidsvergunning nodig voordat ze bepaalde loproboters mogen exporteren. Aandelen van Unitree, China's grootste robotmaker, daalden op de dag van de aankondiging met 8 procent.",
+        "De regels gelden voor robots die sneller dan 20 km/u kunnen rijden of meer dan 80 kg dragen. De industriële vierpotige B2 van Unitree valt daarmee onder de nieuwe regels. Het goedkopere model R1 — een humanoïde van 5.900 dollar die slechts 25 kg weegt — valt voorlopig buiten de hardware-regels. Maar **softwarecontroles gelden voor alle loproboters**, humanoïden inbegrepen, ongeacht het gewicht. Dat is het onderdeel met de langste reikwijdte.",
+        "Dit is van belang omdat China deze markt domineert. Unitree alleen is verantwoordelijk voor ongeveer 31 procent van alle humanoïden die wereldwijd worden verscheept. Ongeveer 40 procent van de omzet verdient het bedrijf buiten China. Citi-analisten zeiden dat de controles vooralsnog geen directe impact hebben op de toeleveringsketen — maar voegden er nadrukkelijk aan toe dat **het geopolitieke risico voor de sector toeneemt**. Hardware-licenties plus softwarecontroles zijn samen een signaal, niet zomaar een nieuwe regel.",
+        "Dit volgt op een Amerikaans verbod in juli 2026 op het importeren van bepaalde buitenlandse geavanceerde robots. De timing is ook opvallend: de Chinese regels gaan twee weken voor een Trump–Xi-top in Miami van kracht. Robots worden steeds vaker behandeld als halfgeleiders in 2022 — als strategische technologie, niet alleen als handelsgoederen. De humanoïde markt heeft in het eerste halfjaar van 2026 wereldwijd meer dan 22.000 stuks verscheept, **300 procent meer dan een jaar eerder**.",
+        "Als jouw bedrijf Chinese roboticahardware koopt, integreert of software daarvoor ontwikkelt, is dit het juiste moment om te controleren welke producten de nieuwe drempelwaarden overschrijden en hoeveel doorlooptijd een vergunning kan toevoegen. De controles zijn nog beperkt van omvang. Maar **het venster voor ongereguleerde grensoverschrijdende roboticahandel wordt kleiner**, en planningshorizonten moeten daarop worden afgestemd."
+      ],
+      "keyFacts": [
+        { "value": "Dec 29", "label": "regels gaan in" },
+        { "value": "8%", "label": "koersdaling Unitree op aankondigingsdag" },
+        { "value": "40%", "label": "aandeel buitenlandse markten in Unitree-omzet" },
+        { "value": "22,000+", "label": "humanoïden wereldwijd verscheept in H1 2026" }
+      ]
+    },
+    "es": {
+      "title": "China convierte los robots rápidos en exportaciones con licencia obligatoria — qué cambia con esto",
+      "summary": "China exige ahora licencias de exportación para robots con patas rápidos y pesados, una señal de que los humanoides se están volviendo tan estratégicamente sensibles como los chips de computadora.",
+      "body": [
+        "China acaba de cambiar las reglas para exportar robots a otros países, **y el mercado lo notó de inmediato**. A partir del 29 de diciembre, cualquier empresa en China que quiera exportar ciertos robots con patas necesitará primero una licencia del gobierno. Las acciones de Unitree, el mayor fabricante de robots de China, cayeron un 8% el día del anuncio.",
+        "Las reglas afectan a robots capaces de superar los 20 km/h o cargar más de 80 kg. Eso incluye el cuadrúpedo industrial B2 de Unitree — un robot de fábrica con forma de perro — que ahora necesita licencia para exportarse. El modelo R1, un humanoide de 5.900 dólares que pesa solo 25 kg, está por ahora exento de las reglas de hardware. Pero **los controles de software cubren todos los robots con patas**, incluidos los humanoides, sin importar el peso. Esa es la parte con mayor alcance.",
+        "Esto importa porque China domina este mercado. Unitree sola representa alrededor del 31% de todos los humanoides enviados en todo el mundo. Aproximadamente el 40% de sus ingresos proviene de fuera de China. Los analistas de Citi dijeron que no hay impacto inmediato en las cadenas de suministro — pero advirtieron expresamente que **el riesgo geopolítico para el sector está creciendo**. Las licencias de hardware más los controles de software son juntos una señal, no solo una nueva norma.",
+        "Esto sigue a una prohibición de EE. UU. en julio de 2026 de importar ciertos robots extranjeros avanzados. El momento también es llamativo: las nuevas reglas de China entran en vigor dos semanas antes de una cumbre Trump–Xi en Miami. Los robots están siendo tratados como los semiconductores en 2022 — como tecnología estratégica, no solo mercancía. El mercado de humanoides envió más de 22.000 unidades globalmente en el primer semestre de 2026, **un 300% más que un año antes**.",
+        "Si tu empresa compra, integra o desarrolla software para hardware robótico chino, ahora es el momento de revisar qué productos superan los nuevos umbrales y cuánto tiempo puede añadir una licencia. Los controles siguen siendo limitados en alcance. Pero **la ventana para el comercio robótico sin restricciones se está cerrando**, y los horizontes de planificación deben ampliarse en consecuencia."
+      ],
+      "keyFacts": [
+        { "value": "Dec 29", "label": "las reglas entran en vigor" },
+        { "value": "8%", "label": "caída de acciones de Unitree en el anuncio" },
+        { "value": "40%", "label": "ingresos de Unitree fuera de China" },
+        { "value": "22,000+", "label": "humanoides enviados globalmente en H1 2026" }
+      ]
+    },
+    "fr": {
+      "title": "La Chine classe les robots rapides comme exportations sous licence — ce que cela change",
+      "summary": "La Chine impose désormais des licences d'exportation pour les robots à pattes rapides et lourds, signe que les humanoïdes deviennent aussi stratégiquement sensibles que les puces informatiques.",
+      "body": [
+        "La Chine vient de changer les règles pour vendre des robots à l'étranger, **et les marchés l'ont remarqué immédiatement**. À partir du 29 décembre, toute entreprise chinoise souhaitant exporter certains robots à pattes devra d'abord obtenir une licence gouvernementale. Les actions d'Unitree, le plus grand fabricant de robots en Chine, ont chuté de 8% le jour de l'annonce.",
+        "Les règles visent les robots capables de dépasser 20 km/h ou de porter plus de 80 kg. Cela inclut le quadrupède industriel B2 d'Unitree — un robot d'usine en forme de chien — qui doit désormais obtenir une licence pour être exporté. Le modèle R1, un humanoïde à 5 900 dollars pesant seulement 25 kg, est pour l'instant exempté des règles matérielles. Mais **les contrôles logiciels couvrent tous les robots à pattes**, humanoïdes compris, quel que soit le poids. C'est là que se trouve la portée la plus large.",
+        "Cela compte parce que la Chine domine ce marché. Unitree à elle seule représente environ 31% de tous les humanoïdes expédiés dans le monde. Environ 40% de ses revenus proviennent de l'extérieur de la Chine. Les analystes de Citi ont déclaré qu'il n'y a pas d'impact immédiat sur les chaînes d'approvisionnement — mais ont précisé que **le risque géopolitique pour le secteur est en hausse**. Les licences matérielles et les contrôles logiciels combinés sont un signal, pas seulement une nouvelle règle.",
+        "Ceci fait suite à une interdiction américaine en juillet 2026 d'importer certains robots étrangers avancés. Le moment est aussi notable : les nouvelles règles chinoises entrent en vigueur deux semaines avant un sommet Trump–Xi à Miami. Les robots sont traités comme les semi-conducteurs en 2022 — comme une technologie stratégique, pas seulement des marchandises. Le marché des humanoïdes a expédié plus de 22 000 unités dans le monde au premier semestre 2026, **en hausse de 300% par rapport à l'année précédente**.",
+        "Si votre entreprise achète, intègre ou développe des logiciels pour du matériel robotique chinois, c'est maintenant le moment de vérifier quels produits franchissent les nouveaux seuils et combien de temps une licence peut ajouter. Les contrôles restent encore limités. Mais **la fenêtre pour un commerce robotique transfrontalier non réglementé se rétrécit**, et les horizons de planification doivent s'étendre en conséquence."
+      ],
+      "keyFacts": [
+        { "value": "Dec 29", "label": "contrôles en vigueur" },
+        { "value": "8%", "label": "chute des actions Unitree à l'annonce" },
+        { "value": "40%", "label": "revenus de Unitree hors Chine" },
+        { "value": "22,000+", "label": "humanoïdes expédiés dans le monde au S1 2026" }
+      ]
+    },
+    "ar": {
+      "title": "الصين تُخضع تصدير الروبوتات السريعة للترخيص الحكومي — ماذا يغيّر ذلك؟",
+      "summary": "باتت الصين تشترط تراخيص تصدير للروبوتات ذات الأرجل السريعة والثقيلة، في إشارة إلى أن الروبوتات البشرية أصبحت حساسة استراتيجياً كأشباه الموصلات.",
+      "body": [
+        "غيّرت الصين للتو قواعد بيع الروبوتات لدول أخرى، **وقد لاحظ السوق ذلك على الفور**. اعتباراً من 29 ديسمبر، تحتاج كل شركة صينية تريد تصدير أنواع معينة من الروبوتات ذات الأرجل إلى ترخيص حكومي أولاً. انخفضت أسهم يونيتري، أكبر شركة لصناعة الروبوتات في الصين، بنسبة 8% يوم الإعلان.",
+        "تسري القواعد على الروبوتات القادرة على التحرك بأكثر من 20 كم/ساعة أو حمل ما يزيد على 80 كيلوغراماً. ويشمل ذلك الروبوت الصناعي رباعي الأرجل B2 من يونيتري، الذي بات يحتاج إلى ترخيص للتصدير. أما الطراز R1، وهو روبوت بشري بسعر 5900 دولار ولا يزيد وزنه على 25 كيلوغراماً، فهو حالياً خارج نطاق قواعد الأجهزة. غير أن **ضوابط البرمجيات تشمل جميع الروبوتات ذات الأرجل**، بما فيها الروبوتات البشرية، بغض النظر عن الوزن. وهذا هو الجانب الأوسع أثراً.",
+        "تكمن أهمية هذا الأمر في هيمنة الصين على هذا السوق. فيونيتري وحدها تمثل نحو 31% من إجمالي الروبوتات البشرية المشحونة حول العالم، وتحقق الشركة نحو 40% من إيراداتها من خارج الصين. أشار محللو سيتي إلى أن الضوابط لن تؤثر فورياً على سلسلة التوريد، لكنهم حذّروا صراحةً من أن **المخاطر الجيوسياسية على القطاع في تصاعد**. إن الجمع بين تراخيص الأجهزة وضوابط البرمجيات إشارة واضحة، لا مجرد قاعدة جديدة.",
+        "جاءت هذه الخطوة في أعقاب حظر أمريكي في يوليو 2026 على استيراد بعض الروبوتات المتقدمة الأجنبية. والتوقيت لافت أيضاً: تدخل القواعد الصينية الجديدة حيز التنفيذ قبل أسبوعين من قمة بين ترامب وشي جين بينغ في ميامي. بات التعامل مع الروبوتات على غرار أشباه الموصلات عام 2022 — تقنيات استراتيجية، لا مجرد بضائع تجارية. شهد سوق الروبوتات البشرية شحن أكثر من 22,000 وحدة حول العالم في النصف الأول من 2026، **بزيادة 300% مقارنة بالعام السابق**.",
+        "إن كانت شركتك تشتري أجهزة الروبوتات الصينية أو تدمجها أو تطور برمجيات لها، فهذا هو الوقت المناسب للتحقق من المنتجات التي تتجاوز العتبات الجديدة والمدة الزمنية التي قد يستغرقها الحصول على ترخيص. الضوابط لا تزال محدودة النطاق. لكن **نافذة التجارة الروبوتية العابرة للحدود دون قيود تضيق**، وعلى أفق التخطيط أن يمتد بالقدر ذاته."
+      ],
+      "keyFacts": [
+        { "value": "Dec 29", "label": "تاريخ تطبيق الضوابط" },
+        { "value": "8%", "label": "انخفاض سهم يونيتري يوم الإعلان" },
+        { "value": "40%", "label": "إيرادات يونيتري من الأسواق الخارجية" },
+        { "value": "22,000+", "label": "روبوتات بشرية شُحنت عالمياً في النصف الأول 2026" }
+      ]
+    }
+  }
+}
