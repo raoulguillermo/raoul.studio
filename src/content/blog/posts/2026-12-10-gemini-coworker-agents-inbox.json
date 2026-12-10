@@ -1,0 +1,118 @@
+{
+  "slug": "2026-12-10-gemini-coworker-agents-inbox",
+  "date": "2026-12-10",
+  "tags": ["ai", "automation"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "Google Cloud Blog — Welcome to Gemini at Work 2026",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026"
+    },
+    {
+      "title": "AI Weekly — Google Cloud's Gemini Agent Gets a Mailbox and Directory Seat",
+      "url": "https://aiweekly.co/alerts/google-clouds-gemini-agent-gets-a-mailbox-and-directory-seat"
+    },
+    {
+      "title": "CellCog — Google's Gemini Agent Goes Global, With Claude and Minis",
+      "url": "https://cellcog.ai/blog/gemini-agent-minis/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "When AI Gets Its Own Inbox, Your Team Structure Changes",
+      "summary": "Google now lets any business set up AI agents as coworkers with their own email address, calendar, and identity — and that changes how work gets delegated and tracked.",
+      "body": [
+        "On December 9, Google opened its Gemini agent to businesses worldwide. The standout feature: AI agents can now **have their own email address, calendar, and identity** — a seat in your company directory just like any other employee. This is live today for most Google Workspace plans.",
+        "These are called team minis. Each one gets an address like research@agents.yourcompany.com, its own Drive folder, and a cloud computer to run on. It starts with zero access to private data. You onboard it deliberately — share a folder, add it to a chat, grant it tools. Once set up, **it can work for up to seven days on a single task**, with memory that carries over between sessions.",
+        "The bigger shift here is governance. When a coworker agent acts, **it acts under its own identity — not yours.** Its work is logged under its own name, its access is scoped, and an admin can see everything it touched. Until now, most AI tools ran under a user's account, making it hard to track who did what. Giving AI its own identity makes it accountable.",
+        "If your team already uses Google Workspace, run a small test now. Pick one narrow job — triaging a shared inbox, drafting a weekly summary, answering common support questions — and set up a team mini for it. **What the agent gets wrong** will teach you more than any article about AI agents."
+      ],
+      "keyFacts": [
+        { "value": "7 days", "label": "max time an agent can work on one task" },
+        { "value": "~90%", "label": "of the Fortune 100 already on Gemini" },
+        { "value": "100M", "label": "AI seats sold for knowledge work" },
+        { "value": "98%", "label": "drop in per-token cost since 2024" }
+      ]
+    },
+    "de": {
+      "title": "Wenn die KI ein eigenes Postfach bekommt, verändert sich dein Team",
+      "summary": "Google ermöglicht es jetzt jedem Unternehmen, KI-Agenten als Mitarbeiter mit eigener E-Mail-Adresse, Kalender und Identität einzurichten — das verändert, wie Arbeit delegiert und nachverfolgt wird.",
+      "body": [
+        "Am 9. Dezember hat Google seinen Gemini-Agenten für Unternehmen weltweit geöffnet. Die wichtigste Neuerung: KI-Agenten können jetzt **eine eigene E-Mail-Adresse, einen Kalender und eine Identität haben** — einen Platz im Unternehmensverzeichnis wie jeder andere Mitarbeiter. Das ist heute für die meisten Google-Workspace-Pläne verfügbar.",
+        "Diese heißen Team-Minis. Jeder bekommt eine Adresse wie research@agents.yourcompany.com, einen eigenen Drive-Ordner und einen Cloud-Computer. Er startet ohne Zugang zu privaten Daten. Du bindest ihn gezielt ein — teilst einen Ordner, fügst ihn einem Chat hinzu, gibst ihm Werkzeuge. Einmal eingerichtet, **kann er bis zu sieben Tage an einer einzigen Aufgabe arbeiten**, mit Gedächtnis, das über Sitzungen hinweg gespeichert bleibt.",
+        "Die eigentliche Verschiebung liegt in der Nachvollziehbarkeit. Wenn ein Coworker-Agent handelt, **handelt er unter eigener Identität — nicht deiner.** Seine Aktionen werden unter seinem eigenen Namen protokolliert, sein Zugriff ist begrenzt, und ein Administrator kann alles einsehen, was er getan hat. Bisher liefen die meisten KI-Tools unter dem Konto eines Benutzers, was die Nachverfolgung erschwerte. Eine eigene Identität für KI macht sie verantwortlich.",
+        "Wenn dein Team bereits Google Workspace nutzt, starte jetzt einen kleinen Test. Wähle eine enge Aufgabe — das Sortieren eines geteilten Posteingangs, das Verfassen einer wöchentlichen Zusammenfassung, die Beantwortung häufiger Support-Fragen — und richte dafür einen Team-Mini ein. **Was der Agent falsch macht**, bringt dir mehr bei als jeder Artikel über KI-Agenten."
+      ],
+      "keyFacts": [
+        { "value": "7 days", "label": "maximale Arbeitszeit pro Aufgabe" },
+        { "value": "~90%", "label": "der Fortune-100-Firmen nutzen Gemini" },
+        { "value": "100M", "label": "verkaufte KI-Plätze für Wissensarbeit" },
+        { "value": "98%", "label": "Rückgang der Tokenkosten seit 2024" }
+      ]
+    },
+    "nl": {
+      "title": "Wat er verandert als AI een eigen inbox krijgt",
+      "summary": "Google stelt nu elk bedrijf in staat AI-agenten in te richten als medewerkers met een eigen e-mailadres, agenda en identiteit — en dat verandert hoe werk wordt gedelegeerd en gevolgd.",
+      "body": [
+        "Op 9 december heeft Google zijn Gemini-agent wereldwijd opengesteld voor bedrijven. De opvallendste nieuwigheid: AI-agenten kunnen nu **een eigen e-mailadres, agenda en identiteit hebben** — een plek in de bedrijfsdirectory net als iedere andere medewerker. Dit is vandaag beschikbaar voor de meeste Google Workspace-abonnementen.",
+        "Deze heten team minis. Elke mini krijgt een adres zoals research@agents.yourcompany.com, een eigen Drive-map en een cloudcomputer. Hij start zonder toegang tot privégegevens. Jij koppelt hem bewust — deel een map, voeg hem toe aan een chat, geef hem tools. Eenmaal ingesteld, **kan hij tot zeven dagen aan één taak werken**, met geheugen dat over sessies heen bewaard blijft.",
+        "De grootste verschuiving zit in de verantwoording. Wanneer een coworker-agent handelt, **handelt hij onder zijn eigen identiteit — niet de jouwe.** Zijn acties worden gelogd onder zijn eigen naam, zijn toegang is afgebakend, en een beheerder kan alles inzien wat hij heeft gedaan. Tot nu toe draaiden de meeste AI-tools onder een gebruikersaccount, wat het moeilijk maakte om te achterhalen wie wat deed. Een eigen identiteit maakt de AI aanspreekbaar.",
+        "Als je team al met Google Workspace werkt, start dan nu een kleine proef. Kies één afgebakende taak — het sorteren van een gedeeld postvak, het opstellen van een wekelijks overzicht, het beantwoorden van veelgestelde supportvragen — en stel daar een team mini voor in. **Wat de agent fout doet**, leert je meer dan welk artikel over AI-agenten ook."
+      ],
+      "keyFacts": [
+        { "value": "7 days", "label": "maximale duur van één taak" },
+        { "value": "~90%", "label": "van de Fortune 100 gebruikt Gemini" },
+        { "value": "100M", "label": "verkochte AI-plekken voor kenniswerk" },
+        { "value": "98%", "label": "daling in tokenkosten sinds 2024" }
+      ]
+    },
+    "es": {
+      "title": "Cuando la IA tiene su propio buzón, tu equipo cambia",
+      "summary": "Google permite ahora a cualquier empresa configurar agentes de IA como compañeros de trabajo con su propio correo electrónico, calendario e identidad, lo que cambia cómo se delega y rastrea el trabajo.",
+      "body": [
+        "El 9 de diciembre, Google abrió su agente Gemini a empresas de todo el mundo. La novedad más destacada: los agentes de IA ahora pueden **tener su propio correo electrónico, calendario e identidad** — un lugar en el directorio de la empresa como cualquier otro empleado. Esto está disponible hoy para la mayoría de los planes de Google Workspace.",
+        "Se llaman minis de equipo. Cada uno obtiene una dirección como research@agents.yourcompany.com, su propia carpeta en Drive y un ordenador en la nube. Empieza sin acceso a datos privados. Tú lo incorporas de forma deliberada — comparte una carpeta, añádelo a un chat, dale herramientas. Una vez configurado, **puede trabajar hasta siete días en una sola tarea**, con memoria que se conserva entre sesiones.",
+        "El cambio más importante aquí es la gobernanza. Cuando un agente coworker actúa, **actúa bajo su propia identidad — no la tuya.** Su trabajo se registra bajo su propio nombre, su acceso está acotado y un administrador puede ver todo lo que hizo. Hasta ahora, la mayoría de las herramientas de IA funcionaban bajo la cuenta de un usuario, lo que dificultaba rastrear quién hizo qué. Darle identidad propia a la IA la hace responsable.",
+        "Si tu equipo ya usa Google Workspace, haz una prueba pequeña ahora. Elige una tarea concreta — clasificar una bandeja de entrada compartida, redactar un resumen semanal, responder preguntas frecuentes de soporte — y configura un mini de equipo para ello. **Lo que el agente haga mal** te enseñará más que cualquier artículo sobre agentes de IA."
+      ],
+      "keyFacts": [
+        { "value": "7 days", "label": "duración máxima de una tarea" },
+        { "value": "~90%", "label": "de las Fortune 100 usan Gemini" },
+        { "value": "100M", "label": "puestos de IA vendidos para el trabajo" },
+        { "value": "98%", "label": "caída en el coste por token desde 2024" }
+      ]
+    },
+    "fr": {
+      "title": "Quand l'IA a sa propre boîte mail, votre équipe change",
+      "summary": "Google permet désormais à n'importe quelle entreprise de déployer des agents IA comme collègues avec leur propre adresse e-mail, agenda et identité — ce qui change la façon dont le travail est délégué et suivi.",
+      "body": [
+        "Le 9 décembre, Google a ouvert son agent Gemini aux entreprises du monde entier. La nouveauté phare : les agents IA peuvent désormais **avoir leur propre adresse e-mail, agenda et identité** — une place dans l'annuaire de l'entreprise comme n'importe quel employé. C'est disponible aujourd'hui pour la plupart des abonnements Google Workspace.",
+        "Ces agents s'appellent des minis d'équipe. Chacun reçoit une adresse du type research@agents.yourcompany.com, son propre dossier Drive et un ordinateur dans le cloud. Il démarre sans aucun accès aux données privées. Vous l'intégrez délibérément — partagez un dossier, ajoutez-le à un chat, accordez-lui des outils. Une fois configuré, **il peut travailler jusqu'à sept jours sur une seule tâche**, avec une mémoire qui persiste d'une session à l'autre.",
+        "Le vrai changement ici, c'est la gouvernance. Quand un agent coworker agit, **il agit sous sa propre identité — pas la vôtre.** Ses actions sont enregistrées sous son propre nom, son accès est limité, et un administrateur peut voir tout ce qu'il a fait. Jusqu'ici, la plupart des outils IA fonctionnaient sous le compte d'un utilisateur, rendant difficile le suivi de qui avait fait quoi. Donner une identité propre à l'IA la rend responsable.",
+        "Si votre équipe utilise déjà Google Workspace, lancez maintenant un petit test. Choisissez une tâche précise — trier une boîte de réception partagée, rédiger un résumé hebdomadaire, répondre aux questions fréquentes du support — et configurez un mini d'équipe pour ça. **Ce que l'agent rate** vous apprendra plus que n'importe quel article sur les agents IA."
+      ],
+      "keyFacts": [
+        { "value": "7 days", "label": "durée maximale d'une tâche par agent" },
+        { "value": "~90%", "label": "des Fortune 100 utilisent Gemini" },
+        { "value": "100M", "label": "postes IA vendus pour le travail de connaissance" },
+        { "value": "98%", "label": "baisse du coût par token depuis 2024" }
+      ]
+    },
+    "ar": {
+      "title": "حين يحصل الذكاء الاصطناعي على صندوق بريد خاص به، يتغير فريقك",
+      "summary": "تتيح جوجل الآن لأي شركة إعداد وكلاء ذكاء اصطناعي كزملاء عمل لديهم بريد إلكتروني وتقويم وهوية خاصة بهم، مما يغير طريقة توزيع المهام وتتبعها.",
+      "body": [
+        "في التاسع من ديسمبر، فتحت جوجل وكيل Gemini أمام الشركات في جميع أنحاء العالم. أبرز ما جاء به: بات بإمكان وكلاء الذكاء الاصطناعي الآن **امتلاك عنوان بريد إلكتروني خاص وتقويم وهوية مستقلة** — مقعد في دليل الشركة تماماً كأي موظف آخر. وهذا متاح اليوم لمعظم خطط Google Workspace.",
+        "يُطلق على هؤلاء اسم المساعدون الصغار للفريق. يحصل كل منهم على عنوان مثل research@agents.yourcompany.com، ومجلد خاص في Drive، وحاسوب سحابي. يبدأ بدون أي وصول إلى البيانات الخاصة. أنت من يُدمجه عمداً — تشارك مجلداً، تضيفه إلى محادثة، تمنحه أدوات. بمجرد إعداده، **يمكنه العمل لمدة تصل إلى سبعة أيام على مهمة واحدة**، مع ذاكرة تُحفظ بين الجلسات.",
+        "التحول الأعمق هنا يتعلق بالمساءلة. حين يتصرف وكيل زميل العمل، **يتصرف بهويته الخاصة — لا بهويتك.** تُسجَّل إجراءاته باسمه، وصلاحياته محددة، ويستطيع المسؤول رؤية كل ما اتخذه من إجراءات. حتى الآن، كانت معظم أدوات الذكاء الاصطناعي تعمل تحت حساب المستخدم، مما جعل تتبع من فعل ماذا أمراً عسيراً. منح الذكاء الاصطناعي هوية خاصة به يجعله خاضعاً للمساءلة.",
+        "إذا كان فريقك يستخدم Google Workspace بالفعل، فابدأ اختباراً صغيراً الآن. اختر مهمة محددة — فرز بريد وارد مشترك، أو صياغة ملخص أسبوعي، أو الإجابة على أسئلة الدعم الشائعة — وأعدّ لها مساعداً صغيراً للفريق. **ما يُخطئ فيه الوكيل** سيعلمك أكثر مما يمكن أن تتعلمه من أي مقال عن وكلاء الذكاء الاصطناعي."
+      ],
+      "keyFacts": [
+        { "value": "7 days", "label": "أقصى مدة لعمل الوكيل على مهمة واحدة" },
+        { "value": "~90%", "label": "من شركات Fortune 100 تستخدم Gemini" },
+        { "value": "100M", "label": "مقعد ذكاء اصطناعي مُباع لأعمال المعرفة" },
+        { "value": "98%", "label": "انخفاض تكلفة الرمز المميز منذ 2024" }
+      ]
+    }
+  }
+}
