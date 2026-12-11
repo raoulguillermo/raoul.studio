@@ -1,0 +1,118 @@
+{
+  "slug": "2026-12-11-claude-duet-global-launch",
+  "date": "2026-12-11",
+  "tags": ["ai", "agents"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "Anthropic — Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "title": "The Decoder — Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+      "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+    },
+    {
+      "title": "AI News — AI News December 2026: Biggest AI Stories, Day by Day",
+      "url": "https://aienews.org/digest/2026-12/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "When AI Stops Waiting to Be Asked",
+      "summary": "Claude Duet, Anthropic's proactive work agent, left its US-only waitlist on December 10 and is now available in 150-plus countries — a signal that AI tools are shifting from reactive to proactive.",
+      "body": [
+        "Claude Duet became available globally on December 10. Anthropic ended the waitlist from its October research preview and opened the agent to Pro, Max, Ultra, and Team subscribers in more than 150 countries — roughly six weeks from US-only test to worldwide launch. The app runs on Opus 5.5, is available on iOS, Android, Mac, and the web, and **works in the background while you're away**, monitoring your calendar, email, and connected tools without you needing to open a chat window.",
+        "Each morning, Duet sends a brief covering your priorities, overnight messages, and what needs attention before your first call. During the day it flags urgent requests in group chats where you weren't tagged. If you give it a bigger goal — build a dashboard, draft a contract, prep a weekly report — **it works without you asking**, using 15,000-plus integrations in Anthropic's marketplace or its own cloud browser when no direct connector exists.",
+        "Not everything runs automatically. Duet checks in before sending messages, making payments, or deleting files. For routine calendar and email work, those check-ins are about a third less frequent than in the preview. **What to approve and what to let run** is the real decision every team will face. Curtis Salinas, head of business technology at Harvey, described Duet as 'the closest thing I've had to a chief of staff who never clocks out.'",
+        "Most AI tools today are reactive: you open an app, ask a question, get an answer. Claude Duet is designed to be proactive — always on, always watching. If you are thinking about bringing it into your team, **start with a low-stakes task** first — a calendar rule, a weekly summary — before giving it access to anything you can't undo. That is how you learn what it's good at, and where it still needs guidance."
+      ],
+      "keyFacts": [
+        { "value": "Dec 10, 2026", "label": "Claude Duet opened globally" },
+        { "value": "150+ countries", "label": "now available without a waitlist" },
+        { "value": "15,000+", "label": "connectors in the Claude Marketplace" },
+        { "value": "~33% fewer", "label": "approval prompts vs. research preview" }
+      ]
+    },
+    "de": {
+      "title": "Wenn KI nicht mehr wartet, bis man sie fragt",
+      "summary": "Claude Duet, Anthropics proaktiver KI-Assistent, verließ am 10. Dezember seine US-Warteliste und ist jetzt in 150+ Ländern verfügbar — ein Signal, dass KI-Tools den Schritt von reaktiv zu proaktiv vollziehen.",
+      "body": [
+        "Claude Duet wurde am 10. Dezember weltweit verfügbar. Anthropic beendete die Warteliste aus der Vorschau vom Oktober und öffnete den Assistenten für Pro-, Max-, Ultra- und Team-Abonnenten in mehr als 150 Ländern — etwa sechs Wochen vom US-exklusiven Test bis zum weltweiten Launch. Die App läuft auf Opus 5.5, ist auf iOS, Android, Mac und im Web verfügbar und **arbeitet im Hintergrund, wenn du nicht da bist**, überwacht Kalender, E-Mails und verbundene Tools, ohne dass du ein Chat-Fenster öffnen musst.",
+        "Jeden Morgen schickt Duet eine Übersicht über Prioritäten, nächtliche Nachrichten und was vor dem ersten Anruf erledigt werden muss. Tagsüber markiert es dringende Anfragen in Gruppen-Chats, in denen du nicht erwähnt wurdest. Wenn du ein größeres Ziel angibst — ein Dashboard erstellen, einen Vertrag entwerfen, einen Wochenbericht vorbereiten — **arbeitet es ohne dein Zutun**, mit über 15.000 Integrationen im Marketplace von Anthropic oder mit eigenem Cloud-Browser.",
+        "Nicht alles läuft automatisch. Duet fragt nach, bevor es Nachrichten sendet, Zahlungen auslöst oder Dateien löscht. Bei Routine-Kalender- und E-Mail-Aufgaben sind diese Rückfragen etwa ein Drittel seltener als in der Vorschau. **Was du genehmigst und was du laufen lässt** ist die eigentliche Entscheidung, die jedes Team treffen muss. Curtis Salinas, Head of Business Technology bei Harvey, beschrieb Duet als 'das Nächste, was ich je zu einem Stabschef hatte, der nie Feierabend macht.'",
+        "Die meisten KI-Tools sind heute reaktiv: Du öffnest eine App, stellst eine Frage, bekommst eine Antwort. Claude Duet ist darauf ausgelegt, proaktiv zu sein — immer an, immer dabei. Wenn du überlegst, es in dein Team einzubinden, **fang mit einer risikoarmen Aufgabe an** — einer Kalenderregel, einem wöchentlichen Bericht — bevor du ihm Zugriff auf Dinge gibst, die du nicht rückgängig machen kannst."
+      ],
+      "keyFacts": [
+        { "value": "Dec 10, 2026", "label": "Claude Duet weltweit gestartet" },
+        { "value": "150+ countries", "label": "ohne Warteliste verfügbar" },
+        { "value": "15,000+", "label": "Integrationen im Claude Marketplace" },
+        { "value": "~33% fewer", "label": "Rückfragen weniger als in der Vorschau" }
+      ]
+    },
+    "nl": {
+      "title": "Wanneer AI niet meer wacht op een vraag",
+      "summary": "Claude Duet, Anthropics proactieve AI-assistent, verliet op 10 december zijn US-wachtlijst en is nu beschikbaar in 150+ landen — een signaal dat AI-tools van reactief naar proactief verschuiven.",
+      "body": [
+        "Claude Duet werd op 10 december wereldwijd beschikbaar. Anthropic beëindigde de wachtlijst uit de preview van oktober en opende de assistent voor Pro-, Max-, Ultra- en Team-abonnees in meer dan 150 landen — ongeveer zes weken van een exclusieve US-test naar een wereldwijde lancering. De app draait op Opus 5.5, is beschikbaar op iOS, Android, Mac en het web, en **werkt op de achtergrond terwijl je er niet bent**, bewaakt je agenda, e-mail en verbonden tools zonder dat je een chatvenster hoeft te openen.",
+        "Elke ochtend stuurt Duet een overzicht van je prioriteiten, berichten van de nacht en wat er voor je eerste gesprek klaar moet zijn. Overdag markeert het urgente berichten in groepschats waarbij je niet werd getagd. Als je een groter doel opgeeft — een dashboard bouwen, een contract opstellen, een wekelijks rapport voorbereiden — **werkt het zonder dat je het vraagt**, via 15.000+ integraties in Anthropics Marketplace of met een eigen cloudbrowser.",
+        "Niet alles verloopt automatisch. Duet vraagt toestemming voordat het berichten verstuurt, betalingen doet of bestanden verwijdert. Voor routinematige agenda- en e-mailtaken zijn die bevestigingen ongeveer een derde minder dan in de preview. **Wat je goedkeurt en wat je laat lopen** is de echte beslissing die elk team moet nemen. Curtis Salinas, Head of Business Technology bij Harvey, omschreef Duet als 'het dichtst bij een chief of staff die nooit stopt met werken.'",
+        "De meeste AI-tools zijn vandaag reactief: je opent een app, stelt een vraag, krijgt een antwoord. Claude Duet is proactief — altijd aan, altijd bezig. Als je overweegt het in je team te gebruiken, **begin dan met een taak met weinig risico** — een agendaregel, een wekelijkse samenvatting — voordat je het toegang geeft tot dingen die je niet ongedaan kunt maken."
+      ],
+      "keyFacts": [
+        { "value": "Dec 10, 2026", "label": "Claude Duet wereldwijd gelanceerd" },
+        { "value": "150+ countries", "label": "nu beschikbaar zonder wachtlijst" },
+        { "value": "15,000+", "label": "integraties in de Claude Marketplace" },
+        { "value": "~33% fewer", "label": "bevestigingsverzoeken minder dan in preview" }
+      ]
+    },
+    "es": {
+      "title": "Cuando la IA deja de esperar a que le preguntes",
+      "summary": "Claude Duet, el agente de trabajo proactivo de Anthropic, dejó el 10 de diciembre su lista de espera estadounidense y ahora está disponible en 150+ países — señal de que la IA pasa de reactiva a proactiva.",
+      "body": [
+        "Claude Duet quedó disponible de forma global el 10 de diciembre. Anthropic eliminó la lista de espera de la preview de octubre y abrió el asistente a suscriptores de Pro, Max, Ultra y Team en más de 150 países — unas seis semanas desde la prueba exclusiva en EE. UU. hasta el lanzamiento mundial. La app funciona con Opus 5.5, está disponible en iOS, Android, Mac y la web, y **trabaja en segundo plano mientras no estás**, monitorizando tu calendario, correo y herramientas conectadas sin que tengas que abrir ninguna ventana de chat.",
+        "Cada mañana, Duet envía un resumen de prioridades, mensajes de la noche y lo que hay que atender antes de tu primera llamada. Durante el día marca solicitudes urgentes en chats grupales en los que no te etiquetaron. Si le das un objetivo mayor — construir un panel, redactar un contrato, preparar un informe semanal — **trabaja sin que tengas que pedírselo**, usando 15.000+ integraciones en el Marketplace de Anthropic o su propio navegador en la nube.",
+        "No todo es automático. Duet pregunta antes de enviar mensajes, hacer pagos o eliminar archivos. Para tareas rutinarias de calendario y correo, esas confirmaciones son ahora alrededor de un tercio menos frecuentes que en la preview. **Qué aprobar y qué dejar correr** es la decisión real que cada equipo tendrá que tomar. Curtis Salinas, responsable de tecnología de negocio en Harvey, describió a Duet como 'lo más parecido que he tenido a un jefe de gabinete que nunca para.'",
+        "La mayoría de las herramientas de IA hoy son reactivas: abres una app, haces una pregunta, obtienes una respuesta. Claude Duet está diseñado para ser proactivo — siempre encendido, siempre vigilante. Si estás pensando en incorporarlo a tu equipo, **empieza con una tarea de bajo riesgo** — una regla de calendario, un resumen semanal — antes de darle acceso a algo que no puedas deshacer."
+      ],
+      "keyFacts": [
+        { "value": "Dec 10, 2026", "label": "Claude Duet lanzado globalmente" },
+        { "value": "150+ countries", "label": "países donde ya está sin lista de espera" },
+        { "value": "15,000+", "label": "integraciones en el Claude Marketplace" },
+        { "value": "~33% fewer", "label": "confirmaciones menos que en la preview" }
+      ]
+    },
+    "fr": {
+      "title": "Quand l'IA arrête d'attendre qu'on lui pose une question",
+      "summary": "Claude Duet, l'agent de travail proactif d'Anthropic, a quitté le 10 décembre sa liste d'attente américaine et est désormais disponible dans plus de 150 pays — signe que les outils IA passent du réactif au proactif.",
+      "body": [
+        "Claude Duet est devenu disponible dans le monde entier le 10 décembre. Anthropic a levé la liste d'attente de sa preview d'octobre et ouvert l'agent aux abonnés Pro, Max, Ultra et Team dans plus de 150 pays — soit environ six semaines entre un test réservé aux États-Unis et un lancement mondial. L'app tourne sur Opus 5.5, est disponible sur iOS, Android, Mac et le web, et **travaille en arrière-plan pendant votre absence**, en surveillant votre agenda, vos e-mails et vos outils connectés sans que vous ayez à ouvrir une fenêtre de chat.",
+        "Chaque matin, Duet envoie un brief couvrant vos priorités, les messages de la nuit et ce qu'il faut préparer avant votre premier appel. Dans la journée, il signale les demandes urgentes dans des discussions de groupe où vous n'avez pas été mentionné. Si vous lui fixez un objectif plus ambitieux — construire un tableau de bord, rédiger un contrat, préparer un rapport hebdomadaire — **il travaille sans que vous ayez à lui demander**, grâce à plus de 15 000 intégrations dans le Marketplace d'Anthropic ou via son propre navigateur cloud.",
+        "Tout n'est pas automatique. Duet demande une validation avant d'envoyer des messages, d'effectuer des paiements ou de supprimer des fichiers. Pour les tâches courantes liées à l'agenda et aux e-mails, ces demandes de confirmation sont environ un tiers moins fréquentes que pendant la preview. **Ce que vous approuvez et ce que vous laissez faire** est la vraie décision que chaque équipe devra prendre. Curtis Salinas, responsable de la technologie métier chez Harvey, a décrit Duet comme 'le plus proche que j'ai jamais eu d'un directeur de cabinet qui ne s'arrête jamais.'",
+        "La plupart des outils IA sont aujourd'hui réactifs : vous ouvrez une app, vous posez une question, vous obtenez une réponse. Claude Duet est conçu pour être proactif — toujours actif, toujours vigilant. Si vous envisagez de l'intégrer dans votre équipe, **commencez par une tâche à faible risque** — une règle d'agenda, un résumé hebdomadaire — avant de lui donner accès à quelque chose que vous ne pourrez pas annuler."
+      ],
+      "keyFacts": [
+        { "value": "Dec 10, 2026", "label": "lancement mondial de Claude Duet" },
+        { "value": "150+ countries", "label": "pays où il est disponible sans liste d'attente" },
+        { "value": "15,000+", "label": "intégrations dans le Claude Marketplace" },
+        { "value": "~33% fewer", "label": "demandes de validation de moins qu'en preview" }
+      ]
+    },
+    "ar": {
+      "title": "حين يتوقف الذكاء الاصطناعي عن انتظار سؤالك",
+      "summary": "غادر Claude Duet، وكيل العمل الاستباقي من Anthropic، قائمة انتظار الولايات المتحدة في العاشر من ديسمبر وأصبح متاحاً في أكثر من 150 دولة — إشارة إلى انتقال أدوات الذكاء الاصطناعي من التفاعل إلى المبادرة.",
+      "body": [
+        "أصبح Claude Duet متاحاً على مستوى العالم في العاشر من ديسمبر. أنهت شركة Anthropic قائمة الانتظار من معاينة أكتوبر وفتحت الوكيل للمشتركين في خطط Pro وMax وUltra وTeam في أكثر من 150 دولة — أي نحو ستة أسابيع من اختبار حصري في الولايات المتحدة إلى إطلاق عالمي. يعمل التطبيق على نموذج Opus 5.5، ومتاح على iOS وAndroid وMac والويب، و**يعمل في الخلفية أثناء غيابك**، مراقباً تقويمك والبريد الإلكتروني والأدوات المتصلة دون الحاجة إلى فتح أي نافذة دردشة.",
+        "يرسل Duet كل صباح ملخصاً يغطي أولوياتك والرسائل الواردة ليلاً وما يحتاج إلى اهتمام قبل مكالمتك الأولى. خلال النهار، يُنبّه على الطلبات العاجلة في مجموعات الدردشة التي لم يُذكر اسمك فيها. إذا أعطيته هدفاً أشمل — بناء لوحة بيانات، أو صياغة عقد، أو إعداد تقرير أسبوعي — **يعمل دون أن تطلب منه**، مستخدماً أكثر من 15,000 تكامل في سوق Anthropic أو متصفحه السحابي الخاص.",
+        "ليس كل شيء يعمل تلقائياً. يطلب Duet الموافقة قبل إرسال الرسائل أو إجراء المدفوعات أو حذف الملفات. أما لمهام التقويم والبريد الإلكتروني الروتينية، فقد أصبحت طلبات التأكيد أقل بنحو الثلث مقارنةً بالمعاينة. **ما تُوافق عليه وما تتركه يسير** هو القرار الحقيقي الذي سيواجهه كل فريق. وصف كورتيس ساليناس، رئيس تقنية الأعمال في Harvey، Duet بأنه 'أقرب شيء رأيته إلى مدير مكتب لا يتوقف عن العمل.'",
+        "معظم أدوات الذكاء الاصطناعي اليوم تعمل بشكل رد فعل: تفتح تطبيقاً، تطرح سؤالاً، تحصل على إجابة. Claude Duet مصمم ليكون استباقياً — دائم التشغيل، دائم المراقبة. إذا كنت تفكر في دمجه في فريقك، **ابدأ بمهمة منخفضة المخاطر** — قاعدة تقويم أو ملخص أسبوعي — قبل أن تمنحه صلاحية الوصول إلى ما لا يمكنك التراجع عنه."
+      ],
+      "keyFacts": [
+        { "value": "Dec 10, 2026", "label": "الإطلاق العالمي لـ Claude Duet" },
+        { "value": "150+ countries", "label": "دولة متاح فيها الآن بلا قائمة انتظار" },
+        { "value": "15,000+", "label": "تكاملاً في سوق Claude" },
+        { "value": "~33% fewer", "label": "طلبات موافقة أقل مقارنةً بالمعاينة" }
+      ]
+    }
+  }
+}
