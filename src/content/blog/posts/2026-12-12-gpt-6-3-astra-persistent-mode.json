@@ -1,0 +1,120 @@
+{
+  "slug": "2026-12-12-gpt-6-3-astra-persistent-mode",
+  "date": "2026-12-12",
+  "tags": ["ai", "openai"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "OpenAI — Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "The Decoder — OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "What changes when AI can work all day on one problem",
+      "summary": "OpenAI's new persistent mode lets GPT-6.3 Astra spend up to 24 hours on a single hard problem for the same price as before — and that changes what is worth automating.",
+      "body": [
+        "For the first time, you can assign a full workday of AI effort to a single hard problem — and it costs roughly the same as before. That is **a bigger change than it sounds**.",
+        "GPT-6.3 Astra launched on December 11 with a persistent mode that keeps working on one task for up to 24 hours. Normal AI tools answer one question and stop. This one circles back, questions its own assumptions, and applies lessons from earlier attempts to the next. On a tough set of maths research problems, it solved 78.5% when given 24 hours, versus 67.3% at the standard max-effort setting — **eleven more percentage points just from more time**.",
+        "The pricing stayed the same: $8 per million input tokens — the small chunks of text the AI reads — and $40 per million output tokens, unchanged from the previous version. You get more done for the same spend, as long as the problem genuinely benefits from extra thinking time rather than a quick answer. **That is a real change in value**.",
+        "Independent testing adds some caution. Persistent mode uses roughly three times the compute of the standard max setting, and shows more hallucinations on some tests. It is best suited for tasks where repeated trial and error actually helps — complex engineering problems, code that needs many rounds of testing, research where dozens of paths must be checked. **For simple questions, it is overkill**.",
+        "The practical move: look at your team's longest, most iterative tasks — reports that check many sources, code that needs repeated refinement, designs that go through many rounds. Those are the jobs where 24 hours of uninterrupted AI effort might now save a person-day. **Try it on one real task** before building a workflow around it."
+      ],
+      "keyFacts": [
+        { "value": "78.5%", "label": "maths research problems solved in 24-hour persistent mode" },
+        { "value": "67.3%", "label": "same problems solved at standard max effort" },
+        { "value": "$8 / $40", "label": "price per million tokens, input / output" },
+        { "value": "~3×", "label": "compute used vs. standard max mode" }
+      ]
+    },
+    "de": {
+      "title": "Was sich ändert, wenn eine KI einen ganzen Tag an einem einzigen Problem arbeiten kann",
+      "summary": "OpenAIs neuer persistenter Modus erlaubt GPT-6.3 Astra, bis zu 24 Stunden an einem schwierigen Problem zu arbeiten — zum gleichen Preis wie bisher — und das verändert, was sich zu automatisieren lohnt.",
+      "body": [
+        "Zum ersten Mal kann man einer KI den vollen Einsatz eines Arbeitstages für ein einziges schwieriges Problem zuweisen — und das kostet ungefähr genauso viel wie bisher. Das ist **eine größere Veränderung als es klingt**.",
+        "GPT-6.3 Astra wurde am 11. Dezember mit einem persistenten Modus veröffentlicht, der bis zu 24 Stunden an einer Aufgabe weiterarbeitet. Normale KI-Werkzeuge beantworten eine Frage und hören auf. Dieses Modell prüft zurück, hinterfragt die eigenen Annahmen und wendet Erkenntnisse aus früheren Versuchen auf den nächsten an. Bei einer schwierigen Auswahl mathematischer Forschungsfragen löste es 78,5 % bei 24 Stunden Zeit, gegenüber 67,3 % bei maximaler Standardanstrengung — **elf Prozentpunkte mehr durch mehr Zeit**.",
+        "Der Preis blieb unverändert: 8 Dollar pro Million Eingabe-Token — die kleinen Textbausteine, die die KI liest — und 40 Dollar pro Million Ausgabe-Token, unverändert gegenüber der Vorgängerversion. Man erledigt mehr für dasselbe Geld, solange das Problem wirklich von zusätzlicher Denkzeit profitiert und keine schnelle Antwort benötigt. **Das ist eine echte Wertveränderung**.",
+        "Unabhängige Tests zeigen einige Einschränkungen. Der persistente Modus verbraucht etwa dreimal so viel Rechenleistung wie die Standard-Maximaleinstellung und zeigt bei manchen Tests mehr Halluzinationen. Er eignet sich am besten für Aufgaben, bei denen wiederholtes Ausprobieren wirklich hilft — komplexe Ingenieursprobleme, Code mit vielen Testrunden, Recherchen mit Dutzenden zu prüfenden Wegen. **Für einfache Fragen ist er überdimensioniert**.",
+        "Der praktische Schritt: Schau dir die längsten, iterativsten Aufgaben deines Teams an — Berichte, die viele Quellen prüfen, Code mit vielen Verfeinerungsrunden, Designs mit zahlreichen Iterationen. Das sind die Arbeiten, bei denen 24 Stunden ununterbrochener KI-Einsatz jetzt einen Personentag sparen können. **Probiere es an einer echten Aufgabe** aus, bevor du einen Workflow darum aufbaust."
+      ],
+      "keyFacts": [
+        { "value": "78.5%", "label": "Matheprobleme gelöst im 24-Stunden-persistenten Modus" },
+        { "value": "67.3%", "label": "gleiche Probleme mit Standard-Maximalaufwand gelöst" },
+        { "value": "$8 / $40", "label": "Preis pro Mio. Token, Eingabe / Ausgabe" },
+        { "value": "~3×", "label": "Rechenaufwand vs. Standard-Maximalmodus" }
+      ]
+    },
+    "nl": {
+      "title": "Wat er verandert als een AI de hele dag aan één probleem kan werken",
+      "summary": "OpenAIs nieuwe persistente modus laat GPT-6.3 Astra tot 24 uur aan één moeilijk probleem werken — voor dezelfde prijs als voorheen — en dat verandert wat de moeite waard is om te automatiseren.",
+      "body": [
+        "Voor het eerst kun je een volledige werkdag AI-inzet besteden aan één moeilijk probleem — en dat kost ongeveer hetzelfde als voorheen. Dat is **een grotere verandering dan het klinkt**.",
+        "GPT-6.3 Astra werd op 11 december gelanceerd met een persistente modus die tot 24 uur aan één taak blijft werken. Gewone AI-tools beantwoorden één vraag en stoppen. Dit model gaat terug, stelt zijn eigen aannames ter discussie en past lessen van eerdere pogingen toe op de volgende. Op een set moeilijke wiskundige onderzoeksvragen loste het 78,5% op met 24 uur tijd, tegenover 67,3% bij de standaard maximale inzet — **elf procentpunten meer door meer tijd**.",
+        "De prijs bleef gelijk: $8 per miljoen invoertokens — de kleine stukjes tekst die de AI leest — en $40 per miljoen uitvoertokens, ongewijzigd ten opzichte van de vorige versie. Je bereikt meer voor hetzelfde geld, zolang het probleem echt baat heeft bij extra denktijd in plaats van een snel antwoord. **Dat is een echte waardeverandering**.",
+        "Onafhankelijke tests voegen enige nuance toe. De persistente modus gebruikt ruwweg drie keer zoveel rekenkracht als de standaard maximale instelling en hallucineert meer bij sommige tests. Het is het meest geschikt voor taken waarbij herhaald proberen echt helpt — complexe engineeringsproblemen, code die vele testronden nodig heeft, onderzoek waarbij tientallen paden moeten worden gecheckt. **Voor eenvoudige vragen is het overdreven**.",
+        "De praktische stap: kijk naar de langste, meest iteratieve taken van je team — rapporten die veel bronnen controleren, code die vele verfijningsrondes nodig heeft, ontwerpen die door veel rondes gaan. Dat zijn de klussen waarbij 24 uur ononderbroken AI-inzet nu een personeelsdag kan besparen. **Probeer het op één echte taak** voordat je er een workflow omheen bouwt."
+      ],
+      "keyFacts": [
+        { "value": "78.5%", "label": "wiskundeproblemen opgelost in 24-uurs persistente modus" },
+        { "value": "67.3%", "label": "zelfde problemen bij standaard maximale inzet" },
+        { "value": "$8 / $40", "label": "prijs per miljoen tokens, invoer / uitvoer" },
+        { "value": "~3×", "label": "rekenkracht vergeleken met standaard max-modus" }
+      ]
+    },
+    "es": {
+      "title": "Qué cambia cuando una IA puede trabajar todo el día en un solo problema",
+      "summary": "El nuevo modo persistente de OpenAI permite a GPT-6.3 Astra trabajar hasta 24 horas en un problema difícil — al mismo precio que antes — y eso cambia qué vale la pena automatizar.",
+      "body": [
+        "Por primera vez, puedes asignarle a una IA el esfuerzo de un día completo de trabajo en un único problema difícil — y eso cuesta aproximadamente lo mismo que antes. Eso es **un cambio más grande de lo que parece**.",
+        "GPT-6.3 Astra se lanzó el 11 de diciembre con un modo persistente que sigue trabajando en una sola tarea hasta 24 horas. Las herramientas de IA normales responden una pregunta y se detienen. Esta vuelve atrás, cuestiona sus propias suposiciones y aplica las lecciones de los intentos anteriores al siguiente. En un conjunto de difíciles problemas de investigación matemática, resolvió el 78,5% con 24 horas de tiempo, frente al 67,3% con el ajuste estándar de máximo esfuerzo — **once puntos porcentuales más solo por tener más tiempo**.",
+        "El precio no cambió: $8 por millón de tokens de entrada — los pequeños fragmentos de texto que el modelo lee — y $40 por millón de tokens de salida, igual que la versión anterior. Consigues más por el mismo gasto, siempre que el problema se beneficie realmente del tiempo adicional de razonamiento en lugar de una respuesta rápida. **Eso es un cambio real de valor**.",
+        "Las pruebas independientes añaden algo de cautela. El modo persistente usa aproximadamente tres veces la capacidad de cómputo del ajuste estándar de máximo esfuerzo, y muestra más alucinaciones en algunas pruebas. Es más adecuado para tareas donde la prueba y error repetida realmente ayuda — problemas de ingeniería complejos, código que necesita muchas rondas de prueba, investigación donde hay que revisar decenas de caminos. **Para preguntas simples, es excesivo**.",
+        "El movimiento práctico: observa las tareas más largas e iterativas de tu equipo — informes que revisan muchas fuentes, código que necesita múltiples refinamientos, diseños que pasan por muchas rondas. Esos son los trabajos donde 24 horas de esfuerzo continuo de IA ahora podrían ahorrar un día de trabajo. **Pruébalo con una tarea real** antes de construir un flujo de trabajo alrededor de ello."
+      ],
+      "keyFacts": [
+        { "value": "78.5%", "label": "problemas de investigación matemática resueltos en modo persistente" },
+        { "value": "67.3%", "label": "mismos problemas con esfuerzo máximo estándar" },
+        { "value": "$8 / $40", "label": "precio por millón de tokens, entrada / salida" },
+        { "value": "~3×", "label": "cómputo usado vs. modo máximo estándar" }
+      ]
+    },
+    "fr": {
+      "title": "Ce qui change quand une IA peut travailler toute la journée sur un seul problème",
+      "summary": "Le nouveau mode persistant d'OpenAI permet à GPT-6.3 Astra de travailler jusqu'à 24 heures sur un problème difficile — au même prix qu'avant — et ça change ce qui vaut la peine d'être automatisé.",
+      "body": [
+        "Pour la première fois, on peut confier à une IA une journée entière de travail sur un seul problème difficile — et ça coûte à peu près la même chose qu'avant. C'est **un changement plus grand qu'il n'y paraît**.",
+        "GPT-6.3 Astra a été lancé le 11 décembre avec un mode persistant qui continue à travailler sur une seule tâche pendant jusqu'à 24 heures. Les outils IA habituels répondent à une question puis s'arrêtent. Celui-ci revient en arrière, remet en question ses propres hypothèses et applique les leçons des tentatives précédentes à la suivante. Sur un ensemble de problèmes de recherche mathématique difficiles, il en a résolu 78,5 % avec 24 heures de temps, contre 67,3 % avec le réglage standard de l'effort maximal — **onze points de pourcentage de plus grâce au temps supplémentaire**.",
+        "Le prix n'a pas changé : $8 par million de tokens en entrée — les petits morceaux de texte que le modèle lit — et $40 par million en sortie, identiques à la version précédente. On fait plus pour le même coût, à condition que le problème bénéficie vraiment du temps de réflexion supplémentaire plutôt que d'une réponse rapide. **C'est un vrai changement de valeur**.",
+        "Les tests indépendants invitent à la prudence. Le mode persistant consomme environ trois fois plus de calcul que le réglage standard maximal, et montre plus d'hallucinations dans certains tests. Il est le plus utile pour les tâches où l'essai-erreur répété aide vraiment — problèmes d'ingénierie complexes, code nécessitant de nombreux cycles de test, recherche où des dizaines de pistes doivent être vérifiées. **Pour les questions simples, c'est disproportionné**.",
+        "La démarche pratique : regardez les tâches les plus longues et les plus itératives de votre équipe — rapports qui vérifient de nombreuses sources, code qui nécessite de nombreux affinements, designs qui passent par de nombreuses rondes. Ce sont les travaux où 24 heures d'effort IA ininterrompu pourraient maintenant économiser une journée-personne. **Essayez-le sur une vraie tâche** avant de bâtir un workflow autour."
+      ],
+      "keyFacts": [
+        { "value": "78.5%", "label": "problèmes de recherche mathématique résolus en mode persistant" },
+        { "value": "67.3%", "label": "mêmes problèmes à l'effort maximal standard" },
+        { "value": "$8 / $40", "label": "prix par million de tokens, entrée / sortie" },
+        { "value": "~3×", "label": "calcul utilisé vs. mode max standard" }
+      ]
+    },
+    "ar": {
+      "title": "ما الذي يتغير حين يستطيع الذكاء الاصطناعي العمل طوال اليوم على مشكلة واحدة",
+      "summary": "يتيح الوضع الدائم الجديد من OpenAI لـGPT-6.3 Astra العمل حتى 24 ساعة على مشكلة صعبة واحدة — بالسعر نفسه — مما يغير ما يستحق الأتمتة.",
+      "body": [
+        "لأول مرة، يمكنك تخصيص جهد يوم عمل كامل من الذكاء الاصطناعي لمشكلة صعبة واحدة — وتكلفة ذلك تقريباً مثل السابق. هذا **تغيير أكبر مما يبدو**.",
+        "أُطلق GPT-6.3 Astra في الحادي عشر من ديسمبر بوضع دائم يواصل العمل على مهمة واحدة حتى 24 ساعة. أدوات الذكاء الاصطناعي العادية تُجيب على سؤال واحد ثم تتوقف. هذا النموذج يعود، يشكك في افتراضاته، ويطبق دروس المحاولات السابقة على التالية. في مجموعة من مسائل بحثية رياضية صعبة، حل النموذج 78.5% منها مع 24 ساعة، مقارنةً بـ67.3% عند أقصى جهد قياسي — **أحد عشر نقطة مئوية إضافية بفضل مزيد من الوقت**.",
+        "السعر لم يتغير: 8 دولارات لكل مليون رمز دخل — القطع الصغيرة من النص التي يقرأها النموذج — و40 دولاراً لكل مليون رمز خرج، دون تغيير عن الإصدار السابق. تُنجز أكثر بالمبلغ نفسه، طالما أن المشكلة تستفيد فعلاً من وقت تفكير إضافي لا من إجابة سريعة. **هذا تغيير حقيقي في القيمة**.",
+        "تُضيف الاختبارات المستقلة بعض الحذر. الوضع الدائم يستهلك ما يقارب ثلاثة أضعاف القدرة الحسابية مقارنة بالإعداد القياسي الأقصى، ويُظهر مزيداً من الهلوسات في بعض الاختبارات. يناسب بشكل أفضل المهام التي تستفيد فعلاً من التجربة والخطأ المتكرر — مشاكل هندسية معقدة، كود يحتاج جولات اختبار عديدة، أبحاث تستلزم فحص عشرات المسارات. **للأسئلة البسيطة، هو مبالغة**.",
+        "الخطوة العملية: انظر إلى أطول المهام وأكثرها تكراراً في فريقك — تقارير تفحص مصادر عديدة، كود يحتاج تحسينات متعددة، تصاميم تمر بجولات عديدة. هذه هي الأعمال التي قد يوفر فيها 24 ساعة متواصلة من الذكاء الاصطناعي يوم عمل كاملاً لشخص. **جربه على مهمة حقيقية واحدة** قبل بناء سير عمل كامل حوله."
+      ],
+      "keyFacts": [
+        { "value": "78.5%", "label": "مسائل رياضية بحثية حُلّت في الوضع الدائم (24 ساعة)" },
+        { "value": "67.3%", "label": "المسائل نفسها بأقصى جهد قياسي" },
+        { "value": "$8 / $40", "label": "السعر لكل مليون رمز، دخل / خرج" },
+        { "value": "~3×", "label": "القدرة الحسابية مقارنةً بالوضع القياسي الأقصى" }
+      ]
+    }
+  }
+}
