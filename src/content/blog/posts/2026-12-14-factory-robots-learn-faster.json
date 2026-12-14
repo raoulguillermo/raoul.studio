@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-14-factory-robots-learn-faster",
+  "date": "2026-12-14",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "TechCrunch — Reflection Robotics' new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    },
+    {
+      "title": "SiliconANGLE — Reflection Robotics launches with new model to revolutionize electronics manufacturing",
+      "url": "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "What happens when teaching a factory robot takes a day, not a year",
+      "summary": "A startup just showed that a factory robot can learn a new job from one 30-minute demonstration, cutting what used to cost a year and millions of dollars down to an afternoon.",
+      "body": [
+        "Most factory robots can only do one job. Programming them to do something new — sorting a different part, screwing in a different kind of fastener — usually takes **six to twelve months and millions of dollars**. That is why 72% of manufacturing steps are still done by hand. The cost to change what a robot does is simply too high for most factories.",
+        "A Seattle startup called Reflection Robotics thinks it has a shortcut. This week, the company unveiled RM-1, a software model that plugs into existing robot arms and **learns a new task from a single demonstration**. A factory worker shows the robot what to do once — place this circuit board here, tighten this screw — and the model takes over. Reflection says the robot reaches a 99% success rate on a new job after one 30-minute session.",
+        "The three co-founders came from Nvidia and Meta, where they spent years teaching robots to work in real, messy factory conditions. RM-1 runs directly on the robot with no internet connection needed, and was trained on tens of thousands of hours of real video footage rather than computer simulations. That **bet on real-world data** is what sets Reflection apart from many competitors who rely on artificially generated training scenarios.",
+        "If you build or sell a product with any physical manufacturing step, the cost of automating that step just got much lower. The technology is early, and Reflection is working with only a small number of manufacturers right now. But the direction is clear: **automating physical work is getting faster and cheaper**. Businesses that spot this shift early — whether as a customer, a partner, or a competitor — will have a real advantage."
+      ],
+      "keyFacts": [
+        { "value": "6–12 months", "label": "old setup time for new factory automation" },
+        { "value": "30 minutes", "label": "time RM-1 needs to learn a new task" },
+        { "value": "72%", "label": "manufacturing steps still done by hand" },
+        { "value": "$12M", "label": "seed funding Reflection Robotics raised" }
+      ]
+    },
+    "de": {
+      "title": "Was es bedeutet, wenn ein Fabrikroboter eine neue Aufgabe in einem Tag lernt, nicht in einem Jahr",
+      "summary": "Ein Start-up hat gezeigt, dass ein Fabrikroboter eine neue Aufgabe nach einer einzigen 30-minütigen Vorführung erlernen kann — was bisher ein Jahr und Millionen kostete, dauert jetzt einen Nachmittag.",
+      "body": [
+        "Die meisten Fabrikroboter können nur eine einzige Aufgabe erledigen. Sie umzuprogrammieren dauert in der Regel **sechs bis zwölf Monate und Millionen von Dollar**. Deshalb erledigen Menschen in der Produktion noch immer 72 Prozent der Arbeit von Hand — die Kosten für eine Umstellung sind für die meisten Betriebe einfach zu hoch.",
+        "Das Start-up Reflection Robotics aus Seattle hat jetzt RM-1 vorgestellt, ein Softwaremodell für bestehende Roboterarme, das **eine neue Aufgabe aus einer einzigen Vorführung lernt**. Ein Fabrikmitarbeiter zeigt dem Roboter einmal, was zu tun ist — diese Leiterplatte hier einlegen, diese Schraube festziehen — und das Modell übernimmt. Das Unternehmen sagt, dass RM-1 nach einer 30-minütigen Sitzung eine Genauigkeit von 99 Prozent bei einem neuen Job erreicht.",
+        "Die drei Mitgründer kommen von Nvidia und Meta, wo sie jahrelang daran gearbeitet haben, Robotern das Arbeiten in realen, unordentlichen Fabrikumgebungen beizubringen. RM-1 läuft direkt auf dem Roboter — keine Internetverbindung nötig — und wurde auf zehntausenden Stunden echtem Videomaterial trainiert, nicht auf Computersimulationen. Diese **Wette auf reale Daten** unterscheidet Reflection von vielen Mitbewerbern, die auf künstlich erzeugte Trainingsszenarien setzen.",
+        "Wer ein Produkt mit einem physischen Fertigungsschritt entwickelt oder verkauft, für den sind die Kosten der Automatisierung gerade deutlich gesunken. Die Technologie ist noch früh und bei wenigen Herstellern im Einsatz. Aber die Richtung ist klar: **Physische Arbeit zu automatisieren wird schneller und günstiger**. Unternehmen, die diesen Wandel früh erkennen — als Kunde, Partner oder Wettbewerber — verschaffen sich einen echten Vorteil."
+      ],
+      "keyFacts": [
+        { "value": "6–12 Monate", "label": "bisherige Einrichtungszeit für neue Fabrikautomatisierung" },
+        { "value": "30 Minuten", "label": "Zeit, die RM-1 zum Erlernen einer neuen Aufgabe braucht" },
+        { "value": "72%", "label": "Fertigungsschritte noch von Hand erledigt" },
+        { "value": "12 Mio. $", "label": "Seed-Finanzierung von Reflection Robotics" }
+      ]
+    },
+    "nl": {
+      "title": "Wat het betekent als een fabrieksrobot een nieuwe taak leert in een dag, niet in een jaar",
+      "summary": "Een startup heeft aangetoond dat een fabrieksrobot een nieuwe taak kan leren na één demonstratie van 30 minuten — iets wat vroeger een jaar en miljoenen kostte, duurt nu een middag.",
+      "body": [
+        "De meeste fabrieksrobots kunnen maar één taak uitvoeren. Hen iets nieuws leren — een ander onderdeel sorteren, een andere schroef vastdraaien — kost doorgaans **zes tot twaalf maanden en miljoenen dollars**. Dat is waarom 72% van de productiehandelingen nog steeds met de hand wordt gedaan. De omschakelingskosten zijn voor de meeste fabrieken gewoon te hoog.",
+        "Het Seattlese startup Reflection Robotics presenteerde RM-1, een softwaremodel voor bestaande robotarmen dat **een nieuwe taak leert van één enkele demonstratie**. Een fabrieksmedewerker laat de robot eenmalig zien wat er gedaan moet worden — deze printplaat hier plaatsen, deze schroef vastzetten — en het model neemt het over. Reflection zegt dat de robot na één sessie van 30 minuten een nauwkeurigheid van 99% bereikt.",
+        "De drie medeoprichters kwamen van Nvidia en Meta, waar ze jarenlang werkten aan robots die in rommelige, echte fabrieksomstandigheden kunnen opereren. RM-1 draait direct op de robot — geen internetverbinding nodig — en werd getraind op tienduizenden uren echte videobeelden, niet op computersimulaties. Die **gok op echte data** onderscheidt Reflection van veel concurrenten die sterk leunen op kunstmatig gegenereerde trainingsscenario's.",
+        "Als je een product bouwt of verkoopt met een fysieke productiestap, zijn de kosten om die stap te automatiseren zojuist flink gedaald. De technologie is pril en Reflection werkt vooralsnog met slechts een handvol fabrikanten. Maar de richting is duidelijk: **fysiek werk automatiseren wordt sneller en goedkoper**. Bedrijven die deze verschuiving vroeg herkennen — als klant, partner of concurrent — hebben een echt voordeel."
+      ],
+      "keyFacts": [
+        { "value": "6–12 maanden", "label": "oude insteltijd voor nieuwe fabrieksautomatisering" },
+        { "value": "30 minuten", "label": "tijd die RM-1 nodig heeft om een nieuwe taak te leren" },
+        { "value": "72%", "label": "productiestappen nog met de hand uitgevoerd" },
+        { "value": "$12M", "label": "startfinanciering opgehaald door Reflection Robotics" }
+      ]
+    },
+    "es": {
+      "title": "Qué significa que un robot de fábrica pueda aprender una nueva tarea en un día, no en un año",
+      "summary": "Una startup acaba de demostrar que un robot de fábrica puede aprender una nueva tarea tras una sola demostración de 30 minutos, reduciendo lo que antes costaba un año y millones a una tarde.",
+      "body": [
+        "La mayoría de los robots industriales solo pueden hacer una cosa. Reprogramarlos para algo nuevo — clasificar una pieza distinta, apretar un tornillo diferente — suele llevar **seis a doce meses y millones de dólares**. Por eso el 72% de los pasos de fabricación todavía se hacen a mano. El coste de cambiar lo que hace un robot es sencillamente demasiado alto para la mayoría de las fábricas.",
+        "Una startup de Seattle llamada Reflection Robotics presentó RM-1, un modelo de software que se conecta a brazos robóticos existentes y **aprende una nueva tarea con una sola demostración**. Un operario de fábrica le muestra al robot una vez lo que hay que hacer — colocar esta placa aquí, apretar este tornillo — y el modelo se hace cargo. Reflection afirma que el robot alcanza un 99% de precisión en una nueva tarea tras una sesión de 30 minutos.",
+        "Los tres cofundadores vienen de Nvidia y Meta, donde pasaron años enseñando a robots a trabajar en entornos reales y desordenados. RM-1 se ejecuta directamente en el robot — sin necesidad de conexión a internet — y fue entrenado con decenas de miles de horas de vídeo real, no de simulaciones por ordenador. Esa **apuesta por datos reales** es lo que distingue a Reflection de muchos competidores que dependen en gran medida de escenarios de entrenamiento generados artificialmente.",
+        "Si construyes o vendes un producto con algún paso de fabricación física, el coste de automatizar ese paso acaba de bajar considerablemente. La tecnología es todavía incipiente y Reflection trabaja por ahora con un número reducido de fabricantes. Pero la dirección es clara: **automatizar el trabajo físico es cada vez más rápido y barato**. Las empresas que detecten este cambio pronto — como cliente, socio o competidor — tendrán una ventaja real."
+      ],
+      "keyFacts": [
+        { "value": "6–12 meses", "label": "tiempo antiguo para configurar nueva automatización" },
+        { "value": "30 minutos", "label": "tiempo que necesita RM-1 para aprender una tarea nueva" },
+        { "value": "72%", "label": "pasos de fabricación aún hechos a mano" },
+        { "value": "$12M", "label": "financiación inicial recaudada por Reflection Robotics" }
+      ]
+    },
+    "fr": {
+      "title": "Ce que ça change quand un robot industriel peut apprendre un nouveau travail en un jour, pas en un an",
+      "summary": "Une startup vient de montrer qu'un robot d'usine peut apprendre une nouvelle tâche après une seule démonstration de 30 minutes, réduisant ce qui coûtait un an et des millions à quelques heures.",
+      "body": [
+        "La plupart des robots industriels ne savent faire qu'une chose. Les reprogrammer pour une nouvelle tâche — trier une autre pièce, visser un autre type de fixation — prend en général **six à douze mois et des millions de dollars**. C'est pourquoi 72 % des opérations de fabrication sont encore réalisées à la main. Le coût du changement est simplement trop élevé pour la plupart des usines.",
+        "Une startup de Seattle appelée Reflection Robotics vient de dévoiler RM-1, un modèle logiciel qui se connecte aux bras robotisés existants et **apprend une nouvelle tâche à partir d'une seule démonstration**. Un opérateur montre une fois au robot ce qu'il faut faire — poser cette carte électronique ici, visser ce boulon — et le modèle prend le relais. Reflection affirme que le robot atteint un taux de réussite de 99 % sur une nouvelle tâche après une session de 30 minutes.",
+        "Les trois cofondateurs viennent de Nvidia et Meta, où ils ont passé des années à apprendre aux robots à travailler dans des environnements d'usine réels et désordonnés. RM-1 fonctionne directement sur le robot — sans connexion internet — et a été entraîné sur des dizaines de milliers d'heures de vidéo réelle, et non de simulations informatiques. Ce **pari sur les données réelles** distingue Reflection de nombreux concurrents qui s'appuient largement sur des scénarios d'entraînement générés artificiellement.",
+        "Si vous concevez ou vendez un produit comportant une étape de fabrication physique, le coût de son automatisation vient de baisser considérablement. La technologie est encore naissante et Reflection travaille pour l'instant avec un petit nombre de fabricants. Mais la direction est claire : **automatiser le travail physique devient plus rapide et moins cher**. Les entreprises qui repèrent ce changement tôt — en tant que client, partenaire ou concurrent — auront un avantage réel."
+      ],
+      "keyFacts": [
+        { "value": "6–12 mois", "label": "délai ancien pour mettre en place une nouvelle automatisation" },
+        { "value": "30 minutes", "label": "temps nécessaire à RM-1 pour apprendre une nouvelle tâche" },
+        { "value": "72%", "label": "étapes de fabrication encore faites à la main" },
+        { "value": "12 M$", "label": "financement d'amorçage levé par Reflection Robotics" }
+      ]
+    },
+    "ar": {
+      "title": "ماذا يعني أن يتعلم روبوت المصنع مهمة جديدة في يوم واحد لا في عام كامل",
+      "summary": "أثبتت شركة ناشئة أن روبوت المصنع يمكنه تعلم مهمة جديدة من عرض توضيحي واحد مدته 30 دقيقة، مما يختصر ما كان يستغرق عاماً وملايين الدولارات إلى بضع ساعات.",
+      "body": [
+        "معظم روبوتات المصانع لا تستطيع سوى أداء مهمة واحدة. إعادة برمجتها لشيء جديد — فرز قطعة مختلفة أو ربط نوع آخر من المسامير — تستغرق عادةً **ستة إلى اثني عشر شهراً وملايين الدولارات**. لهذا السبب لا تزال 72% من خطوات التصنيع تُنفَّذ يدوياً؛ فتكلفة تغيير ما يفعله الروبوت مرتفعة جداً لمعظم المصانع.",
+        "جاءت شركة Reflection Robotics الناشئة من سياتل بـRM-1، وهو نموذج برمجي يتصل بأذرع روبوتية موجودة و**يتعلم مهمة جديدة من عرض توضيحي واحد**. يُظهر عامل في المصنع للروبوت مرة واحدة ما يجب فعله — ضع هذه اللوحة هنا، أحكم هذا البرغي — ثم يتولى النموذج المهمة. تقول الشركة إن الروبوت يصل إلى معدل نجاح 99% في مهمة جديدة بعد جلسة واحدة مدتها 30 دقيقة.",
+        "جاء المؤسسون الثلاثة من Nvidia وMeta، حيث أمضوا سنوات في تعليم الروبوتات العمل في بيئات مصانع فعلية وغير منظمة. يعمل RM-1 مباشرةً على الروبوت دون الحاجة إلى اتصال بالإنترنت، وقد دُرِّب على عشرات الآلاف من ساعات الفيديو الحقيقي لا على محاكاة الحاسوب. هذا **الرهان على البيانات الواقعية** هو ما يُميّز Reflection عن كثير من المنافسين الذين يعتمدون اعتماداً كبيراً على سيناريوهات تدريب مُولَّدة اصطناعياً.",
+        "إن كنت تبني منتجاً أو تبيعه وفيه خطوة تصنيع مادية، فقد انخفضت تكلفة أتمتة تلك الخطوة انخفاضاً ملحوظاً. التكنولوجيا لا تزال في مراحلها الأولى وتعمل Reflection حالياً مع عدد محدود من الشركات المصنّعة. لكن الاتجاه واضح: **أتمتة العمل المادي تصبح أسرع وأرخص**. الشركات التي ترصد هذا التحول مبكراً — سواء كعميل أو شريك أو منافس — ستمتلك ميزة حقيقية."
+      ],
+      "keyFacts": [
+        { "value": "6–12 شهراً", "label": "الوقت المعتاد لإعداد أتمتة مصنع جديدة" },
+        { "value": "30 دقيقة", "label": "الوقت الذي يحتاجه RM-1 لتعلم مهمة جديدة" },
+        { "value": "72%", "label": "خطوات التصنيع التي لا تزال تُنفَّذ يدوياً" },
+        { "value": "12 مليون دولار", "label": "التمويل الأولي الذي جمعته Reflection Robotics" }
+      ]
+    }
+  }
+}
