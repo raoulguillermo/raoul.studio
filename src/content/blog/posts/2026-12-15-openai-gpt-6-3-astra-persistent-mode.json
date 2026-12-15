@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-15-openai-gpt-6-3-astra-persistent-mode",
+  "date": "2026-12-15",
+  "tags": ["ai"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "VentureBeat — OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    },
+    {
+      "title": "MacRumors — OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "The AI That Works While You Sleep",
+      "summary": "OpenAI's GPT-6.3 Astra can now run for more than 24 hours on a single task, and that changes what you can actually hand off to a machine.",
+      "body": [
+        "For years, AI tools have worked like a fast employee who needs new instructions every few minutes. OpenAI changed that this week. GPT-6.3 Astra, released on December 11, comes with **a persistent mode that can run for more than 24 hours** on one task — without you asking again.",
+        "The model also gained two genuinely new abilities: it can now **hear audio directly** — picking up tone, background noise, and pauses, not just reading a text transcript — and it can watch video. A model that understands a voice call differently from a typed summary is a different kind of tool.",
+        "The numbers back this up. In open math research, the persistent mode solved 78.5% of hard problems given 13 hours to work. The same model at normal effort solved 67.3%. The price did not change — $8 per million input tokens, $40 per million output — so **the ceiling got higher at no extra cost**.",
+        "If you run any multi-step process today that needs human check-ins — research, code review, financial modeling, compliance checks — test whether persistent mode can run it in one go. It won't always finish, but the cases where it does are now genuinely common. **The tasks worth automating just got longer.**"
+      ],
+      "keyFacts": [
+        { "value": "3×", "label": "more usage for Plus, Pro and Business users" },
+        { "value": "$8 / $40", "label": "API price per million tokens, in/out, unchanged" },
+        { "value": "78.5%", "label": "hard math problems solved in persistent mode" },
+        { "value": "24+ hours", "label": "max single-task runtime" }
+      ]
+    },
+    "de": {
+      "title": "Die KI, die arbeitet, während du schläfst",
+      "summary": "OpenAIs GPT-6.3 Astra kann jetzt mehr als 24 Stunden an einer einzigen Aufgabe arbeiten – und das verändert, was man einer Maschine wirklich übergeben kann.",
+      "body": [
+        "KI-Tools haben jahrelang wie ein schneller Mitarbeiter gearbeitet, dem man alle paar Minuten neue Anweisungen geben musste. OpenAI hat das diese Woche geändert. GPT-6.3 Astra, veröffentlicht am 11. Dezember, kommt mit **einem persistenten Modus, der mehr als 24 Stunden läuft** — an einer einzigen Aufgabe, ohne dass man es erneut beauftragen muss.",
+        "Das Modell hat auch zwei echte neue Fähigkeiten gewonnen: Es kann jetzt **Audio direkt hören** — Tonfall, Hintergrundgeräusche und Pausen aufnehmen, nicht nur einen Texttranskript lesen — und es kann Videos ansehen. Ein Modell, das ein Gespräch anders versteht als eine geschriebene Zusammenfassung, ist ein anderes Werkzeug.",
+        "Die Zahlen bestätigen das. In offener mathematischer Forschung löste der persistente Modus 78,5 % schwieriger Probleme in 13 Stunden. Das gleiche Modell im normalen Betrieb löste 67,3 %. Der Preis blieb unverändert — 8 $ pro Million Eingabe-Token, 40 $ pro Million Ausgabe-Token — also **wurde die Obergrenze ohne Mehrkosten angehoben**.",
+        "Wenn Sie heute mehrstufige Prozesse betreiben, die menschliche Eingriffe erfordern — Recherche, Code-Review, Finanzmodellierung, Compliance-Prüfungen — testen Sie, ob der persistente Modus das in einem Durchgang erledigen kann. Er wird nicht immer fertig werden, aber die Fälle, in denen er es tut, sind inzwischen wirklich häufig. **Die Aufgaben, die sich zu automatisieren lohnen, sind gerade länger geworden.**"
+      ],
+      "keyFacts": [
+        { "value": "3×", "label": "mehr Nutzungskontingent für Plus-, Pro- und Business-Nutzer" },
+        { "value": "$8 / $40", "label": "API-Preis pro Million Token (Ein-/Ausgabe), unverändert" },
+        { "value": "78.5%", "label": "schwere Mathe-Probleme im persistenten Modus gelöst" },
+        { "value": "24+ hours", "label": "maximale Laufzeit für eine Aufgabe" }
+      ]
+    },
+    "nl": {
+      "title": "De AI die werkt terwijl jij slaapt",
+      "summary": "OpenAI's GPT-6.3 Astra kan nu meer dan 24 uur aaneengesloten aan één taak werken – en dat verandert wat je écht aan een machine kunt overdragen.",
+      "body": [
+        "AI-tools hebben jarenlang gewerkt als een snelle medewerker die elke paar minuten nieuwe instructies nodig heeft. OpenAI heeft dat deze week veranderd. GPT-6.3 Astra, uitgebracht op 11 december, heeft **een persistente modus die meer dan 24 uur draait** aan één taak — zonder dat je opnieuw hoeft te vragen.",
+        "Het model heeft ook twee echte nieuwe vaardigheden gekregen: het kan nu **audio direct horen** — toon, achtergrondgeluid en pauzes opvangen, niet alleen een teksttranscript lezen — en het kan video bekijken. Een model dat een gesprek anders begrijpt dan een getypte samenvatting is een ander soort gereedschap.",
+        "De cijfers bevestigen dit. In open wiskundig onderzoek loste de persistente modus 78,5% van de moeilijke problemen op in 13 uur. Hetzelfde model op normale inspanning loste 67,3% op. De prijs veranderde niet — $8 per miljoen invoertokens, $40 per miljoen uitvoertokens — dus **het plafond werd hoger zonder extra kosten**.",
+        "Als je vandaag meerstappenprocessen uitvoert die menselijk toezicht nodig hebben — onderzoek, code review, financiële modellering, compliance controles — test dan of de persistente modus ze in één keer kan afhandelen. Het zal niet altijd lukken, maar de gevallen waarin het wel lukt zijn nu echt gebruikelijk. **De taken die automatiseren waard zijn, zijn net langer geworden.**"
+      ],
+      "keyFacts": [
+        { "value": "3×", "label": "meer gebruik voor Plus-, Pro- en Business-gebruikers" },
+        { "value": "$8 / $40", "label": "API-prijs per miljoen tokens (in/uit), ongewijzigd" },
+        { "value": "78.5%", "label": "moeilijke wiskunde-problemen opgelost in persistente modus" },
+        { "value": "24+ hours", "label": "maximale looptijd voor één taak" }
+      ]
+    },
+    "es": {
+      "title": "La IA que trabaja mientras duermes",
+      "summary": "GPT-6.3 Astra de OpenAI puede ahora trabajar durante más de 24 horas en una sola tarea, y eso cambia lo que realmente puedes delegar a una máquina.",
+      "body": [
+        "Durante años, las herramientas de IA funcionaron como un empleado rápido que necesita nuevas instrucciones cada pocos minutos. OpenAI cambió eso esta semana. GPT-6.3 Astra, lanzado el 11 de diciembre, incluye **un modo persistente que puede ejecutarse durante más de 24 horas** en una sola tarea, sin que tengas que pedirle nada más.",
+        "El modelo también ganó dos capacidades genuinamente nuevas: ahora puede **escuchar audio directamente** — captando tono, ruido de fondo y pausas, no solo leer una transcripción de texto — y puede ver video. Un modelo que entiende una llamada de voz de manera diferente a un resumen escrito es una herramienta de otra clase.",
+        "Los números lo confirman. En investigación matemática abierta, el modo persistente resolvió el 78,5 % de los problemas difíciles en 13 horas. El mismo modelo en esfuerzo normal resolvió el 67,3 %. El precio no cambió — $8 por millón de tokens de entrada, $40 por millón de salida — así que **el techo subió sin coste adicional**.",
+        "Si hoy ejecutas algún proceso de múltiples pasos que necesita supervisión humana — investigación, revisión de código, modelos financieros, verificación de cumplimiento — prueba si el modo persistente puede hacerlo en una sola ejecución. No siempre terminará, pero los casos en que sí lo hace son ahora genuinamente frecuentes. **Las tareas que vale la pena automatizar acaban de hacerse más largas.**"
+      ],
+      "keyFacts": [
+        { "value": "3×", "label": "más uso para usuarios Plus, Pro y Business" },
+        { "value": "$8 / $40", "label": "precio API por millón de tokens (entrada/salida), sin cambios" },
+        { "value": "78.5%", "label": "problemas matemáticos difíciles resueltos en modo persistente" },
+        { "value": "24+ hours", "label": "duración máxima en una sola tarea" }
+      ]
+    },
+    "fr": {
+      "title": "L'IA qui travaille pendant que vous dormez",
+      "summary": "Le GPT-6.3 Astra d'OpenAI peut désormais travailler plus de 24 heures d'affilée sur une seule tâche – et cela change ce qu'on peut vraiment confier à une machine.",
+      "body": [
+        "Pendant des années, les outils d'IA ont fonctionné comme un employé rapide qui a besoin de nouvelles instructions toutes les quelques minutes. OpenAI a changé cela cette semaine. GPT-6.3 Astra, sorti le 11 décembre, propose **un mode persistant capable de tourner plus de 24 heures** sur une seule tâche — sans que vous ayez à relancer quoi que ce soit.",
+        "Le modèle a aussi gagné deux vraies nouvelles capacités : il peut désormais **écouter l'audio directement** — saisir le ton, les bruits de fond et les pauses, pas seulement lire une transcription — et il peut regarder des vidéos. Un modèle qui comprend un appel vocal différemment d'un résumé écrit est un outil d'une autre nature.",
+        "Les chiffres le confirment. En recherche mathématique ouverte, le mode persistant a résolu 78,5 % des problèmes difficiles en 13 heures. Le même modèle en mode normal en a résolu 67,3 %. Le prix n'a pas changé — 8 $ par million de tokens en entrée, 40 $ en sortie — donc **le plafond a monté sans coût supplémentaire**.",
+        "Si vous gérez aujourd'hui des processus en plusieurs étapes qui nécessitent des interventions humaines — recherche, revue de code, modélisation financière, contrôle de conformité — testez si le mode persistant peut les exécuter en une seule fois. Il n'ira pas toujours jusqu'au bout, mais les cas où il y arrive sont désormais réellement courants. **Les tâches qui méritent d'être automatisées viennent de s'allonger.**"
+      ],
+      "keyFacts": [
+        { "value": "3×", "label": "plus d'usage pour les abonnés Plus, Pro et Business" },
+        { "value": "$8 / $40", "label": "prix API par million de tokens, entrée/sortie, inchangé" },
+        { "value": "78.5%", "label": "problèmes de maths difficiles résolus en mode persistant" },
+        { "value": "24+ hours", "label": "durée maximale d'une seule tâche" }
+      ]
+    },
+    "ar": {
+      "title": "الذكاء الاصطناعي الذي يعمل بينما أنت نائم",
+      "summary": "يستطيع GPT-6.3 Astra من OpenAI الآن العمل لأكثر من 24 ساعة متواصلة على مهمة واحدة، وهذا يغير ما يمكنك فعلاً تفويضه إلى الآلة.",
+      "body": [
+        "عملت أدوات الذكاء الاصطناعي لسنوات مثل موظف سريع يحتاج إلى تعليمات جديدة كل بضع دقائق. غيّرت OpenAI ذلك هذا الأسبوع. يأتي GPT-6.3 Astra، الذي صدر في 11 ديسمبر، مع **وضع مستمر يمكنه العمل لأكثر من 24 ساعة** على مهمة واحدة دون الحاجة إلى أي طلب إضافي منك.",
+        "اكتسب النموذج أيضاً قدرتين جديدتين حقيقيتين: أصبح بإمكانه الآن **سماع الصوت مباشرةً** — التقاط نبرة الكلام والأصوات الخلفية والتوقفات، لا مجرد قراءة نص مكتوب — ويستطيع كذلك مشاهدة الفيديو. النموذج الذي يفهم مكالمة صوتية بشكل مختلف عن ملخص مكتوب هو أداة من نوع آخر.",
+        "الأرقام تؤكد ذلك. في أبحاث الرياضيات المفتوحة، حلّ الوضع المستمر 78.5% من المسائل الصعبة في 13 ساعة، مقارنةً بـ 67.3% للنموذج نفسه في الوضع العادي. لم يتغير السعر — 8 دولارات لكل مليون رمز إدخال و40 دولاراً لكل مليون رمز إخراج — أي أن **السقف ارتفع دون تكلفة إضافية**.",
+        "إذا كنت تُدير اليوم أي عملية متعددة الخطوات تستلزم تدخلاً بشرياً — بحث، أو مراجعة كود، أو نمذجة مالية، أو فحوصات الامتثال — جرّب ما إذا كان الوضع المستمر قادراً على إنهائها دفعةً واحدة. لن يُكملها دائماً، لكن الحالات التي ينجح فيها باتت شائعةً حقاً. **المهام التي تستحق الأتمتة أصبحت أطول الآن.**"
+      ],
+      "keyFacts": [
+        { "value": "3×", "label": "استخدام أكثر لمشتركي Plus وPro وBusiness" },
+        { "value": "$8 / $40", "label": "سعر API لكل مليون رمز (إدخال/إخراج)، دون تغيير" },
+        { "value": "78.5%", "label": "المسائل الصعبة المحلولة في الوضع المستمر" },
+        { "value": "24+ hours", "label": "أقصى مدة لمهمة واحدة" }
+      ]
+    }
+  }
+}
