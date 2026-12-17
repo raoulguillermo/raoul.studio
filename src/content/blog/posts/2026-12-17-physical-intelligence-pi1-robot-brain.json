@@ -1,0 +1,124 @@
+{
+  "slug": "2026-12-17-physical-intelligence-pi1-robot-brain",
+  "date": "2026-12-17",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "The Outpost — Robot AI startup Physical Intelligence raises $1.5 billion and launches Pi 1",
+      "url": "https://theoutpost.ai/news-story/robot-ai-startup-physical-intelligence-raises-1-5-billion-and-launches-pi-1-35297/"
+    },
+    {
+      "title": "Let's Data Science — Physical Intelligence raises $1.5B at $20.6B valuation, unveils π1",
+      "url": "https://letsdatascience.com/news/physical-intelligence-raises-15b-at-206b-valuation-unveils-1-36f91523"
+    },
+    {
+      "title": "Forbes — Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
+      "url": "https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "The Robot Brain Is Now an API",
+      "summary": "Physical Intelligence launched π1, a model that gives any robot a 'brain' via API, the same day it raised $1.5 billion — the clearest sign yet that pluggable robot intelligence is becoming real infrastructure.",
+      "body": [
+        "On December 16, a San Francisco startup called Physical Intelligence did two things at once: raised $1.5 billion and launched **a robot brain you can call via API**. Its new model, π1, is not a robot — it is the thinking layer you wire into one. If you have a robot arm, you can now give it the ability to reason through physical tasks on its own.",
+        "π1 was trained on images, video, text and recordings of real robots at work. It has 8 billion parameters — a measure of how much knowledge the model carries. What makes it unusual is that it can **figure out tasks it was never trained on**: fold laundry, unpack groceries, or assemble parts, by reasoning from what it sees rather than following a fixed script.",
+        "The number to watch is called task horizon — how long a robot works before a human must step in. Eight months ago, the company's best model lasted 39 seconds. π1 reaches nearly seven minutes — **a tenfold jump in eight months**. When this metric hits an hour, unattended robot shifts stop being theory and start being a purchasing decision.",
+        "Investors valued the company at $20.6 billion — 80% higher than earlier this year. They are betting that **the brain layer of robotics becomes infrastructure**, the way cloud computing did a decade ago. This year alone, competitors Skild AI and Neura Robotics each raised more than $1 billion. The race to own this layer is real and moving fast.",
+        "If your business touches physical tasks — picking, packing, assembling, sorting — the right question is not 'will robots ever be good enough?' It is '**when does this API open to everyone**, and what will it cost?' Physical Intelligence is accepting partner applications for the beta right now."
+      ],
+      "keyFacts": [
+        { "value": "$1.5B", "label": "raised in a single round, Dec 16" },
+        { "value": "$20.6B", "label": "company valuation" },
+        { "value": "~7 min", "label": "task horizon, up from 39 sec eight months ago" },
+        { "value": "8B", "label": "parameters in the π1 model" }
+      ]
+    },
+    "de": {
+      "title": "Das Robotergehirn gibt es jetzt als API",
+      "summary": "Physical Intelligence hat π1 veröffentlicht — ein Modell, das jedem Roboter per API ein 'Gehirn' verleiht — und gleichzeitig 1,5 Milliarden Dollar eingesammelt. Das ist das deutlichste Zeichen, dass steckbare Roboterintelligenz zur echten Infrastruktur wird.",
+      "body": [
+        "Am 16. Dezember tat ein Startup aus San Francisco namens Physical Intelligence zwei Dinge gleichzeitig: Es sammelte 1,5 Milliarden Dollar ein und veröffentlichte **ein Robotergehirn, das man per API abrufen kann**. Das neue Modell π1 ist kein Roboter — es ist die Denkschicht, die man in einen einbaut. Wer einen Roboterarm hat, kann ihm nun die Fähigkeit geben, selbstständig durch körperliche Aufgaben zu denken.",
+        "π1 wurde mit Bildern, Videos, Texten und Aufnahmen echter Roboter im Einsatz trainiert. Es hat 8 Milliarden Parameter — ein Maß dafür, wie viel Wissen das Modell trägt. Was es besonders macht: Es kann **Aufgaben lösen, für die es nie trainiert wurde** — Wäsche falten, Einkäufe auspacken oder Teile montieren, indem es aus dem schlussfolgert, was es sieht, statt einem festen Ablauf zu folgen.",
+        "Die wichtige Kennzahl heißt Aufgabenhorizont — wie lange ein Roboter arbeitet, bevor ein Mensch eingreifen muss. Vor acht Monaten hielt das beste Modell des Unternehmens 39 Sekunden durch. π1 erreicht fast sieben Minuten — **ein zehnfacher Sprung in acht Monaten**. Wenn diese Kennzahl eine Stunde erreicht, werden unbeaufsichtigte Roboterschichten zur echten Kaufentscheidung.",
+        "Investoren bewerteten das Unternehmen mit 20,6 Milliarden Dollar — 80 % mehr als noch Anfang des Jahres. Sie wetten darauf, dass **die Gehirnschicht der Robotik zur Infrastruktur wird**, wie es Cloud Computing vor einem Jahrzehnt tat. Allein in diesem Jahr sammelten die Wettbewerber Skild AI und Neura Robotics jeweils mehr als eine Milliarde Dollar ein. Der Wettlauf um diese Schicht ist real und bewegt sich schnell.",
+        "Wenn Ihr Unternehmen physische Aufgaben berührt — Kommissionieren, Verpacken, Montieren, Sortieren — lautet die richtige Frage nicht: 'Werden Roboter je gut genug sein?' Sondern: '**Wann öffnet diese API für alle**, und was wird sie kosten?' Physical Intelligence nimmt bereits Partneranfragen für die Beta entgegen."
+      ],
+      "keyFacts": [
+        { "value": "$1.5B", "label": "in einer Finanzierungsrunde eingesammelt" },
+        { "value": "$20.6B", "label": "Unternehmensbewertung" },
+        { "value": "~7 min", "label": "Aufgabenhorizont, gegenüber 39 Sek. vor 8 Monaten" },
+        { "value": "8B", "label": "Parameter im π1-Modell" }
+      ]
+    },
+    "nl": {
+      "title": "Het robotbrein bestaat nu als API",
+      "summary": "Physical Intelligence lanceerde π1 — een model dat elk robot via een API een 'brein' geeft — op dezelfde dag dat het 1,5 miljard dollar ophaalde. Het duidelijkste signaal tot nu toe dat inplugbare roboterintelligentie echte infrastructuur wordt.",
+      "body": [
+        "Op 16 december deed een Amerikaans startup, Physical Intelligence, twee dingen tegelijk: het haalde 1,5 miljard dollar op én lanceerde **een robotbrein dat je via een API aanroept**. Het nieuwe model π1 is geen robot — het is de denklaag die je in een robot instopt. Als je een robotarm hebt, kun je hem nu het vermogen geven om zelfstandig door fysieke taken te redeneren.",
+        "π1 is getraind op beelden, video, tekst en opnames van echte robots aan het werk. Het heeft 8 miljard parameters — een maat voor hoeveel kennis het model draagt. Wat het bijzonder maakt: het kan **taken uitvoeren waarvoor het nooit getraind is** — was vouwen, boodschappen uitpakken of onderdelen monteren, door te redeneren vanuit wat het ziet in plaats van een vaste routine te volgen.",
+        "Het getal om op te letten heet taaklimiet — hoe lang een robot werkt voordat een mens moet ingrijpen. Acht maanden geleden hield het beste model van het bedrijf 39 seconden vol. π1 haalt bijna zeven minuten — **een tienvoudige sprong in acht maanden**. Zodra dit getal een uur bereikt, worden onbeheerde robotploegen een echte aankoopbeslissing.",
+        "Investeerders waardeerden het bedrijf op 20,6 miljard dollar — 80% hoger dan eerder dit jaar. Ze wedden dat **de breinlaag van robotica infrastructuur wordt**, zoals cloud computing een decennium geleden deed. Alleen al dit jaar haalde elke concurrent Skild AI en Neura Robotics meer dan een miljard dollar op. De race om deze laag te bezitten is reëel en beweegt snel.",
+        "Als uw bedrijf fysieke taken raakt — picken, inpakken, assembleren, sorteren — is de juiste vraag niet 'worden robots ooit goed genoeg?' maar '**wanneer opent deze API voor iedereen**, en wat zal het kosten?' Physical Intelligence accepteert nu al partneraanvragen voor de beta."
+      ],
+      "keyFacts": [
+        { "value": "$1.5B", "label": "opgehaald in één ronde" },
+        { "value": "$20.6B", "label": "bedrijfswaardering" },
+        { "value": "~7 min", "label": "taaklimiet, tegen 39 sec. 8 maanden geleden" },
+        { "value": "8B", "label": "parameters in het π1-model" }
+      ]
+    },
+    "es": {
+      "title": "El cerebro del robot ya existe como API",
+      "summary": "Physical Intelligence lanzó π1 — un modelo que da un 'cerebro' a cualquier robot mediante una API — el mismo día que recaudó 1.500 millones de dólares. La señal más clara hasta ahora de que la inteligencia robótica conectable se está convirtiendo en infraestructura real.",
+      "body": [
+        "El 16 de diciembre, una startup de San Francisco llamada Physical Intelligence hizo dos cosas a la vez: recaudó 1.500 millones de dólares y lanzó **un cerebro robótico que puedes llamar mediante una API**. Su nuevo modelo, π1, no es un robot — es la capa pensante que se le inserta. Si tienes un brazo robótico, ahora puedes darle la capacidad de razonar por sí solo a través de tareas físicas.",
+        "π1 fue entrenado con imágenes, vídeo, texto y grabaciones de robots reales en acción. Tiene 8.000 millones de parámetros — una medida del conocimiento que lleva el modelo. Lo que lo distingue es que puede **resolver tareas para las que nunca fue entrenado**: doblar ropa, desempacar comestibles o ensamblar piezas, razonando a partir de lo que ve en lugar de seguir un guión fijo.",
+        "El número a vigilar se llama horizonte de tarea — cuánto tiempo trabaja un robot antes de que un humano tenga que intervenir. Hace ocho meses, el mejor modelo de la empresa aguantaba 39 segundos. π1 llega a casi siete minutos — **un salto de diez veces en ocho meses**. Cuando esta cifra alcance una hora, los turnos robóticos sin supervisión dejarán de ser teoría para convertirse en una decisión de compra.",
+        "Los inversores valoraron la empresa en 20.600 millones de dólares — un 80% más que a principios de año. Están apostando a que **la capa cerebral de la robótica se volverá infraestructura**, igual que lo hizo la computación en la nube hace una década. Solo este año, los competidores Skild AI y Neura Robotics recaudaron más de 1.000 millones de dólares cada uno. La carrera por controlar esta capa es real y se mueve rápido.",
+        "Si tu negocio toca tareas físicas — recoger, empacar, montar, clasificar — la pregunta correcta no es '¿serán suficientemente buenos los robots algún día?' sino '**¿cuándo abre esta API para todos**, y cuánto costará?' Physical Intelligence ya acepta solicitudes de socios para el programa beta."
+      ],
+      "keyFacts": [
+        { "value": "$1.5B", "label": "recaudados en una sola ronda" },
+        { "value": "$20.6B", "label": "valoración de la empresa" },
+        { "value": "~7 min", "label": "horizonte de tarea, frente a 39 seg. hace 8 meses" },
+        { "value": "8B", "label": "parámetros en el modelo π1" }
+      ]
+    },
+    "fr": {
+      "title": "Le cerveau du robot existe maintenant en API",
+      "summary": "Physical Intelligence a lancé π1 — un modèle qui donne un « cerveau » à n'importe quel robot via une API — le même jour qu'il levait 1,5 milliard de dollars. Le signe le plus clair à ce jour que l'intelligence robotique branchable devient une vraie infrastructure.",
+      "body": [
+        "Le 16 décembre, une startup de San Francisco appelée Physical Intelligence a fait deux choses en même temps : lever 1,5 milliard de dollars et lancer **un cerveau robotique que l'on appelle via une API**. Son nouveau modèle, π1, n'est pas un robot — c'est la couche de réflexion qu'on y connecte. Si vous avez un bras robotique, vous pouvez maintenant lui donner la capacité de raisonner seul sur des tâches physiques.",
+        "π1 a été entraîné sur des images, des vidéos, du texte et des enregistrements de vrais robots au travail. Il possède 8 milliards de paramètres — une mesure de la connaissance que porte le modèle. Ce qui le distingue : il peut **résoudre des tâches pour lesquelles il n'a jamais été entraîné** — plier du linge, déballer des courses ou assembler des pièces, en raisonnant à partir de ce qu'il voit plutôt qu'en suivant un script.",
+        "Le chiffre à surveiller s'appelle l'horizon de tâche — combien de temps un robot travaille avant qu'un humain doive intervenir. Il y a huit mois, le meilleur modèle de l'entreprise tenait 39 secondes. π1 atteint presque sept minutes — **un bond de dix fois en huit mois**. Quand cet indicateur atteindra une heure, les postes robotiques sans surveillance cesseront d'être de la théorie.",
+        "Les investisseurs ont valorisé l'entreprise à 20,6 milliards de dollars — 80 % de plus que début d'année. Ils parient que **la couche « cerveau » de la robotique deviendra de l'infrastructure**, comme l'a fait le cloud computing il y a dix ans. Cette seule année, les concurrents Skild AI et Neura Robotics ont chacun levé plus d'un milliard de dollars. La course pour maîtriser cette couche est réelle et rapide.",
+        "Si votre activité touche des tâches physiques — cueillette, emballage, assemblage, tri — la bonne question n'est pas « les robots seront-ils un jour assez bons ? » mais « **quand cette API s'ouvrira-t-elle à tous**, et combien cela coûtera-t-il ? » Physical Intelligence accepte déjà les candidatures de partenaires pour la bêta."
+      ],
+      "keyFacts": [
+        { "value": "$1.5B", "label": "levés en une seule levée de fonds" },
+        { "value": "$20.6B", "label": "valorisation de l'entreprise" },
+        { "value": "~7 min", "label": "horizon de tâche, contre 39 sec. il y a 8 mois" },
+        { "value": "8B", "label": "paramètres dans le modèle π1" }
+      ]
+    },
+    "ar": {
+      "title": "دماغ الروبوت أصبح متاحاً الآن كواجهة برمجية",
+      "summary": "أطلقت Physical Intelligence نموذج π1 — الذي يمنح أي روبوت 'دماغاً' عبر واجهة برمجية — في اليوم نفسه الذي جمعت فيه 1.5 مليار دولار. وهو أوضح إشارة حتى الآن على أن الذكاء الروبوتي القابل للتوصيل يتحول إلى بنية تحتية حقيقية.",
+      "body": [
+        "في 16 ديسمبر، قامت شركة ناشئة من سان فرانسيسكو تُدعى Physical Intelligence بأمرين في آنٍ واحد: جمعت 1.5 مليار دولار وأطلقت **دماغاً روبوتياً يمكنك استدعاؤه عبر واجهة برمجية**. النموذج الجديد π1 ليس روبوتاً — بل هو طبقة التفكير التي تُضاف إليه. إذا كان لديك ذراع روبوتية، يمكنك الآن منحها القدرة على التفكير في المهام الجسدية باستقلالية.",
+        "جرى تدريب π1 على صور ومقاطع فيديو ونصوص وتسجيلات لروبوتات حقيقية أثناء العمل. يحتوي على 8 مليارات معامل — مقياس لحجم المعرفة التي يحملها النموذج. ما يميزه أنه يستطيع **أداء مهام لم يُدرَّب عليها قط**: طي الملابس، وتفريغ البقالة، وتجميع القطع، وذلك باستنتاجه مما يراه بدلاً من اتباع سيناريو ثابت.",
+        "الرقم المهم هنا يُسمى أفق المهمة — المدة التي يعمل فيها الروبوت قبل أن يضطر إنسان للتدخل. قبل ثمانية أشهر، كان أفضل نماذج الشركة يصمد 39 ثانية. π1 يصل إلى ما يقارب سبع دقائق — **قفزة عشرة أضعاف في ثمانية أشهر**. حين يبلغ هذا الرقم ساعة كاملة، ستغدو ورديات الروبوت غير المراقبة قراراً شرائياً حقيقياً.",
+        "قيّم المستثمرون الشركة بـ 20.6 مليار دولار — بارتفاع 80% عن مطلع هذا العام. وهم يراهنون على أن **طبقة 'الدماغ' في الروبوتيات ستصبح بنية تحتية**، كما أصبحت الحوسبة السحابية منذ عقد. في هذا العام وحده، جمع منافسا Skild AI وNeura Robotics أكثر من مليار دولار لكل منهما. السباق للسيطرة على هذه الطبقة حقيقي ويتسارع.",
+        "إذا كان عملك يتضمن مهاماً جسدية — التقاطاً وتعبئةً وتجميعاً وفرزاً — فالسؤال الصحيح لم يعد 'هل ستصبح الروبوتات جيدة بما يكفي يوماً ما؟' بل '**متى تُفتح هذه الواجهة البرمجية للجميع**، وكم ستكلف؟' Physical Intelligence تقبل طلبات الشراكة للنسخة التجريبية الآن."
+      ],
+      "keyFacts": [
+        { "value": "$1.5B", "label": "جُمعت في جولة تمويل واحدة" },
+        { "value": "$20.6B", "label": "تقييم الشركة" },
+        { "value": "~7 min", "label": "أفق المهمة، مقارنةً بـ 39 ثانية قبل 8 أشهر" },
+        { "value": "8B", "label": "معامل في نموذج π1" }
+      ]
+    }
+  }
+}
