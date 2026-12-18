@@ -1,0 +1,118 @@
+{
+  "slug": "2026-12-18-physical-intelligence-pi1",
+  "date": "2026-12-18",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "The AI Insider — Physical Intelligence Unveils π1 Robot AI Model, Raises $1.5B at $20.6B Valuation",
+      "url": "https://theaiinsider.tech/2026/12/17/physical-intelligence-unveils-%CF%801-robot-ai-model-raises-1-5b-at-20-6b-valuation"
+    },
+    {
+      "title": "Daily AI Brief — Physical Intelligence Launches Robot Model That Can Handle Longer Tasks",
+      "url": "https://dailyaibrief.com/news/physical-intelligence-pi1-robot-model-longer-tasks-2MWJYb9c"
+    },
+    {
+      "title": "Daily AI Brief — Physical Intelligence Raises $1.5 Billion",
+      "url": "https://dailyaibrief.com/news/physical-intelligence-raises-1-5-billion-robot-ai-VB9DagoN"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Robot Automation Just Crossed a Major Threshold",
+      "summary": "A new AI model for robots can handle tasks ten times longer than before, which means real, complex physical work is now genuinely within reach of automation.",
+      "body": [
+        "For years, the knock on robots was that they could do one thing reliably but fell apart the moment a task got complicated. That just changed. Physical Intelligence, a startup that makes the AI 'brain' that controls robots, **released a model that handles tasks ten times longer** than its previous best. That is not a small improvement — it is the kind of jump that moves a technology from interesting experiment to something a business can actually use.",
+        "The new model, called π1, can work through tasks that take a skilled human nearly seven minutes to complete — things like packing hardware kits for hours at a stretch, preparing a meal from scratch, or hand-assembling electrical connectors. Its predecessor managed about 39 seconds. What makes this different is not just speed: **π1 understands plain-English instructions and corrects its own mistakes**, and it runs on robots it has never seen before.",
+        "Physical Intelligence does not build robots. It makes the software layer that sits on top of any robot and tells it what to do — the same way an operating system sits on top of a computer. **This software-only approach gives the launch a wide reach**: any business already running robots could upgrade its AI without replacing the hardware. The company raised more than $1.5 billion and is now valued at $20.6 billion, backed by Avenir, Lux Capital, Jeff Bezos and Thrive Capital.",
+        "If you have been watching robot automation from the sidelines because the technology could not handle real complexity, the gap is closing fast. Warehouses, electronics factories and fulfillment centers are the most obvious early fits — but the same logic applies anywhere a physical job is too variable for simple, single-step machines. **Map the costliest manual tasks in your operation now** and find out which robot platforms support this kind of AI software. The window between 'interesting research' and 'deployed at scale' is getting shorter."
+      ],
+      "keyFacts": [
+        { "value": "~7 min", "label": "longest task π1 can reliably complete" },
+        { "value": "39 sec", "label": "same benchmark for the previous model" },
+        { "value": "$20.6B", "label": "company valuation after latest funding round" },
+        { "value": "$1.5B+", "label": "raised in this round" }
+      ]
+    },
+    "de": {
+      "title": "Roboterautomation hat gerade eine wichtige Schwelle überschritten",
+      "summary": "Ein neues KI-Modell für Roboter bewältigt Aufgaben, die zehnmal länger dauern als bisher — damit rückt echte, komplexe körperliche Arbeit in Reichweite der Automatisierung.",
+      "body": [
+        "Jahrelang war das Problem mit Robotern dasselbe: Sie konnten eine Sache zuverlässig erledigen, aber sobald eine Aufgabe komplexer wurde, versagten sie. Das hat sich gerade geändert. Physical Intelligence, ein Start-up, das die KI-'Gehirne' für Roboter entwickelt, **hat ein Modell veröffentlicht, das Aufgaben zehnmal länger bewältigt** als das bisher beste. Das ist kein kleiner Fortschritt — das ist der Sprung, der eine Technologie vom interessanten Experiment zur echten Geschäftslösung macht.",
+        "Das neue Modell heißt π1 und kann Aufgaben bewältigen, für die eine erfahrene Person fast sieben Minuten braucht — etwa das stundenlange Packen von Hardware-Kits, das Zubereiten einer Mahlzeit oder das manuelle Zusammensetzen von Steckverbindern. Sein Vorgänger schaffte etwa 39 Sekunden. Der Unterschied liegt nicht nur in der Dauer: **π1 versteht einfache Sprachanweisungen und korrigiert eigene Fehler**, und das auf Robotern, die es nie zuvor gesehen hat.",
+        "Physical Intelligence baut keine Roboter. Das Unternehmen entwickelt die Software-Schicht, die auf jedem Roboter läuft und ihm sagt, was zu tun ist — ähnlich wie ein Betriebssystem auf einem Computer. **Dieser Software-Ansatz gibt dem Launch eine große Reichweite**: Jedes Unternehmen, das bereits Roboter betreibt, könnte seine KI upgraden, ohne die Hardware auszutauschen. Das Unternehmen hat über 1,5 Milliarden Dollar eingesammelt und wird jetzt mit 20,6 Milliarden Dollar bewertet.",
+        "Wer die Roboterautomation bislang beobachtet hat, weil die Technologie echte Komplexität nicht bewältigen konnte, sollte jetzt genauer hinschauen. Lagerhäuser, Elektronikhersteller und Fulfillment-Center profitieren am schnellsten — aber die Logik gilt überall, wo körperliche Arbeit für einfache Maschinen zu unberechenbar ist. **Jetzt die teuersten manuellen Aufgaben im Betrieb erfassen** und prüfen, welche Roboterplattformen diese Art von KI-Software unterstützen. Das Zeitfenster zwischen 'interessanter Forschung' und 'flächendeckendem Einsatz' wird kleiner."
+      ],
+      "keyFacts": [
+        { "value": "~7 min", "label": "längste Aufgabe, die π1 zuverlässig löst" },
+        { "value": "39 sec", "label": "derselbe Wert für das Vorgängermodell" },
+        { "value": "$20.6B", "label": "Unternehmensbewertung nach letzter Finanzierungsrunde" },
+        { "value": "$1.5B+", "label": "in dieser Runde eingesammelt" }
+      ]
+    },
+    "nl": {
+      "title": "Robotautomatisering heeft zojuist een belangrijke grens overschreden",
+      "summary": "Een nieuw AI-model voor robots kan taken tien keer langer uitvoeren dan voorheen — daarmee wordt echte, complexe fysieke arbeid eindelijk bereikbaar voor automatisering.",
+      "body": [
+        "Het probleem met robots was jarenlang hetzelfde: ze konden één ding betrouwbaar doen, maar zodra een taak ingewikkelder werd, liep het mis. Dat is zojuist veranderd. Physical Intelligence, een startup die de AI-'hersenen' voor robots maakt, **heeft een model uitgebracht dat taken tien keer langer aankan** dan het vorige record. Dat is geen kleine verbetering — het is het soort sprong dat een technologie verandert van interessant experiment naar echt bruikbaar gereedschap.",
+        "Het nieuwe model heet π1 en kan taken uitvoeren waarvoor een ervaren mens bijna zeven minuten nodig heeft — zoals het uren inpakken van hardware-kits, het klaarmaken van een maaltijd of het handmatig assembleren van connectoren. Zijn voorganger haalde ongeveer 39 seconden. Het verschil zit niet alleen in de duur: **π1 begrijpt gewone taalopdrachten en corrigeert zijn eigen fouten**, zelfs op robots die het nog nooit heeft gezien.",
+        "Physical Intelligence bouwt geen robots. Het bedrijf maakt de softwarelaag die bovenop elke robot draait en vertelt wat die moet doen — zoals een besturingssysteem op een computer. **Deze puur-software aanpak maakt de lancering breed relevant**: elk bedrijf dat al robots inzet, kan zijn AI upgraden zonder hardware te vervangen. Het bedrijf heeft meer dan $1,5 miljard opgehaald en wordt nu gewaardeerd op $20,6 miljard.",
+        "Wie robotautomatisering van een afstand heeft gevolgd omdat de technologie echte complexiteit niet aankon, zou nu beter opletten. Magazijnen, elektronica-fabrieken en fulfillment-centra zijn de meest voor de hand liggende sectoren — maar de redenering geldt overal waar fysiek werk te wisselvallig is voor eenvoudige machines. **Breng nu de duurste handmatige taken in je bedrijf in kaart** en onderzoek welke robotplatforms dit soort AI-software ondersteunen. Het venster tussen 'interessant onderzoek' en 'breed ingezet' wordt kleiner."
+      ],
+      "keyFacts": [
+        { "value": "~7 min", "label": "langste taak die π1 betrouwbaar uitvoert" },
+        { "value": "39 sec", "label": "diezelfde maatstaf voor het vorige model" },
+        { "value": "$20.6B", "label": "bedrijfswaardering na laatste financieringsronde" },
+        { "value": "$1.5B+", "label": "opgehaald in deze ronde" }
+      ]
+    },
+    "es": {
+      "title": "La automatización con robots acaba de cruzar un umbral importante",
+      "summary": "Un nuevo modelo de IA para robots puede completar tareas diez veces más largas que antes, lo que pone el trabajo físico complejo al alcance real de la automatización.",
+      "body": [
+        "Durante años, el problema con los robots fue el mismo: podían hacer una cosa de forma confiable, pero fallaban en cuanto la tarea se complicaba. Eso acaba de cambiar. Physical Intelligence, una startup que fabrica el 'cerebro' de IA que controla los robots, **lanzó un modelo que maneja tareas diez veces más largas** que su mejor resultado anterior. No es una mejora menor — es el salto que convierte una tecnología de experimento interesante en algo que un negocio puede usar de verdad.",
+        "El nuevo modelo se llama π1 y puede completar tareas que le toman a una persona capacitada casi siete minutos — como empacar kits de hardware durante horas, preparar una comida desde cero o ensamblar conectores eléctricos a mano. Su predecesor llegaba a unos 39 segundos. La diferencia no es solo de duración: **π1 entiende instrucciones en lenguaje cotidiano y corrige sus propios errores**, y funciona en robots que nunca había visto antes.",
+        "Physical Intelligence no fabrica robots. Hace la capa de software que se instala sobre cualquier robot y le dice qué hacer — igual que un sistema operativo sobre una computadora. **Este enfoque de solo software le da al lanzamiento un alcance amplio**: cualquier empresa que ya opere robots podría mejorar su IA sin cambiar el hardware. La empresa recaudó más de $1.500 millones y ahora está valorada en $20.600 millones, respaldada por Avenir, Lux Capital, Jeff Bezos y Thrive Capital.",
+        "Si has observado la automatización robótica desde los márgenes porque la tecnología no podía manejar complejidad real, la brecha se está cerrando rápido. Almacenes, fábricas de electrónica y centros de distribución son los casos más obvios, pero la lógica aplica donde sea que un trabajo físico sea demasiado variable para máquinas simples. **Identifica ahora las tareas manuales más costosas en tu operación** y pregunta qué plataformas de robots soportan este tipo de software de IA. El tiempo entre 'investigación interesante' y 'desplegado a escala' se acorta."
+      ],
+      "keyFacts": [
+        { "value": "~7 min", "label": "tarea más larga que π1 completa de forma confiable" },
+        { "value": "39 sec", "label": "el mismo indicador en el modelo anterior" },
+        { "value": "$20.6B", "label": "valoración de la empresa tras la última ronda" },
+        { "value": "$1.5B+", "label": "recaudado en esta ronda" }
+      ]
+    },
+    "fr": {
+      "title": "L'automatisation robotique vient de franchir un cap important",
+      "summary": "Un nouveau modèle d'IA pour robots peut accomplir des tâches dix fois plus longues qu'avant, ce qui met enfin le travail physique complexe à portée de l'automatisation.",
+      "body": [
+        "Pendant des années, le reproche fait aux robots était toujours le même : ils pouvaient faire une chose de manière fiable, mais dès qu'une tâche devenait complexe, ils échouaient. Cela vient de changer. Physical Intelligence, une startup qui conçoit le 'cerveau' IA des robots, **a lancé un modèle qui gère des tâches dix fois plus longues** que son meilleur résultat précédent. Ce n'est pas une amélioration anodine — c'est le genre de saut qui fait passer une technologie du stade de curiosité de laboratoire à celui d'outil utilisable.",
+        "Le nouveau modèle, π1, peut mener à bien des tâches qui demandent à un opérateur qualifié près de sept minutes — comme emballer des kits de matériel pendant des heures, préparer un repas de A à Z ou assembler des connecteurs électriques à la main. Son prédécesseur tenait environ 39 secondes. La différence n'est pas seulement une question de durée : **π1 comprend des instructions en langage courant et corrige ses propres erreurs**, et il fonctionne sur des robots qu'il n'a jamais vus lors de son entraînement.",
+        "Physical Intelligence ne fabrique pas de robots. L'entreprise crée la couche logicielle qui se pose sur n'importe quel robot et lui indique quoi faire — à l'image d'un système d'exploitation sur un ordinateur. **Cette approche logicielle donne à ce lancement une portée très large** : toute organisation qui utilise déjà des robots pourrait améliorer ses capacités IA sans changer le matériel. L'entreprise a levé plus de $1,5 milliard et est désormais valorisée à $20,6 milliards, avec le soutien d'Avenir, Lux Capital, Jeff Bezos et Thrive Capital.",
+        "Si vous avez observé l'automatisation robotique de loin parce que la technologie ne pouvait pas gérer une réelle complexité, l'écart se comble rapidement. Les entrepôts, les usines d'électronique et les centres de distribution sont les premiers concernés — mais la logique s'applique partout où un travail physique est trop imprévisible pour des machines simples. **Recensez maintenant les tâches manuelles les plus coûteuses dans votre activité** et demandez quelles plateformes robotiques supportent ce type de logiciel IA. La fenêtre entre 'recherche intéressante' et 'déployé à grande échelle' se rétrécit."
+      ],
+      "keyFacts": [
+        { "value": "~7 min", "label": "tâche la plus longue complétée de façon fiable par π1" },
+        { "value": "39 sec", "label": "même indicateur pour le modèle précédent" },
+        { "value": "$20.6B", "label": "valorisation après le dernier tour de table" },
+        { "value": "$1.5B+", "label": "levé lors de ce tour de financement" }
+      ]
+    },
+    "ar": {
+      "title": "أتمتة الروبوتات تتجاوز عتبة حاسمة",
+      "summary": "نموذج ذكاء اصطناعي جديد للروبوتات يتعامل مع مهام أطول بعشر مرات مما كان ممكناً من قبل، مما يجعل العمل الجسدي المعقد في متناول الأتمتة فعلياً.",
+      "body": [
+        "لسنوات طويلة، كان العيب ذاته يلاحق الروبوتات: تؤدي مهمة واحدة بشكل موثوق، لكنها تخفق فور أن تصبح المهمة أكثر تعقيداً. هذا تغيّر للتو. شركة Physical Intelligence، التي تصنع 'الدماغ' الذكي الذي يتحكم بالروبوتات، **أطلقت نموذجاً يتعامل مع مهام أطول بعشر مرات** من أفضل نتائجها السابقة. ليس هذا تحسيناً بسيطاً — بل قفزة تحوّل تقنية من تجربة مختبرية إلى أداة يمكن لأي شركة الاعتماد عليها.",
+        "النموذج الجديد يُعرف بـ π1، ويستطيع إنجاز مهام تستغرق من الإنسان الماهر قرابة سبع دقائق — كتعبئة حقائب أدوات لساعات متواصلة، أو تحضير وجبة كاملة، أو تجميع موصلات كهربائية يدوياً. كان سلفه يصل إلى نحو 39 ثانية فحسب. والفرق لا يتعلق بالمدة وحدها: **π1 يفهم التعليمات باللغة الطبيعية ويصحح أخطاءه بنفسه**، ويعمل على روبوتات لم يتدرب عليها من قبل.",
+        "لا تصنع Physical Intelligence روبوتات. بل تصنع طبقة البرمجيات التي تُركَّب فوق أي روبوت وتُخبره بما يجب أن يفعله — تماماً كما يعمل نظام التشغيل فوق الحاسوب. **هذا النهج القائم على البرمجيات وحدها يمنح الإطلاق نطاقاً واسعاً**: أي شركة تُشغّل روبوتات بالفعل يمكنها ترقية الذكاء الاصطناعي دون استبدال الأجهزة. جمعت الشركة أكثر من 1.5 مليار دولار وباتت تُقدَّر قيمتها بـ20.6 مليار دولار.",
+        "إن كنت تراقب أتمتة الروبوتات من بعيد لأن التقنية لم تكن تتعامل مع التعقيد الحقيقي، فالفجوة تتضيق بسرعة. المستودعات، ومصانع الإلكترونيات، ومراكز التوزيع هي الحالات الأكثر وضوحاً، لكن المنطق ذاته ينطبق في أي مكان يكون فيه العمل الجسدي متغيراً أكثر مما تستطيع الآلات البسيطة التعامل معه. **حدّد الآن أكثر المهام اليدوية كلفةً في عملياتك** واسأل عن منصات الروبوتات التي تدعم هذا النوع من برمجيات الذكاء الاصطناعي. المسافة بين 'بحث واعد' و'نشر واسع النطاق' تتقلص."
+      ],
+      "keyFacts": [
+        { "value": "~7 min", "label": "أطول مهمة يُنجزها π1 بشكل موثوق" },
+        { "value": "39 sec", "label": "نفس المقياس للنموذج السابق" },
+        { "value": "$20.6B", "label": "قيمة الشركة بعد آخر جولة تمويل" },
+        { "value": "$1.5B+", "label": "جُمع في هذه الجولة" }
+      ]
+    }
+  }
+}
