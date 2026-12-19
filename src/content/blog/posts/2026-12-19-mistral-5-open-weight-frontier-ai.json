@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-19-mistral-5-open-weight-frontier-ai",
+  "date": "2026-12-19",
+  "tags": ["ai"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "The Next Web — Mistral previews Mistral 5, two open-weight models built with Nvidia",
+      "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+    },
+    {
+      "title": "AI News — December 2026 day-by-day digest",
+      "url": "https://aienews.org/digest/2026-12/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Open-weight AI just hit frontier performance — and you can run it yourself for free",
+      "summary": "Mistral's new open-weight models are as good as the best AI in the world, cheap enough for any team to use — or free to download and run yourself.",
+      "body": [
+        "On December 17, Mistral — a French AI company — released two new models called Mistral 5 Flash and Nano. They were built together with Nvidia, the chip maker, in a first-of-its-kind joint pretraining. Both are open-weight, meaning **you can download and run them on your own computers** without paying anyone for access.",
+        "Flash has 422 billion parameters in total — think of parameters as the learned patterns inside a model, the more the better. But it uses a technique called mixture of experts: **only 24 billion parameters are active on any single request**, which keeps it fast and affordable. Nano is leaner still: 95 billion total, 7 billion active at a time, small enough to run on a single high-end GPU. Both read text and images and handle up to one million tokens — roughly 750,000 words — in one go.",
+        "Here is why the price matters. Flash on Mistral's API costs $0.21 per million input tokens — genuinely cheap for a model this capable. On an independent benchmark called the Artificial Analysis Intelligence Index, **Flash scores 40.4 against 40.6 for DeepSeek's newest model**. A year ago, models at this price point were nowhere near competitive with the frontier. Now they are.",
+        "If your team builds AI products, you now have a real choice. Pay cents per million tokens via the Mistral API, or download the weights for free and run everything on your own servers. Nano in particular fits on a single GPU, so even a small startup can self-host it without a huge cloud bill. **Powerful AI no longer requires a big-company budget**, and that changes what you can build."
+      ],
+      "keyFacts": [
+        { "value": "422B", "label": "total parameters in Flash" },
+        { "value": "24B", "label": "parameters active per request" },
+        { "value": "$0.21/M", "label": "Flash input token price" },
+        { "value": "40.4 / 40.6", "label": "Flash vs. DeepSeek on intelligence benchmark" }
+      ]
+    },
+    "de": {
+      "title": "Open-Weight-KI erreicht Frontier-Niveau — und lässt sich kostenlos selbst betreiben",
+      "summary": "Mistrals neue Open-Weight-Modelle sind so gut wie die besten KI-Modelle der Welt — günstig genug für jedes Team oder kostenlos zum Selbsthosten.",
+      "body": [
+        "Am 17. Dezember veröffentlichte Mistral — ein französisches KI-Unternehmen — zwei neue Modelle: Mistral 5 Flash und Nano. Sie entstanden im gemeinsamen Vortraining mit Nvidia, dem Chiphersteller — eine Zusammenarbeit dieser Art gab es bisher nicht. Beide Modelle sind Open-Weight, was bedeutet: **Man kann sie herunterladen und auf eigenen Computern betreiben** — ohne Zugangsgebühren zu zahlen.",
+        "Flash umfasst insgesamt 422 Milliarden Parameter — Parameter sind die gelernten Muster in einem Modell: je mehr, desto leistungsstärker. Allerdings nutzt es eine Technik namens Mixture of Experts: **Bei jeder Anfrage sind nur 24 Milliarden Parameter aktiv**, was Flash schnell und erschwinglich hält. Nano ist noch schlanker: 95 Milliarden insgesamt, 7 Milliarden gleichzeitig aktiv, klein genug für eine einzige Hochleistungs-GPU. Beide verarbeiten Text und Bilder und können bis zu eine Million Tokens — rund 750.000 Wörter — auf einmal verarbeiten.",
+        "Der entscheidende Punkt ist der Preis. Flash kostet über die Mistral-API 0,21 US-Dollar pro Million Eingabe-Tokens — sehr günstig für ein Modell dieser Leistungsklasse. Auf dem Artificial Analysis Intelligence Index, einem unabhängigen Benchmark, **erzielt Flash 40,4 Punkte gegen 40,6 für DeepSeeks neuestes Modell**. Vor einem Jahr hätte ein Modell zu diesem Preis keine vergleichbare Leistung geliefert. Heute schon.",
+        "Wenn dein Team KI-Produkte entwickelt, hast du jetzt eine echte Wahl. Die Mistral-API für ein paar Cent pro Million Tokens nutzen — oder die Modellgewichte kostenlos herunterladen und alles auf eigenen Servern betreiben. Nano passt auf eine einzige GPU, sodass selbst ein kleines Startup es selbst hosten kann. **Leistungsstarke KI erfordert kein Großkonzern-Budget mehr** — und das verändert, was möglich ist."
+      ],
+      "keyFacts": [
+        { "value": "422B", "label": "Parameter insgesamt in Flash" },
+        { "value": "24B", "label": "Parameter aktiv pro Anfrage" },
+        { "value": "$0.21/M", "label": "Flash-API-Preis pro Million Tokens" },
+        { "value": "40.4 / 40.6", "label": "Flash vs. DeepSeek im Intelligenz-Benchmark" }
+      ]
+    },
+    "nl": {
+      "title": "Open-weight AI bereikt frontier-kwaliteit — en je kunt het gratis zelf draaien",
+      "summary": "Mistrals nieuwe open-weight modellen zijn zo goed als de beste AI ter wereld, goedkoop voor elk team — of gratis te downloaden en zelf te draaien.",
+      "body": [
+        "Op 17 december lanceerde Mistral — een Frans AI-bedrijf — twee nieuwe modellen: Mistral 5 Flash en Nano. Ze werden samen met Nvidia, de chipmaker, van de grond af aan voorgetraind — een primeur. Beide zijn open-weight, wat betekent: **je kunt ze downloaden en zelf op je eigen computers draaien** zonder ergens voor te betalen.",
+        "Flash telt 422 miljard parameters in totaal — parameters zijn de geleerde patronen in een model, hoe meer, hoe beter. Maar het gebruikt een techniek die mixture of experts heet: **bij elk verzoek zijn slechts 24 miljard parameters actief**, wat het snel en betaalbaar houdt. Nano is nog slanker: 95 miljard in totaal, 7 miljard tegelijk actief, compact genoeg voor één krachtige GPU. Beide verwerken tekst en afbeeldingen en kunnen tot één miljoen tokens — zo'n 750.000 woorden — tegelijk aan.",
+        "Hier is waarom de prijs dit nieuws maakt. Flash kost via de Mistral API $0,21 per miljoen inputtokens — erg goedkoop voor een model van dit niveau. Op een onafhankelijke benchmark, de Artificial Analysis Intelligence Index, **scoort Flash 40,4 tegen 40,6 voor het nieuwste model van DeepSeek**. Een jaar geleden was een model op deze prijs nergens in de buurt van de top. Nu wel.",
+        "Als je team AI-producten bouwt, heb je nu een echte keuze. Betaal een paar cent per miljoen tokens via de Mistral API, of download de gewichten gratis en draai alles op je eigen servers. Nano past op één GPU, dus zelfs een klein bedrijf kan het zelf hosten. **Krachtige AI vereist geen groot bedrijfsbudget meer** — en dat verandert wat je kunt bouwen."
+      ],
+      "keyFacts": [
+        { "value": "422B", "label": "totale parameters in Flash" },
+        { "value": "24B", "label": "parameters actief per verzoek" },
+        { "value": "$0.21/M", "label": "Flash API-prijs per miljoen tokens" },
+        { "value": "40.4 / 40.6", "label": "Flash vs. DeepSeek op intelligentiebenchmark" }
+      ]
+    },
+    "es": {
+      "title": "La IA de pesos abiertos alcanza nivel frontier — y puedes ejecutarla tú mismo gratis",
+      "summary": "Los nuevos modelos de pesos abiertos de Mistral son tan buenos como los mejores del mundo, baratos para cualquier equipo — o gratuitos si los descargas y los ejecutas tú mismo.",
+      "body": [
+        "El 17 de diciembre, Mistral — una empresa francesa de IA — publicó dos nuevos modelos: Mistral 5 Flash y Nano. Se construyeron junto a Nvidia, el fabricante de chips, en una colaboración inédita de preentrenamiento conjunto. Ambos son de pesos abiertos, lo que significa que **puedes descargarlos y ejecutarlos en tus propios ordenadores** sin pagar por el acceso.",
+        "Flash tiene 422.000 millones de parámetros en total — los parámetros son los patrones que un modelo aprende: cuantos más, más capaz. Pero usa una técnica llamada mezcla de expertos: **solo 24.000 millones de parámetros están activos en cada solicitud**, lo que lo hace rápido y asequible. Nano es más ligero: 95.000 millones en total, 7.000 millones activos a la vez, lo bastante pequeño para una sola GPU de alto rendimiento. Ambos procesan texto e imágenes y manejan hasta un millón de tokens — unas 750.000 palabras — de una sola vez.",
+        "El precio es lo que convierte esto en noticia. Flash a través de la API de Mistral cuesta 0,21 dólares por millón de tokens de entrada — muy barato para un modelo de este nivel. En el Artificial Analysis Intelligence Index, una referencia independiente, **Flash obtiene 40,4 frente a 40,6 del modelo más reciente de DeepSeek**. Hace un año, los modelos a este precio no estaban ni cerca de la cima. Ahora sí.",
+        "Si tu equipo desarrolla productos con IA, ahora tienes una elección real. Paga unos céntimos por millón de tokens con la API de Mistral, o descarga los pesos gratis y ejecuta todo en tus propios servidores. Nano cabe en una sola GPU, así que incluso un startup pequeño puede alojarlo. **La IA potente ya no requiere el presupuesto de una gran empresa** — y eso cambia lo que puedes construir."
+      ],
+      "keyFacts": [
+        { "value": "422B", "label": "parámetros totales en Flash" },
+        { "value": "24B", "label": "parámetros activos por solicitud" },
+        { "value": "$0.21/M", "label": "precio de Flash por millón de tokens" },
+        { "value": "40.4 / 40.6", "label": "Flash vs. DeepSeek en el benchmark de inteligencia" }
+      ]
+    },
+    "fr": {
+      "title": "L'IA open-weight atteint le niveau frontier — et vous pouvez la faire tourner vous-même gratuitement",
+      "summary": "Les nouveaux modèles open-weight de Mistral rivalisent avec les meilleurs au monde, à un prix accessible à toute équipe — ou gratuits à télécharger et faire tourner soi-même.",
+      "body": [
+        "Le 17 décembre, Mistral — une entreprise française d'IA — a publié deux nouveaux modèles : Mistral 5 Flash et Nano. Ils ont été pré-entraînés conjointement avec Nvidia, le fabricant de puces — une première. Les deux sont open-weight, ce qui signifie que **vous pouvez les télécharger et les faire tourner sur vos propres machines** sans payer d'accès.",
+        "Flash compte 422 milliards de paramètres au total — les paramètres sont les patterns appris d'un modèle : plus il y en a, plus il est capable. Mais il utilise une technique appelée mixture of experts : **seuls 24 milliards de paramètres sont actifs à chaque requête**, ce qui le rend rapide et abordable. Nano est encore plus léger : 95 milliards en tout, 7 milliards actifs à la fois, assez compact pour un seul GPU haut de gamme. Les deux lisent texte et images et acceptent jusqu'à un million de tokens — environ 750 000 mots — d'un coup.",
+        "C'est le prix qui fait l'actualité. Flash sur l'API Mistral coûte 0,21 $ par million de tokens en entrée — vraiment bon marché pour un modèle de ce niveau. Sur l'Artificial Analysis Intelligence Index, un benchmark indépendant, **Flash obtient 40,4 contre 40,6 pour le dernier modèle de DeepSeek**. Il y a un an, les modèles à ce prix étaient loin du peloton de tête. Plus maintenant.",
+        "Si votre équipe développe des produits IA, vous avez désormais un vrai choix. Appelez l'API Mistral pour quelques centimes par million de tokens, ou téléchargez les poids gratuitement et faites tout tourner en interne. Nano tient sur un seul GPU, donc même une petite startup peut l'héberger elle-même. **L'IA performante ne nécessite plus le budget d'un grand groupe** — et ça change ce que vous pouvez construire."
+      ],
+      "keyFacts": [
+        { "value": "422B", "label": "paramètres totaux dans Flash" },
+        { "value": "24B", "label": "paramètres actifs par requête" },
+        { "value": "$0.21/M", "label": "prix Flash par million de tokens en entrée" },
+        { "value": "40.4 / 40.6", "label": "Flash vs. DeepSeek sur le benchmark d'intelligence" }
+      ]
+    },
+    "ar": {
+      "title": "الذكاء الاصطناعي مفتوح الأوزان يبلغ مستوى الحدود — ويمكنك تشغيله بنفسك مجاناً",
+      "summary": "نماذج Mistral الجديدة مفتوحة الأوزان تنافس أفضل الذكاء الاصطناعي في العالم، وهي رخيصة بما يكفي لأي فريق — أو مجانية إن نزّلتها وشغّلتها بنفسك.",
+      "body": [
+        "في السابع عشر من ديسمبر، أطلقت Mistral — شركة ذكاء اصطناعي فرنسية — نموذجين جديدين: Mistral 5 Flash وNano. جرى بناؤهما بالشراكة مع Nvidia، شركة تصنيع الرقائق، في أول تعاون مشترك من نوعه في مرحلة التدريب المسبق. كلا النموذجين مفتوح الأوزان، **مما يعني أنك تستطيع تنزيلهما وتشغيلهما على حواسيبك الخاصة** دون أن تدفع رسوم وصول.",
+        "يحتوي Flash على 422 مليار معامل إجمالاً — فكّر في المعاملات كالأنماط التي يتعلمها النموذج، كلما زادت زادت قدرته. لكنه يستخدم أسلوباً يُعرف بـ«خليط الخبراء»: **يكون فقط 24 مليار معامل نشطاً في كل طلب**، مما يجعله سريعاً ورخيص التشغيل. أما Nano فأكثر خفة: 95 ملياراً إجمالاً، و7 مليارات نشطة في آنٍ واحد، صغير بما يكفي لوحدة معالجة رسومات واحدة عالية الأداء. كلاهما يعالج النصوص والصور ويقرأ ما يصل إلى مليون رمز — نحو 750,000 كلمة — دفعةً واحدة.",
+        "السعر هو ما يجعل هذا الخبر مهماً. تبلغ تكلفة استخدام Flash عبر واجهة Mistral البرمجية 0.21 دولار لكل مليون رمز إدخال — رخيص جداً لنموذج بهذا المستوى. على مؤشر Artificial Analysis Intelligence Index، وهو مقياس أداء مستقل، **يحقق Flash درجة 40.4 مقابل 40.6 لأحدث نموذج من DeepSeek**. قبل عام، لم تكن النماذج بهذا السعر قريبة من القمة. اليوم باتت كذلك.",
+        "إذا كان فريقك يبني منتجات بالذكاء الاصطناعي، فأنت الآن أمام خيار حقيقي. ادفع سنتات قليلة لكل مليون رمز عبر واجهة Mistral البرمجية، أو نزّل الأوزان مجاناً وشغّل كل شيء على خوادمك الخاصة. Nano مُصمَّم لوحدة رسومات واحدة، فحتى الشركات الناشئة الصغيرة تستطيع استضافته بنفسها. **الذكاء الاصطناعي القوي لم يعد يتطلب ميزانية شركة عملاقة** — وهذا يغيّر ما يمكنك بناؤه."
+      ],
+      "keyFacts": [
+        { "value": "422B", "label": "إجمالي معاملات Flash" },
+        { "value": "24B", "label": "المعاملات النشطة لكل طلب" },
+        { "value": "$0.21/M", "label": "سعر Flash لكل مليون رمز إدخال" },
+        { "value": "40.4 / 40.6", "label": "Flash مقابل DeepSeek على مقياس الذكاء" }
+      ]
+    }
+  }
+}
