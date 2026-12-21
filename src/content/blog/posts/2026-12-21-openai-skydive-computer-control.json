@@ -1,0 +1,120 @@
+{
+  "slug": "2026-12-21-openai-skydive-computer-control",
+  "date": "2026-12-21",
+  "tags": ["ai", "tools"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "MacRumors — OpenAI Launches Skydive for Real-Time Mac Control in ChatGPT",
+      "url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/"
+    },
+    {
+      "title": "9to5Mac — OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+      "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "AI That Does, Not Just Answers: What OpenAI Skydive Changes",
+      "summary": "OpenAI Skydive lets ChatGPT watch your screen live and take over the mouse and keyboard — a shift that moves the line between AI assistant and AI coworker.",
+      "body": [
+        "For years, AI has been something you talk to. You type a question, it gives an answer. OpenAI Skydive changes that. It watches your screen live, moves the mouse, clicks, types, and works through apps — all while you describe what you need in plain language. **AI can now be given a task and left to do it**, right on your actual computer, without you driving every click.",
+        "Skydive launched December 14 for Mac and expanded to Windows on December 18. Unlike the older computer-use feature, which worked from a series of screenshots, Skydive gets **a live video feed of your whole desktop** — that is what makes it 17 times faster at the default setting, and up to 26 times faster at the highest. It runs on GPT-6.1 Terra, OpenAI's latest model. As of December 18, Plus and Business Standard subscribers get one free hour per week through January 2.",
+        "Skydive can fill out forms, move files, navigate apps, draw circles around objects in a photo, and start working before you finish describing the task. It pauses and asks for your approval before sending a message or deleting a file. It does not save your screen video or audio. The design is deliberate: **the AI clicks, but you approve what matters**.",
+        "Heavy use is expensive. Pro 100 subscribers get roughly five hours per week at default speed. That is not a tool you leave running all day. The practical use case right now is **long, repetitive computer tasks you can fully describe in words** — moving a week's files into the right folders, filling a spreadsheet from a stack of emails, or working through a checklist across multiple apps.",
+        "The most useful thing you can do now is make a short list: which tasks on your team take under 30 minutes but involve clicking through the same screens over and over? Those are where Skydive starts to pay off. **Knowing your highest-friction computer tasks before you try it** will tell you immediately whether the cost is worth it. The free trial running through January 2 is a good moment to test."
+      ],
+      "keyFacts": [
+        { "value": "17×", "label": "speed vs. the previous computer-use mode" },
+        { "value": "26×", "label": "speed at the fastest setting" },
+        { "value": "Dec 14/18", "label": "Mac launch, then Windows" },
+        { "value": "1 hr/week", "label": "free for Plus users through Jan 2" }
+      ]
+    },
+    "de": {
+      "title": "KI, die handelt statt nur antwortet: Was OpenAI Skydive verändert",
+      "summary": "OpenAI Skydive lässt ChatGPT Ihren Bildschirm in Echtzeit sehen und Maus und Tastatur übernehmen — ein Schritt, der die Grenze zwischen KI-Assistent und KI-Mitarbeiter verschiebt.",
+      "body": [
+        "Jahrelang war KI etwas, mit dem man redet. Man schreibt eine Frage, bekommt eine Antwort. OpenAI Skydive ändert das. Es beobachtet den Bildschirm live, bewegt die Maus, klickt, tippt und arbeitet durch Apps — alles, während man in einfachen Worten beschreibt, was man braucht. **KI kann jetzt eine Aufgabe bekommen und sie selbst erledigen**, direkt auf dem eigenen Computer, ohne dass man jeden Klick selbst führen muss.",
+        "Skydive startete am 14. Dezember für Mac und wurde am 18. Dezember auf Windows ausgeweitet. Anders als die ältere Computer-Use-Funktion, die auf einer Reihe von Screenshots basierte, bekommt Skydive **einen Live-Videostream des gesamten Desktops** — das macht es 17-mal schneller bei der Standardeinstellung und bis zu 26-mal schneller beim höchsten Tempo. Es läuft auf GPT-6.1 Terra, OpenAIs neuestem Modell. Seit dem 18. Dezember bekommen Plus- und Business-Standard-Abonnenten eine kostenlose Stunde pro Woche bis zum 2. Januar.",
+        "Skydive kann Formulare ausfüllen, Dateien verschieben, Apps navigieren, Objekte in Fotos einkreisen und beginnen, bevor man die Aufgabe überhaupt fertig beschrieben hat. Vor dem Versenden einer Nachricht oder dem Löschen einer Datei hält es inne und wartet auf die Freigabe. Es speichert keine Videos oder Audioaufnahmen des Bildschirms. Das Design ist bewusst: **Die KI klickt, aber Sie entscheiden, was zählt**.",
+        "Intensives Nutzen ist teuer. Pro-100-Abonnenten bekommen grob fünf Stunden pro Woche bei Standardgeschwindigkeit. Das ist kein Werkzeug, das den ganzen Tag läuft. Der praktische Anwendungsfall jetzt sind **lange, sich wiederholende Computeraufgaben, die man vollständig in Worten beschreiben kann** — Dateien einer ganzen Woche in die richtigen Ordner sortieren, eine Tabelle aus einem Stapel E-Mails ausfüllen oder eine Checkliste in mehreren Apps abarbeiten.",
+        "Das Nützlichste, was man jetzt tun kann, ist eine kurze Liste: Welche Aufgaben im Team dauern unter 30 Minuten, bestehen aber aus immer denselben Klick-Abfolgen? Genau dort fängt Skydive an, sich auszuzahlen. **Wer seine mühsamsten Computeraufgaben kennt, bevor er es ausprobiert**, sieht sofort, ob sich der Preis lohnt. Das kostenlose Testangebot bis zum 2. Januar ist ein guter Moment zum Testen."
+      ],
+      "keyFacts": [
+        { "value": "17×", "label": "Geschwindigkeit ggü. dem alten Computer-Use-Modus" },
+        { "value": "26×", "label": "Geschwindigkeit bei der höchsten Einstellung" },
+        { "value": "14./18. Dez.", "label": "Mac-Start, dann Windows" },
+        { "value": "1 Std./Woche", "label": "kostenlos für Plus-Nutzer bis 2. Jan." }
+      ]
+    },
+    "nl": {
+      "title": "AI die handelt in plaats van alleen antwoordt: wat OpenAI Skydive verandert",
+      "summary": "OpenAI Skydive laat ChatGPT uw scherm live zien en muis en toetsenbord overnemen — een stap die de grens tussen AI-assistent en AI-medewerker verlegt.",
+      "body": [
+        "Jarenlang was AI iets om tegen te praten. Je typt een vraag, je krijgt een antwoord. OpenAI Skydive verandert dat. Het bekijkt je scherm live, beweegt de muis, klikt, typt en werkt door apps heen — terwijl jij in gewone woorden beschrijft wat je nodig hebt. **AI kan nu een taak krijgen en hem zelf uitvoeren**, direct op je eigen computer, zonder dat jij elke klik hoeft te sturen.",
+        "Skydive werd op 14 december gelanceerd voor Mac en uitgebreid naar Windows op 18 december. Anders dan de oudere computer-use-functie, die werkte via een reeks screenshots, krijgt Skydive **een live videostream van je hele bureaublad** — dat maakt het 17 keer sneller op de standaardinstelling en tot 26 keer sneller op de hoogste. Het draait op GPT-6.1 Terra, het nieuwste model van OpenAI. Vanaf 18 december krijgen Plus- en Business Standard-abonnees één gratis uur per week tot 2 januari.",
+        "Skydive kan formulieren invullen, bestanden verplaatsen, door apps navigeren, objecten in een foto omcirkelen en beginnen voordat je de taak hebt uitgelegd. Het pauzeert en vraagt om goedkeuring voordat het een bericht verstuurt of een bestand verwijdert. Het slaat geen schermvideo of -audio op. Het ontwerp is bewust: **de AI klikt, maar jij keurt goed wat er toe doet**.",
+        "Intensief gebruik is duur. Pro 100-abonnees krijgen grofweg vijf uur per week bij standaardsnelheid. Dit is geen hulpmiddel dat de hele dag draait. Het praktische gebruik is nu voor **lange, herhalende computertaken die je volledig in woorden kunt beschrijven** — bestanden van een week in de juiste mappen zetten, een spreadsheet invullen vanuit een stapel e-mails, of een checklist afwerken in meerdere apps.",
+        "Het nuttigste wat je nu kunt doen, is een korte lijst maken: welke taken in je team duren minder dan 30 minuten maar bestaan uit steeds dezelfde kliksequenties? Daar begint Skydive zijn waarde te bewijzen. **Weten welke computertaken het meeste frictie geven voordat je het probeert**, vertelt je meteen of de kosten de moeite waard zijn. De gratis proefperiode tot 2 januari is een goed moment om het uit te proberen."
+      ],
+      "keyFacts": [
+        { "value": "17×", "label": "snelheid vs. de oude computer-use-modus" },
+        { "value": "26×", "label": "snelheid bij de hoogste instelling" },
+        { "value": "14/18 dec.", "label": "Mac-lancering, dan Windows" },
+        { "value": "1 uur/week", "label": "gratis voor Plus-gebruikers t/m 2 jan." }
+      ]
+    },
+    "es": {
+      "title": "IA que hace, no solo responde: lo que cambia con OpenAI Skydive",
+      "summary": "OpenAI Skydive permite que ChatGPT vea tu pantalla en tiempo real y tome el control del ratón y el teclado — un paso que mueve la línea entre asistente de IA y compañero de trabajo de IA.",
+      "body": [
+        "Durante años, la IA ha sido algo con lo que hablas. Escribes una pregunta, obtienes una respuesta. OpenAI Skydive cambia eso. Observa tu pantalla en vivo, mueve el ratón, hace clic, escribe y trabaja con aplicaciones — todo mientras describes lo que necesitas en lenguaje sencillo. **La IA puede ahora recibir una tarea y llevarla a cabo sola**, directamente en tu ordenador, sin que tú tengas que guiar cada clic.",
+        "Skydive se lanzó el 14 de diciembre para Mac y se amplió a Windows el 18 de diciembre. A diferencia del antiguo modo de uso del ordenador, que funcionaba con una serie de capturas de pantalla, Skydive recibe **una transmisión de vídeo en directo de todo tu escritorio** — eso es lo que lo hace 17 veces más rápido en la velocidad estándar y hasta 26 veces en la más alta. Funciona con GPT-6.1 Terra, el último modelo de OpenAI. Desde el 18 de diciembre, los suscriptores Plus y Business Standard obtienen una hora gratuita a la semana hasta el 2 de enero.",
+        "Skydive puede rellenar formularios, mover archivos, navegar por aplicaciones, dibujar círculos en fotos y comenzar a trabajar antes de que termines de describir la tarea. Se detiene y pide tu aprobación antes de enviar un mensaje o eliminar un archivo. No guarda vídeo ni audio de tu pantalla. El diseño es deliberado: **la IA hace clic, pero tú apruebas lo que importa**.",
+        "El uso intensivo es caro. Los suscriptores Pro 100 obtienen aproximadamente cinco horas a la semana a velocidad estándar. No es una herramienta que funcione todo el día. El caso de uso práctico ahora son **las tareas repetitivas de ordenador que puedes describir por completo en palabras** — mover los archivos de una semana a las carpetas correctas, rellenar una hoja de cálculo a partir de un montón de correos, o completar una lista de verificación en varias aplicaciones.",
+        "Lo más útil que puedes hacer ahora es hacer una lista corta: ¿qué tareas de tu equipo duran menos de 30 minutos pero implican hacer clic por las mismas pantallas una y otra vez? Ahí es donde Skydive empieza a valer la pena. **Conocer tus tareas de ordenador con más fricción antes de probarlo** te dirá de inmediato si el coste merece la pena. La prueba gratuita que se extiende hasta el 2 de enero es un buen momento para testarlo."
+      ],
+      "keyFacts": [
+        { "value": "17×", "label": "velocidad vs. el modo anterior de uso del ordenador" },
+        { "value": "26×", "label": "velocidad en la configuración más alta" },
+        { "value": "14/18 dic.", "label": "lanzamiento en Mac, luego Windows" },
+        { "value": "1 h/semana", "label": "gratis para usuarios Plus hasta el 2 de ene." }
+      ]
+    },
+    "fr": {
+      "title": "Une IA qui agit, pas seulement qui répond : ce que change OpenAI Skydive",
+      "summary": "OpenAI Skydive permet à ChatGPT de voir votre écran en temps réel et de prendre le contrôle de la souris et du clavier — un pas qui déplace la frontière entre assistant IA et collaborateur IA.",
+      "body": [
+        "Pendant des années, l'IA a été quelque chose à qui on parle. On pose une question, on reçoit une réponse. OpenAI Skydive change ça. Il observe votre écran en direct, déplace la souris, clique, tape et travaille dans les applications — pendant que vous décrivez ce que vous voulez en langage courant. **L'IA peut maintenant recevoir une tâche et l'accomplir seule**, directement sur votre ordinateur, sans que vous ayez à guider chaque clic.",
+        "Skydive a été lancé le 14 décembre sur Mac et étendu à Windows le 18 décembre. Contrairement à l'ancienne fonction de contrôle d'ordinateur, qui reposait sur une série de captures d'écran, Skydive reçoit **un flux vidéo en direct de tout votre bureau** — c'est ce qui le rend 17 fois plus rapide à la vitesse par défaut, et jusqu'à 26 fois plus vite au maximum. Il tourne sur GPT-6.1 Terra, le dernier modèle d'OpenAI. Depuis le 18 décembre, les abonnés Plus et Business Standard obtiennent une heure gratuite par semaine jusqu'au 2 janvier.",
+        "Skydive peut remplir des formulaires, déplacer des fichiers, naviguer dans des applications, entourer des objets dans une photo et commencer à travailler avant que vous ayez fini de décrire la tâche. Il s'arrête et demande votre accord avant d'envoyer un message ou de supprimer un fichier. Il ne sauvegarde ni vidéo ni audio de votre écran. Le principe est délibéré : **l'IA clique, mais vous approuvez ce qui compte**.",
+        "Un usage intensif coûte cher. Les abonnés Pro 100 ont environ cinq heures par semaine à vitesse standard. Ce n'est pas un outil qu'on laisse tourner toute la journée. Le cas d'usage pratique pour l'instant, ce sont **les tâches informatiques longues et répétitives que vous pouvez décrire entièrement en mots** — déplacer les fichiers d'une semaine dans les bons dossiers, remplir un tableur à partir d'une pile d'e-mails, ou cocher une liste dans plusieurs applications.",
+        "La chose la plus utile que vous puissiez faire maintenant est de dresser une courte liste : quelles tâches dans votre équipe prennent moins de 30 minutes mais impliquent de cliquer encore et encore sur les mêmes écrans ? C'est là que Skydive commence à valoir le coup. **Connaître vos tâches informatiques les plus fastidieuses avant de l'essayer** vous dira immédiatement si le coût en vaut la peine. L'essai gratuit jusqu'au 2 janvier est le bon moment pour tester."
+      ],
+      "keyFacts": [
+        { "value": "17×", "label": "vitesse par rapport à l'ancien mode ordinateur" },
+        { "value": "26×", "label": "vitesse au réglage le plus rapide" },
+        { "value": "14/18 déc.", "label": "lancement Mac, puis Windows" },
+        { "value": "1 h/semaine", "label": "gratuit pour les abonnés Plus jusqu'au 2 jan." }
+      ]
+    },
+    "ar": {
+      "title": "ذكاء اصطناعي يُنجز المهام لا يجيب فقط: ما الذي يغيّره OpenAI Skydive",
+      "summary": "يتيح OpenAI Skydive لـ ChatGPT رؤية شاشتك مباشرةً والتحكم في الفأرة ولوحة المفاتيح — خطوة تزيح الحدود بين مساعد الذكاء الاصطناعي وزميل العمل الافتراضي.",
+      "body": [
+        "لسنوات طويلة، كان الذكاء الاصطناعي شيئاً تتحدث إليه. تكتب سؤالاً وتحصل على إجابة. OpenAI Skydive يغيّر هذا. يراقب شاشتك مباشرة، ويحرك الفأرة، ويضغط، ويكتب، ويعمل عبر التطبيقات — بينما تصف ما تريده بلغة بسيطة. **يمكن للذكاء الاصطناعي الآن تلقّي مهمة وإنجازها بنفسه**، مباشرةً على جهازك، دون أن تُمسك بكل نقرة.",
+        "أُطلق Skydive في 14 ديسمبر لنظام Mac، وتوسّع إلى Windows في 18 ديسمبر. على خلاف وضع استخدام الحاسوب القديم الذي كان يعتمد على لقطات شاشة، يحصل Skydive على **بث فيديو مباشر لسطح مكتبك كاملاً** — هذا ما يجعله أسرع بـ17 مرة على الإعداد الافتراضي، وأسرع بـ26 مرة عند أعلى سرعة. يعمل على نموذج GPT-6.1 Terra، أحدث نماذج OpenAI. منذ 18 ديسمبر، يحصل مشتركو Plus وBusiness Standard على ساعة مجانية أسبوعياً حتى 2 يناير.",
+        "يستطيع Skydive ملء النماذج ونقل الملفات والتنقل بين التطبيقات ورسم دوائر حول الأشياء في الصور، ويبدأ العمل قبل أن تنهي وصف المهمة. يتوقف ويطلب موافقتك قبل إرسال رسالة أو حذف ملف. لا يحفظ فيديو شاشتك ولا صوتها. التصميم متعمّد: **الذكاء الاصطناعي ينقر، لكنك تعتمد ما يهم**.",
+        "الاستخدام المكثّف مكلف. يحصل مشتركو Pro 100 على نحو خمس ساعات أسبوعياً بالسرعة الافتراضية. هذه ليست أداة تتركها تعمل طوال اليوم. الاستخدام العملي الآن هو **المهام الحاسوبية الطويلة والمتكررة التي يمكنك وصفها كاملاً بكلمات** — نقل ملفات أسبوع إلى المجلدات الصحيحة، أو ملء جدول بيانات من مجموعة رسائل بريد إلكتروني، أو المرور على قائمة مهام عبر تطبيقات متعددة.",
+        "أفيد شيء يمكنك فعله الآن هو إعداد قائمة قصيرة: أي المهام في فريقك تستغرق أقل من 30 دقيقة لكنها تعتمد على النقر في نفس الشاشات مراراً وتكراراً؟ تلك هي بداية جدوى Skydive. **معرفة المهام الحاسوبية الأعلى احتكاكاً قبل تجربته** ستُخبرك فوراً إذا كانت التكلفة تستحق. الفترة المجانية الممتدة حتى 2 يناير هي اللحظة المناسبة للتجربة."
+      ],
+      "keyFacts": [
+        { "value": "17×", "label": "السرعة مقارنة بوضع استخدام الحاسوب القديم" },
+        { "value": "26×", "label": "السرعة عند أعلى إعداد" },
+        { "value": "14/18 ديس.", "label": "إطلاق Mac ثم Windows" },
+        { "value": "1 س/أسبوع", "label": "مجاناً لمشتركي Plus حتى 2 يناير" }
+      ]
+    }
+  }
+}
