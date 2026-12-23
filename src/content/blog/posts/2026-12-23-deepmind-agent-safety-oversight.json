@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-23-deepmind-agent-safety-oversight",
+  "date": "2026-12-23",
+  "tags": ["ai", "agents"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "Google DeepMind — Real-time security oversight for autonomous AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "title": "DEV Community — AI Daily Digest December 23, 2026: DeepMind guards agents in real time",
+      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "The Safety Layer AI Agents Have Been Missing Is Here",
+      "summary": "Google DeepMind built a system that checks every action an AI agent wants to take before it happens — and that changes what it looks like to safely deploy agents in real work.",
+      "body": [
+        "When you give an AI agent real powers — running code on your computer, browsing the web, sending messages — the obvious question is: what stops it from doing something harmful? Until now, the honest answer was not much. **Google DeepMind just shipped the first production-grade answer to that question**, and it changes what safe agent deployment looks like.",
+        "DeepMind calls it the security oversight agent. It sits between an agent and the actions it wants to take. Every tool call — open this file, run this command, visit this URL — gets an Allow, Ask, or Deny verdict before it executes. Most of the checking happens in code, not AI, so it runs fast. In Google's own internal developer workflows, **nearly 99% of actions pass without interruption** — the goal is not to slow agents down, but to stop the dangerous fraction.",
+        "The red-team numbers are concrete. When a skilled red team (Gray Swan AI) tested an agent running Gemini, the system cut successful prompt injection attacks by roughly three times compared to existing safeguards. Prompt injection is when a malicious website or document tries to hijack the agent and make it do something the user did not ask for — a real risk whenever an agent reads content from the internet. Against a coordinated AI attacker using an open-source attack tool, **the system proved four times more resistant than a purely AI-based monitor**.",
+        "The oversight agent is rolling out now in Google's Antigravity coding tool — it controls command execution and web link access, with expansion to more products planned. DeepMind is clear that no single safeguard stops everything. But the direction matters: **the question is no longer whether agents can be made safe, but where the safety layer comes from**. If your team is building or deploying agents, this is the emerging baseline to design against."
+      ],
+      "keyFacts": [
+        { "value": "~3x", "label": "fewer successful prompt injection attacks vs existing safeguards" },
+        { "value": "99%", "label": "of agent actions pass without interruption in live workflows" },
+        { "value": "4x", "label": "more resistant than a purely AI-based monitor" },
+        { "value": "tens of millions", "label": "developer actions protected daily at Google" }
+      ]
+    },
+    "de": {
+      "title": "Die Sicherheitsschicht, die KI-Agenten fehlte, ist endlich da",
+      "summary": "Google DeepMind hat ein System gebaut, das jede Aktion eines KI-Agenten prüft, bevor sie passiert — und das verändert, was der sichere Einsatz von Agenten in der echten Arbeit bedeutet.",
+      "body": [
+        "Wenn du einem KI-Agenten echte Befugnisse gibst — Code ausführen, im Web surfen, Nachrichten senden — stellt sich sofort die Frage: Was hält ihn davon ab, etwas Schädliches zu tun? Bislang war die ehrliche Antwort: nicht viel. **Google DeepMind hat gerade die erste produktionsreife Antwort auf diese Frage geliefert** — und das verändert, wie sichere Agent-Deployments aussehen.",
+        "DeepMind nennt es den Security Oversight Agent. Er sitzt zwischen einem Agenten und den Aktionen, die er ausführen will. Jeder Tool-Aufruf — diese Datei öffnen, diesen Befehl ausführen, diese URL besuchen — erhält ein Urteil (Zulassen, Fragen oder Verweigern), bevor er ausgeführt wird. Der Großteil der Prüfungen geschieht in Code, nicht in KI — daher läuft es schnell. In Googles internen Entwickler-Workflows **passieren fast 99 % aller Aktionen ohne Unterbrechung** — das Ziel ist nicht, Agenten zu verlangsamen, sondern den gefährlichen Bruchteil zu stoppen.",
+        "Die Red-Team-Zahlen sind konkret. Als ein erfahrenes Red Team (Gray Swan AI) einen Agenten auf Basis von Gemini testete, reduzierte das System erfolgreiche Prompt-Injection-Angriffe um etwa das Dreifache gegenüber bestehenden Schutzmaßnahmen. Prompt Injection ist, wenn eine bösartige Website oder ein Dokument versucht, den Agenten zu übernehmen und ihn etwas tun zu lassen, was der Nutzer nicht wollte — ein echtes Risiko, wenn Agenten Inhalte aus dem Internet lesen. Gegen einen koordinierten KI-Angreifer, der ein Open-Source-Angriffstool nutzte, **erwies sich das System als viermal widerstandsfähiger als ein rein KI-basierter Monitor**.",
+        "Der Oversight Agent wird jetzt in Googles Coding-Tool Antigravity ausgerollt — er kontrolliert Befehlsausführung und Web-Zugriff, eine Ausweitung auf weitere Produkte ist geplant. DeepMind macht klar, dass kein einziger Schutz alles aufhält. Aber die Richtung ist wichtig: **Die Frage ist nicht mehr, ob Agenten sicher gemacht werden können, sondern woher die Sicherheitsschicht kommt**. Wer Agenten baut oder einsetzt, sollte das als neue Grundlage für seine Architektur betrachten."
+      ],
+      "keyFacts": [
+        { "value": "~3x", "label": "weniger erfolgreiche Prompt-Injection-Angriffe vs. bestehende Schutzmaßnahmen" },
+        { "value": "99%", "label": "der Agenten-Aktionen passieren unterbrechungsfrei" },
+        { "value": "4x", "label": "widerstandsfähiger als ein rein KI-basierter Monitor" },
+        { "value": "tens of millions", "label": "täglich geschützte Entwickler-Aktionen bei Google" }
+      ]
+    },
+    "nl": {
+      "title": "De beveiligingslaag die AI-agenten misten, is er eindelijk",
+      "summary": "Google DeepMind heeft een systeem gebouwd dat elke actie van een AI-agent controleert vóórdat die plaatsvindt — en dat verandert wat het veilig inzetten van agenten in echte werkprocessen betekent.",
+      "body": [
+        "Als je een AI-agent echte bevoegdheden geeft — code uitvoeren, op het web surfen, berichten sturen — rijst meteen de vraag: wat weerhoudt hem ervan iets schadelijks te doen? Tot nu toe was het eerlijke antwoord: niet veel. **Google DeepMind heeft zojuist het eerste productieklare antwoord op die vraag geleverd** — en dat verandert hoe veilige agent-deployments eruit zien.",
+        "DeepMind noemt het de security oversight agent. Hij zit tussen een agent en de acties die hij wil uitvoeren. Elke tool-aanroep — dit bestand openen, dit commando uitvoeren, deze URL bezoeken — krijgt een oordeel (Toestaan, Vragen of Weigeren) vóór uitvoering. Het grootste deel van de controles gebeurt in code, niet door AI, waardoor het snel werkt. In Google's eigen interne ontwikkelaarswerkstromen **passeert bijna 99% van alle acties zonder onderbreking** — het doel is niet agenten te vertragen, maar het gevaarlijke deel te stoppen.",
+        "De red-team-cijfers zijn concreet. Toen een ervaren red team (Gray Swan AI) een agent op basis van Gemini testte, verminderde het systeem succesvolle prompt-injection-aanvallen met bijna driemaal ten opzichte van bestaande beveiligingen. Prompt injection is wanneer een kwaadaardige website of document probeert de agent over te nemen om iets te doen wat de gebruiker niet vroeg — een reëel risico als agenten internetinhoud lezen. Tegen een gecoördineerde AI-aanvaller die een open-source aanvalstool gebruikte, **bleek het systeem vier keer beter bestand dan een puur AI-gebaseerde monitor**.",
+        "De oversight agent wordt nu uitgerold in Google's codingtool Antigravity — hij bewaakt commando-uitvoering en toegang tot weblinks, met uitbreiding naar meer producten gepland. DeepMind is duidelijk dat geen enkele maatregel alles tegenhoudt. Maar de richting is belangrijk: **de vraag is niet langer óf agenten veilig genoeg kunnen zijn, maar waar de beveiligingslaag vandaan komt**. Wie met agenten bouwt of ze inzet, kan dit beschouwen als de nieuwe standaard om op te ontwerpen."
+      ],
+      "keyFacts": [
+        { "value": "~3x", "label": "minder succesvolle prompt-injection-aanvallen vs bestaande beveiliging" },
+        { "value": "99%", "label": "van agentacties passeert zonder onderbreking" },
+        { "value": "4x", "label": "beter bestand dan een puur AI-gebaseerde monitor" },
+        { "value": "tens of millions", "label": "dagelijks beschermde ontwikkelaarsacties bij Google" }
+      ]
+    },
+    "es": {
+      "title": "La capa de seguridad que les faltaba a los agentes de IA ya existe",
+      "summary": "Google DeepMind ha construido un sistema que revisa cada acción que un agente de IA quiere tomar antes de que ocurra — y eso cambia lo que significa desplegar agentes de forma segura en trabajo real.",
+      "body": [
+        "Cuando le das a un agente de IA poderes reales — ejecutar código en tu ordenador, navegar por la web, enviar mensajes — la pregunta obvia es: ¿qué le impide hacer algo dañino? Hasta ahora, la respuesta honesta era: poco. **Google DeepMind acaba de publicar la primera respuesta de nivel productivo a esa pregunta** — y cambia el aspecto que tiene el despliegue seguro de agentes.",
+        "DeepMind lo llama el security oversight agent. Se sitúa entre un agente y las acciones que quiere ejecutar. Cada llamada a una herramienta — abrir este archivo, ejecutar este comando, visitar esta URL — recibe un veredicto (Permitir, Preguntar o Denegar) antes de ejecutarse. La mayor parte de las comprobaciones ocurre en código, no en IA, así que funciona rápido. En los flujos de trabajo internos de desarrolladores de Google, **casi el 99% de las acciones pasan sin interrupción** — el objetivo no es ralentizar a los agentes, sino detener la fracción peligrosa.",
+        "Las cifras del red team son concretas. Cuando un equipo especializado (Gray Swan AI) probó un agente basado en Gemini, el sistema redujo los ataques de prompt injection exitosos en aproximadamente tres veces respecto a las protecciones existentes. El prompt injection es cuando un sitio web o documento malicioso intenta tomar el control del agente para que haga algo que el usuario no pidió — un riesgo real cuando los agentes leen contenido de internet. Contra un atacante de IA coordinado usando una herramienta de ataque de código abierto, **el sistema resultó cuatro veces más resistente que un monitor basado puramente en IA**.",
+        "El oversight agent se está desplegando ahora en la herramienta de código Antigravity de Google — controla la ejecución de comandos y el acceso a enlaces web, con expansión a más productos prevista. DeepMind es claro en que ninguna medida única lo detiene todo. Pero la dirección importa: **la pregunta ya no es si los agentes pueden hacerse seguros, sino de dónde viene la capa de seguridad**. Quien esté construyendo o desplegando agentes debería considerar esto como el nuevo estándar sobre el que diseñar."
+      ],
+      "keyFacts": [
+        { "value": "~3x", "label": "menos ataques de prompt injection exitosos vs protecciones existentes" },
+        { "value": "99%", "label": "de las acciones del agente pasan sin interrupción" },
+        { "value": "4x", "label": "más resistente que un monitor basado puramente en IA" },
+        { "value": "tens of millions", "label": "acciones de desarrolladores protegidas diariamente en Google" }
+      ]
+    },
+    "fr": {
+      "title": "La couche de sécurité qui manquait aux agents IA est enfin là",
+      "summary": "Google DeepMind a construit un système qui vérifie chaque action qu'un agent IA veut effectuer avant qu'elle ne se produise — et cela change ce que signifie déployer des agents en toute sécurité dans un vrai contexte de travail.",
+      "body": [
+        "Quand vous donnez à un agent IA de vrais pouvoirs — exécuter du code sur votre ordinateur, naviguer sur le web, envoyer des messages — la question évidente est : qu'est-ce qui l'empêche de faire quelque chose de dangereux ? Jusqu'ici, la réponse honnête était : pas grand-chose. **Google DeepMind vient de publier la première réponse prête pour la production à cette question** — et cela change ce à quoi ressemble le déploiement sûr des agents.",
+        "DeepMind l'appelle le security oversight agent. Il se place entre un agent et les actions qu'il veut exécuter. Chaque appel à un outil — ouvrir ce fichier, lancer cette commande, visiter cette URL — reçoit un verdict (Autoriser, Demander ou Refuser) avant de s'exécuter. L'essentiel des vérifications se fait dans du code, pas par une IA, donc ça va vite. Dans les flux de travail internes des développeurs Google, **près de 99 % des actions passent sans interruption** — l'objectif n'est pas de ralentir les agents, mais d'arrêter la fraction dangereuse.",
+        "Les chiffres du red team sont concrets. Quand une équipe spécialisée (Gray Swan AI) a testé un agent sur Gemini, le système a réduit les attaques de prompt injection réussies d'environ trois fois par rapport aux protections existantes. Le prompt injection, c'est quand un site malveillant ou un document essaie de prendre le contrôle de l'agent pour lui faire faire quelque chose que l'utilisateur n'a pas demandé — un risque réel quand l'agent lit du contenu venant d'internet. Contre un attaquant IA coordonné utilisant un outil d'attaque open source, **le système s'est révélé quatre fois plus résistant qu'un moniteur purement basé sur de l'IA**.",
+        "Le système se déploie maintenant dans l'outil de code Antigravity de Google — il contrôle l'exécution des commandes et l'accès aux liens web, avec une expansion à d'autres produits prévue. DeepMind est clair : aucune mesure unique ne bloque tout. Mais la direction est importante : **la question n'est plus de savoir si les agents peuvent être rendus sûrs, mais d'où vient la couche de sécurité**. Pour ceux qui construisent ou déploient des agents, c'est la nouvelle référence à intégrer dans la conception."
+      ],
+      "keyFacts": [
+        { "value": "~3x", "label": "moins d'attaques de prompt injection réussies vs protections existantes" },
+        { "value": "99%", "label": "des actions de l'agent passent sans interruption" },
+        { "value": "4x", "label": "plus résistant qu'un moniteur purement basé sur l'IA" },
+        { "value": "tens of millions", "label": "actions de développeurs protégées chaque jour chez Google" }
+      ]
+    },
+    "ar": {
+      "title": "طبقة الأمان التي كانت تفتقر إليها عملاء الذكاء الاصطناعي وصلت أخيراً",
+      "summary": "بنت Google DeepMind نظاماً يراجع كل إجراء يريد عميل الذكاء الاصطناعي تنفيذه قبل أن يحدث — وهذا يغير ما يعنيه النشر الآمن للعملاء في العمل الحقيقي.",
+      "body": [
+        "حين تمنح عميل ذكاء اصطناعي صلاحيات حقيقية — تشغيل الكود على حاسوبك، تصفح الويب، إرسال الرسائل — يطرح السؤال المباشر نفسه: ما الذي يمنعه من فعل شيء ضار؟ حتى الآن، كانت الإجابة الصادقة: لا شيء كثير. **أطلقت Google DeepMind للتو أول إجابة جاهزة للإنتاج على هذا السؤال** — وهي تغير ما يبدو عليه النشر الآمن للعملاء.",
+        "تسميه DeepMind عميل الإشراف الأمني (security oversight agent). يجلس بين العميل والإجراءات التي يريد تنفيذها. كل استدعاء لأداة — فتح هذا الملف، تشغيل هذا الأمر، زيارة هذا الرابط — يحصل على حكم (سماح، سؤال، أو رفض) قبل التنفيذ. معظم الفحوصات تتم في الكود لا في الذكاء الاصطناعي، لذا تعمل بسرعة. في سير عمل المطورين الداخليين بـ Google، **تمر ما يقرب من 99% من الإجراءات دون توقف** — الهدف ليس إبطاء العملاء، بل إيقاف الجزء الخطير.",
+        "أرقام الفريق الأحمر واضحة. حين اختبر فريق متخصص (Gray Swan AI) عميلاً مبنياً على Gemini، قلّص النظام الهجمات الناجحة عبر حقن التعليمات بما يعادل ثلاثة أضعاف مقارنةً بالحمايات القائمة. حقن التعليمات هو حين تحاول صفحة ويب أو وثيقة خبيثة اختطاف العميل لجعله يفعل ما لم يطلبه المستخدم — وهو خطر حقيقي حين يقرأ العميل محتوى من الإنترنت. في مواجهة ذكاء اصطناعي معادٍ ومنسّق يستخدم أداة هجوم مفتوحة المصدر، **أثبت النظام أنه أربعة أضعاف مقاومةً من مراقب قائم بالكامل على الذكاء الاصطناعي**.",
+        "يُطرح النظام الآن في أداة البرمجة Antigravity من Google — يتحكم في تشغيل الأوامر والوصول إلى روابط الويب، مع تخطيط للتوسع إلى منتجات أخرى. DeepMind صريحة في أن لا إجراءً واحداً يوقف كل شيء. لكن الاتجاه مهم: **السؤال لم يعد عن إمكانية جعل العملاء آمنين، بل عن مصدر طبقة الأمان**. من يبني أو ينشر عملاء الذكاء الاصطناعي يجب أن يتعامل مع هذا باعتباره المعيار الجديد للتصميم."
+      ],
+      "keyFacts": [
+        { "value": "~3x", "label": "أقل في هجمات حقن التعليمات الناجحة مقارنةً بالحمايات القائمة" },
+        { "value": "99%", "label": "من إجراءات العميل تمر دون توقف" },
+        { "value": "4x", "label": "أكثر مقاومةً من مراقب قائم بالكامل على الذكاء الاصطناعي" },
+        { "value": "tens of millions", "label": "إجراءات مطورين محمية يومياً في Google" }
+      ]
+    }
+  }
+}
