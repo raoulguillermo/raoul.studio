@@ -1,0 +1,109 @@
+{
+  "slug": "2026-12-25-ai-security-patching-oss",
+  "date": "2026-12-25",
+  "tags": ["ai", "security"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    { "title": "Anthropic — OSS Scanner: early results", "url": "https://www.anthropic.com/research/oss-scanner-dec-2026" },
+    { "title": "AI Weekly — AI News December 23, 2026", "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23" },
+    { "title": "AI Weekly — Anthropic OSS Scanner alert", "url": "https://aiweekly.co/alerts/anthropic-oss-scanner-85077-reports-21337-patches" }
+  ],
+  "locales": {
+    "en": {
+      "title": "AI is finding and fixing security holes better than humans can",
+      "summary": "Anthropic's AI security scanner has patched over 21,000 open-source bugs in two months — with far fewer mistakes than human developers make.",
+      "body": [
+        "Every piece of software has bugs. Some of those bugs are security holes that attackers can use to steal data or take over systems. Finding them is slow, expensive work — normally done by specialist teams. This month, Anthropic published results showing that **an AI agent can do this job at a scale no human team could match**.",
+        "Since October 8, Anthropic's OSS Scanner — powered by Claude — has sent 85,077 security reports to 594 open-source projects. The maintainers of those projects have already patched 21,337 of the reported bugs. The quality is striking: when the AI wrote the fix, it was later undone because it caused problems just 0.2% of the time. **Human-written patches in the same projects were undone 2.3% of the time** — more than ten times as often.",
+        "Here is how it works. Projects choose to join. Claude scans their code, finds a possible weakness, writes a plain-English report, and generates up to three possible patches. A second AI agent checks each patch before it goes to the developer. By the time a maintainer receives a report, 84% of the time there is already a ready-to-use fix attached. The scanner is also improving: it found 99% more bugs on the same test code in December than it did at launch in October.",
+        "Each finding costs about $79, with the most serious ones around $550. Those prices are low enough that teams with no dedicated security staff can now afford continuous scanning. **This is what AI doing real, useful work looks like** — not generating text, but finding and fixing real problems in live code, running around the clock. If you maintain an open-source project, enrollment is free; Anthropic covers costs through its Defender Advantage Fund."
+      ],
+      "keyFacts": [
+        { "value": "85,077", "label": "security reports sent since October" },
+        { "value": "21,337", "label": "bugs patched in two months" },
+        { "value": "0.2%", "label": "AI patch revert rate (vs. 2.3% for humans)" },
+        { "value": "$79", "label": "cost per vulnerability report" }
+      ]
+    },
+    "de": {
+      "title": "KI findet und behebt Sicherheitslücken besser als Menschen",
+      "summary": "Anthropics KI-Sicherheitsscanner hat in zwei Monaten über 21.000 Bugs in Open-Source-Projekten behoben — mit weit weniger Fehlern als menschliche Entwickler.",
+      "body": [
+        "Jede Software hat Bugs. Manche davon sind Sicherheitslücken, die Angreifer nutzen können, um Daten zu stehlen oder Systeme zu übernehmen. Diese Lücken zu finden ist langsam und teuer — normalerweise die Arbeit von Spezialistenteams. Diesen Monat veröffentlichte Anthropic Ergebnisse, die zeigen, dass **eine KI diese Aufgabe in einem Ausmaß übernehmen kann, das kein menschliches Team erreicht**.",
+        "Seit dem 8. Oktober hat Anthropics OSS-Scanner — betrieben von Claude — 85.077 Sicherheitsberichte an 594 Open-Source-Projekte geschickt. Die Maintainer haben bereits 21.337 der gemeldeten Bugs behoben. Beeindruckend ist die Qualität: Wenn die KI den Fix schrieb, wurde er nur in 0,2 % der Fälle wieder rückgängig gemacht. **Von Menschen geschriebene Patches wurden in denselben Projekten 2,3 % der Zeit zurückgenommen** — mehr als zehnmal so oft.",
+        "So funktioniert es: Projekte melden sich freiwillig an. Claude scannt ihren Code, findet eine mögliche Schwachstelle, schreibt einen verständlichen Bericht und erstellt bis zu drei mögliche Patches. Ein zweiter KI-Agent prüft jeden Patch, bevor er zum Entwickler gelangt. Wenn ein Maintainer einen Bericht erhält, liegt in 84 % der Fälle bereits ein gebrauchsfertiger Fix bei. Der Scanner wird auch besser: Im Dezember fand er 99 % mehr Bugs im selben Testcode als bei seinem Start im Oktober.",
+        "Jeder Fund kostet etwa 79 Dollar, die schwerwiegendsten rund 550 Dollar. Diese Preise sind niedrig genug, damit auch Teams ohne eigenes Sicherheitsteam eine kontinuierliche Sicherheitsprüfung durchführen können. **So sieht KI bei echter, nützlicher Arbeit aus** — nicht beim Textgenerieren, sondern beim Aufspüren und Beheben realer Probleme im Live-Code, rund um die Uhr. Wer ein Open-Source-Projekt betreut, kann sich kostenlos anmelden; Anthropic übernimmt die Kosten über den Defender Advantage Fund."
+      ],
+      "keyFacts": [
+        { "value": "85,077", "label": "Sicherheitsberichte seit Oktober verschickt" },
+        { "value": "21,337", "label": "Bugs in zwei Monaten behoben" },
+        { "value": "0.2%", "label": "Rücknahmequote KI-Patches (ggü. 2,3 % bei Menschen)" },
+        { "value": "$79", "label": "Kosten pro Schwachstellenbericht" }
+      ]
+    },
+    "nl": {
+      "title": "AI vindt en repareert beveiligingsgaten beter dan mensen",
+      "summary": "Anthropics AI-beveiligingsscanner heeft in twee maanden meer dan 21.000 open-source bugs gepatcht — met veel minder fouten dan menselijke ontwikkelaars maken.",
+      "body": [
+        "Elke software heeft bugs. Sommige daarvan zijn beveiligingsgaten die aanvallers kunnen gebruiken om gegevens te stelen of systemen over te nemen. Die gaten vinden is traag en duur werk — normaal gesproken gedaan door gespecialiseerde teams. Deze maand publiceerde Anthropic resultaten waaruit blijkt dat **een AI dit werk kan doen op een schaal die geen enkel menselijk team aankan**.",
+        "Sinds 8 oktober heeft Anthropics OSS-scanner — aangedreven door Claude — 85.077 beveiligingsrapporten gestuurd naar 594 open-source projecten. De beheerders van die projecten hebben al 21.337 van de gemelde bugs gepatcht. Opvallend is de kwaliteit: wanneer de AI de fix schreef, werd die slechts 0,2% van de tijd teruggedraaid. **Door mensen geschreven patches in dezelfde projecten werden 2,3% van de tijd teruggedraaid** — meer dan tien keer zo vaak.",
+        "Zo werkt het. Projecten kunnen zich aanmelden. Claude scant hun code, vindt een mogelijke kwetsbaarheid, schrijft een begrijpelijk rapport en genereert tot drie mogelijke patches. Een tweede AI-agent controleert elke patch voordat die naar de ontwikkelaar gaat. Wanneer een beheerder een rapport ontvangt, is er in 84% van de gevallen al een gebruiksklare fix bijgesloten. De scanner wordt ook beter: in december vond hij 99% meer bugs in dezelfde testcode dan bij de lancering in oktober.",
+        "Elke bevinding kost ongeveer $79, de meest ernstige zo'n $550. Die prijzen zijn laag genoeg dat teams zonder eigen beveiligingspersoneel nu doorlopende scanning kunnen betalen. **Dit is hoe AI er uitziet bij echt, nuttig werk** — niet het genereren van tekst, maar het vinden en oplossen van echte problemen in live code, dag en nacht. Als je een open-source project beheert, is aanmelden gratis; Anthropic dekt de kosten via zijn Defender Advantage Fund."
+      ],
+      "keyFacts": [
+        { "value": "85,077", "label": "beveiligingsrapporten verstuurd sinds oktober" },
+        { "value": "21,337", "label": "bugs gepatcht in twee maanden" },
+        { "value": "0.2%", "label": "terugdraaipercentage AI-patches (vs. 2,3% voor mensen)" },
+        { "value": "$79", "label": "kosten per kwetsbaarheidsrapport" }
+      ]
+    },
+    "es": {
+      "title": "La IA encuentra y repara agujeros de seguridad mejor que los humanos",
+      "summary": "El escáner de seguridad con IA de Anthropic ha parcheado más de 21.000 errores en software de código abierto en dos meses — con muchos menos fallos que los desarrolladores humanos.",
+      "body": [
+        "Todo el software tiene errores. Algunos son agujeros de seguridad que los atacantes pueden usar para robar datos o tomar el control de sistemas. Encontrarlos es un trabajo lento y costoso, normalmente a cargo de equipos especializados. Este mes, Anthropic publicó resultados que muestran que **una IA puede hacer este trabajo a una escala que ningún equipo humano podría alcanzar**.",
+        "Desde el 8 de octubre, el OSS Scanner de Anthropic — impulsado por Claude — ha enviado 85.077 informes de seguridad a 594 proyectos de código abierto. Los mantenedores de esos proyectos ya han corregido 21.337 de los errores reportados. La calidad es notable: cuando la IA escribió la corrección, solo se revirtió en el 0,2 % de los casos. **Los parches escritos por humanos en los mismos proyectos se revirtieron el 2,3 % de las veces** — más de diez veces más.",
+        "Así funciona: los proyectos se apuntan voluntariamente. Claude escanea su código, encuentra una posible vulnerabilidad, escribe un informe en lenguaje sencillo y genera hasta tres posibles parches. Un segundo agente de IA revisa cada parche antes de enviarlo al desarrollador. Cuando un mantenedor recibe un informe, el 84 % de las veces ya viene con una corrección lista para usar. El escáner también mejora con el tiempo: en diciembre encontró un 99 % más de errores en el mismo código de prueba que al lanzarse en octubre.",
+        "Cada hallazgo cuesta unos 79 dólares, y los más graves, unos 550. Esos precios son lo suficientemente bajos como para que equipos sin personal de seguridad dedicado puedan permitirse un análisis continuo. **Así es como la IA hace trabajo real y útil** — no generando texto, sino encontrando y solucionando problemas reales en código en producción, las veinticuatro horas. Si mantienes un proyecto de código abierto, inscribirte es gratuito; Anthropic cubre los costos a través de su Defender Advantage Fund."
+      ],
+      "keyFacts": [
+        { "value": "85,077", "label": "informes de seguridad enviados desde octubre" },
+        { "value": "21,337", "label": "errores corregidos en dos meses" },
+        { "value": "0.2%", "label": "tasa de reversión de parches IA (vs. 2,3 % para humanos)" },
+        { "value": "$79", "label": "costo por informe de vulnerabilidad" }
+      ]
+    },
+    "fr": {
+      "title": "L'IA trouve et corrige les failles de sécurité mieux que les humains",
+      "summary": "Le scanner de sécurité IA d'Anthropic a corrigé plus de 21 000 bugs dans des logiciels open source en deux mois — avec bien moins d'erreurs que les développeurs humains.",
+      "body": [
+        "Tout logiciel contient des bugs. Certains sont des failles de sécurité que des attaquants peuvent exploiter pour voler des données ou prendre le contrôle de systèmes. Les trouver est un travail lent et coûteux, habituellement confié à des équipes spécialisées. Ce mois-ci, Anthropic a publié des résultats montrant qu'**une IA peut désormais faire ce travail à une échelle qu'aucune équipe humaine ne pourrait atteindre**.",
+        "Depuis le 8 octobre, l'OSS Scanner d'Anthropic — alimenté par Claude — a envoyé 85 077 rapports de sécurité à 594 projets open source. Les mainteneurs de ces projets ont déjà corrigé 21 337 des bugs signalés. La qualité est remarquable : lorsque l'IA a rédigé la correction, elle n'a été annulée que dans 0,2 % des cas. **Les correctifs écrits par des humains dans les mêmes projets ont été annulés dans 2,3 % des cas** — plus de dix fois plus souvent.",
+        "Voici comment ça fonctionne. Les projets s'inscrivent volontairement. Claude analyse leur code, détecte une vulnérabilité potentielle, rédige un rapport en langage clair et génère jusqu'à trois correctifs possibles. Un second agent IA vérifie chaque correctif avant qu'il ne parvienne au développeur. Quand un mainteneur reçoit un rapport, 84 % du temps un correctif prêt à l'emploi est déjà joint. Le scanner s'améliore également : en décembre, il a trouvé 99 % de bugs en plus sur le même code de test qu'au lancement en octobre.",
+        "Chaque découverte coûte environ 79 dollars, et les plus graves environ 550 dollars. Ces prix sont suffisamment bas pour que des équipes sans personnel dédié à la sécurité puissent désormais se payer une analyse continue. **Voilà à quoi ressemble une IA qui fait un vrai travail utile** — pas de la génération de texte, mais la détection et la correction de vrais problèmes dans du code en production, vingt-quatre heures sur vingt-quatre. Si vous gérez un projet open source, l'inscription est gratuite ; Anthropic couvre les coûts via son Defender Advantage Fund."
+      ],
+      "keyFacts": [
+        { "value": "85,077", "label": "rapports de sécurité envoyés depuis octobre" },
+        { "value": "21,337", "label": "bugs corrigés en deux mois" },
+        { "value": "0.2%", "label": "taux de retour des correctifs IA (vs. 2,3 % pour les humains)" },
+        { "value": "$79", "label": "coût par rapport de vulnérabilité" }
+      ]
+    },
+    "ar": {
+      "title": "الذكاء الاصطناعي يكتشف ثغرات الأمان ويصلحها أفضل من البشر",
+      "summary": "اكتشف ماسح أمان الذكاء الاصطناعي من Anthropic وأصلح أكثر من 21,000 خطأ في البرمجيات مفتوحة المصدر في شهرين — بأخطاء أقل بكثير مما يرتكبه المطورون.",
+      "body": [
+        "كل برنامج يحتوي على أخطاء. بعض هذه الأخطاء عبارة عن ثغرات أمنية يمكن للمهاجمين استغلالها لسرقة البيانات أو السيطرة على الأنظمة. العثور على هذه الثغرات عمل بطيء ومكلف — يقوم به عادةً فرق متخصصة. هذا الشهر، نشرت Anthropic نتائج تُظهر أن **الذكاء الاصطناعي يمكنه الآن القيام بهذا العمل على نطاق لا يستطيع أي فريق بشري مجاراته**.",
+        "منذ الثامن من أكتوبر، أرسل ماسح OSS من Anthropic — المدعوم بـ Claude — 85,077 تقرير أمني إلى 594 مشروعاً مفتوح المصدر. وقد أصلح المشرفون على هذه المشاريع بالفعل 21,337 من الأخطاء المُبلَّغ عنها. الجودة لافتة للنظر: عندما كتب الذكاء الاصطناعي الإصلاح، لم يُتراجع عنه إلا في 0.2 % من الحالات. **أما الإصلاحات التي كتبها البشر في المشاريع نفسها فقد تراجع عنها 2.3 % من الوقت** — أكثر من عشرة أضعاف.",
+        "إليك كيفية عمله: تنضم المشاريع طوعاً. يفحص Claude الكود، ويكتشف ثغرة محتملة، ويكتب تقريراً بلغة بسيطة، ويولّد ما يصل إلى ثلاثة إصلاحات ممكنة. يتحقق عميل ذكاء اصطناعي ثانٍ من كل إصلاح قبل إرساله إلى المطور. عندما يتلقى المشرف تقريراً، يكون مرفقاً به في 84 % من الأحيان إصلاح جاهز للاستخدام. كما يتحسن الماسح مع مرور الوقت: في ديسمبر اكتشف أخطاءً أكثر بنسبة 99 % على نفس كود الاختبار مقارنةً بوقت إطلاقه في أكتوبر.",
+        "تكلف كل ثغرة حوالي 79 دولاراً، والأكثر خطورة منها حوالي 550 دولاراً. هذه الأسعار منخفضة بما يكفي لتمكين الفرق التي لا تمتلك موظفين أمنيين متخصصين من تحمّل تكاليف الفحص المستمر. **هكذا يبدو الذكاء الاصطناعي وهو يؤدي عملاً حقيقياً ومفيداً** — ليس توليد النصوص، بل اكتشاف مشاكل حقيقية في الكود الحي وإصلاحها، على مدار الساعة. إذا كنت تدير مشروعاً مفتوح المصدر، فالتسجيل مجاني؛ تتكفل Anthropic بالتكاليف عبر صندوق Defender Advantage."
+      ],
+      "keyFacts": [
+        { "value": "85,077", "label": "تقرير أمني مُرسَل منذ أكتوبر" },
+        { "value": "21,337", "label": "خطأ تم إصلاحه في شهرين" },
+        { "value": "0.2%", "label": "معدل التراجع عن إصلاحات الذكاء الاصطناعي (مقابل 2.3% للبشر)" },
+        { "value": "$79", "label": "تكلفة كل تقرير ثغرة" }
+      ]
+    }
+  }
+}
