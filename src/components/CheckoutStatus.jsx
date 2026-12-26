@@ -2,10 +2,10 @@
 
 import { useEffect, useState } from 'react'
 
-// After Stripe sends someone back, wait for poofy-plus-api's webhook to grant
-// the purchase. The redirect alone proves nothing, so poll this purchase's
-// status every 2s for up to 30s.
-export default function CheckoutStatus({ teamId, sessionId, waiting, done, slow }) {
+// After Stripe sends someone back, wait for poofy-plus-api's webhook to apply
+// the plan. The redirect alone proves nothing, so poll this checkout's status
+// every 2s for up to 30s.
+export default function CheckoutStatus({ sessionId, waiting, done, slow, expired }) {
   const [state, setState] = useState('pending')
 
   useEffect(() => {
@@ -14,12 +14,11 @@ export default function CheckoutStatus({ teamId, sessionId, waiting, done, slow 
     async function check() {
       if (stop) return
       tries += 1
-      const res = await fetch(
-        `/api/poofy-events/checkout-status?teamId=${encodeURIComponent(teamId)}&sessionId=${encodeURIComponent(sessionId)}`,
-        { cache: 'no-store' },
-      ).catch(() => null)
+      const res = await fetch(`/api/me/checkout-status?sessionId=${encodeURIComponent(sessionId)}`, {
+        cache: 'no-store',
+      }).catch(() => null)
       const data = res ? await res.json().catch(() => ({})) : {}
-      if (data.status === 'complete') return setState('complete')
+      if (data.status === 'complete' || data.status === 'expired') return setState(data.status)
       if (tries >= 15) return setState('slow')
       setTimeout(check, 2000)
     }
@@ -27,11 +26,11 @@ export default function CheckoutStatus({ teamId, sessionId, waiting, done, slow 
     return () => {
       stop = true
     }
-  }, [teamId, sessionId])
+  }, [sessionId])
 
-  const text = state === 'complete' ? done : state === 'slow' ? slow : waiting
+  const text = { complete: done, slow, expired }[state] ?? waiting
   return (
-    <p role="status" aria-live="polite" className="mt-8 max-w-2xl text-xl md:text-2xl leading-snug text-ink/80">
+    <p role="status" aria-live="polite" className="text-lg md:text-xl leading-snug text-ink/80">
       {state === 'complete' ? <span className="text-accent">✓ </span> : null}
       {text}
     </p>

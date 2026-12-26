@@ -4,6 +4,6 @@ export const APPS = [
   {
     slug: 'poofy-events',
     pricingHref: '/poofy-events',
-    billingHref: '/poofy-events/billing',
+    billingHref: '/account/subscription',
   },
 ]

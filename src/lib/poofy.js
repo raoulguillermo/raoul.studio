@@ -30,3 +30,10 @@ export async function getPrices() {
   if (status !== 200 || !Array.isArray(data.prices)) return null
   return Object.fromEntries(data.prices.map((p) => [p.product, p]))
 }
+
+// The per-seat plans (essential, pro, enterprise), cached for an hour.
+// → [{ id, pricePerSeat (cents), currency, interval, minSeats, maxSeats, storageGB }]
+export async function getSeatPlans() {
+  const { status, data } = await poofy('/api/billing/prices', { next: { revalidate: 3600 } })
+  return status === 200 && Array.isArray(data) ? data : null
+}

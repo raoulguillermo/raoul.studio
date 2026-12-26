@@ -348,3 +348,9 @@ textarea.field-input {
 @media (prefers-reduced-motion: reduce) {
   #siteLoader span { animation: none; }
 }
+
+/* ============ ACCOUNT (compact form controls) ============ */
+.field-input.field-sm { font-size: 1.125rem; padding: .5rem 0; }
+@media (min-width: 768px) { .field-input.field-sm { font-size: 1.25rem; } }
+.send-btn.send-sm { font-size: clamp(1.5rem, 3.5vw, 2rem); }
+.send-btn:disabled { opacity: .4; cursor: default; }
