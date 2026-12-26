@@ -1,9 +1,9 @@
 // Third in the right-hand column of fixed controls, under the language
-// switcher. /account sends signed-out visitors to the login page.
+// switcher. Goes to the client dashboard on account.raoul.studio.
 export default function AccountButton({ label }) {
   return (
     <a
-      href="/account"
+      href="https://account.raoul.studio"
       aria-label={label}
       className="phone-toggle fixed right-5 md:right-6 top-[200px] md:top-[228px] z-[50] w-14 h-14 md:w-16 md:h-16 flex items-center justify-center outline-none"
     >

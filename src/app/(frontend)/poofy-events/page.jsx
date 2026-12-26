@@ -87,7 +87,7 @@ export default async function PoofyEventsPricing() {
                     ))}
                   </ul>
                   <a
-                    href="/poofy-events/billing"
+                    href="/contact"
                     className="mt-8 self-start ul text-sm font-semibold uppercase tracking-wider text-accent"
                   >
                     {s.getStarted} →
