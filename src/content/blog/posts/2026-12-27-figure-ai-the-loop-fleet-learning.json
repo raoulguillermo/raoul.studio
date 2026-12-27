@@ -1,0 +1,121 @@
+{
+  "slug": "2026-12-27-figure-ai-the-loop-fleet-learning",
+  "date": "2026-12-27",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "image": {
+    "url": "https://www.unite.ai/wp-content/uploads/2026/12/figure-opens-400-robot-lab-for-real-world-reinforcement-learning.webp",
+    "alt": "Rows of humanoid robots at home-style sink stations inside Figure AI's The Loop training facility",
+    "credit": "Unite.AI / Figure AI"
+  },
+  "sources": [
+    {
+      "title": "Figure AI — Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    },
+    {
+      "title": "Unite.AI — Figure Opens 400-Robot Lab for Real-World Reinforcement Learning",
+      "url": "https://www.unite.ai/figure-opens-400-robot-lab-for-real-world-reinforcement-learning/"
+    },
+    {
+      "title": "Pebblous — Figure AI The Loop and 6 More Robot Stories (Week 52, 2026)",
+      "url": "https://blog.pebblous.ai/blog/weekly-physical-ai-2026-12-25/en/"
+    },
+    {
+      "title": "MLQ.AI — Figure's The Loop retrains 400 humanoid robots every five minutes",
+      "url": "https://mlq.ai/news/figures-the-loop-retrains-400-humanoid-robots-every-five-minutes/"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "Deploying robots is now how you train them",
+      "summary": "Figure AI built a facility where 400 robots teach each other by sharing what they learn every five minutes, showing that the more robots a company deploys, the faster they all get better.",
+      "body": [
+        "Figure AI just opened a facility where 400 humanoid robots work around the clock. Their one job: washing dishes and loading the dishwasher. Not because Figure needs clean plates — but because their robots need to learn. Every five minutes, every robot uploads what it did right and what it did wrong. Figure uses that stream of experience to update its AI model, then sends the new version back to all 400 robots over the air. The cycle repeats. **The real world is replacing the lab as the place where robots get smart.**",
+        "Until now, robots mostly trained in simulation — virtual copies of the world built on computers. The problem is that simulations are never quite right. Soap splashes. A dish shifts. The dishwasher rack sticks. Robots trained in simulation often fail the moment they handle something real. By running real robots on a real task, Figure collects the messy, unpredictable data that no simulator can generate. And because all 400 share what they learn, **every failure now teaches the whole fleet at once**.",
+        "This is where the business story gets interesting. Figure says the bigger the fleet, the more there is to share. That means a company with more robots deployed will also have robots that improve faster — which makes them more attractive — which helps sell and deploy more. **Deploying robots is now also a way to train them.** That is a compounding advantage any company evaluating automation should take seriously.",
+        "Figure has not published results yet — no numbers on how much the robots actually improved. The Loop is new, and dishwashing is a narrow task. The real test is whether this approach scales to hundreds of different homes. Figure's bet is that it will. **The question every business should now ask: which robot vendor has the most robots learning right now?**"
+      ],
+      "keyFacts": [
+        { "value": "400", "label": "robots training simultaneously in one building" },
+        { "value": "every 5 min", "label": "how often the fleet uploads its experience" },
+        { "value": "Dec 22, 2026", "label": "when Figure AI announced The Loop" }
+      ]
+    },
+    "de": {
+      "title": "Roboter einzusetzen ist jetzt die neue Art, sie zu trainieren",
+      "summary": "Figure AI hat eine Anlage eröffnet, in der 400 Roboter im Fünf-Minuten-Takt ihre Erfahrungen teilen — und zeigt damit, dass eine größere Roboterflotte automatisch schneller lernt.",
+      "body": [
+        "Figure AI hat eine Anlage eröffnet, in der 400 humanoide Roboter rund um die Uhr arbeiten. Ihre einzige Aufgabe: Geschirr spülen und die Spülmaschine einräumen. Nicht weil Figure saubere Teller braucht — sondern weil ihre Roboter lernen sollen. Alle fünf Minuten laden alle 400 Roboter hoch, was sie richtig gemacht haben und was schief ging. Figure wertet diese Erfahrungen aus, aktualisiert sein KI-Modell und spielt die neue Version kabellos an alle Roboter zurück. Dann beginnt der Zyklus von vorn. **Die echte Welt ersetzt das Labor als den Ort, an dem Roboter klug werden.**",
+        "Bisher trainierten Roboter meist in Simulationen — virtuellen Welten auf dem Computer. Das Problem: Simulationen stimmen nie ganz. Seifenwasser spritzt. Ein Teller rutscht. Die Spülmaschinen-Schublade klemmt. Roboter, die nur virtuell trainiert haben, versagen oft beim ersten echten Einsatz. Indem Figure echte Roboter an einer echten Aufgabe laufen lässt, sammelt es Daten, die keine Simulation erzeugen kann. Und weil alle 400 ihr Wissen teilen, **lehrt jeder Fehler die gesamte Flotte auf einmal**.",
+        "Hier wird die Geschichte auch wirtschaftlich interessant. Figure sagt: Je größer die Flotte, desto mehr gibt es zu teilen. Das bedeutet: Ein Unternehmen mit mehr eingesetzten Robotern hat Roboter, die schneller besser werden — was sie attraktiver macht — was zu mehr Verkäufen führt. **Roboter einzusetzen ist jetzt auch eine Art, sie zu trainieren.** Das ist ein Vorteil, der sich verstärkt, und den jedes Unternehmen mit Automatisierungsplänen ernst nehmen sollte.",
+        "Figure hat noch keine Ergebnisse veröffentlicht — keine Zahlen, wie viel die Roboter tatsächlich besser geworden sind. The Loop ist neu, und Geschirrspülen ist eine enge Aufgabe. Der echte Test ist, ob dieser Ansatz auf Hunderte verschiedener Haushalte skaliert. Figure wettet darauf, dass er es tut. **Die Frage, die jedes Unternehmen jetzt stellen sollte: Welcher Roboterhersteller hat gerade die meisten lernenden Roboter im Einsatz?**"
+      ],
+      "keyFacts": [
+        { "value": "400", "label": "Roboter trainieren gleichzeitig in einer Anlage" },
+        { "value": "every 5 min", "label": "wie oft die Flotte ihre Erfahrungen überträgt" },
+        { "value": "Dec 22, 2026", "label": "als Figure AI The Loop ankündigte" }
+      ]
+    },
+    "nl": {
+      "title": "Robots inzetten is nu ook de manier om ze te trainen",
+      "summary": "Figure AI opende een faciliteit waar 400 robots elke vijf minuten hun ervaringen delen, en laat daarmee zien dat een grotere robotvloot automatisch sneller leert.",
+      "body": [
+        "Figure AI heeft een faciliteit geopend waar 400 mensachtige robots dag en nacht werken. Hun enige taak: afwassen en de vaatwasser inladen. Niet omdat Figure schoon servies nodig heeft — maar omdat de robots moeten leren. Elke vijf minuten laden alle 400 robots hun successen en mislukkingen op. Figure analyseert die ervaringen, werkt zijn AI-model bij en stuurt de nieuwe versie draadloos terug naar alle robots. Dan begint de cyclus opnieuw. **De echte wereld vervangt het lab als de plek waar robots slim worden.**",
+        "Tot nu toe trainden robots vooral in simulaties — virtuele omgevingen op computers. Het probleem: simulaties kloppen nooit helemaal. Zeepwater spat. Een bord schuift. De vaatwassermand hapert. Robots die alleen virtueel trainden, lopen vast zodra ze iets echts aanpakken. Door echte robots op een echte taak te laten draaien, verzamelt Figure data die geen simulator kan produceren. En omdat alle 400 robots hun kennis delen, **leert elke fout de hele vloot tegelijk**.",
+        "Hier wordt het ook zakelijk interessant. Figure zegt: hoe groter de vloot, hoe meer er te delen valt. Een bedrijf met meer inzetbare robots heeft robots die sneller beter worden — waardoor ze aantrekkelijker zijn — wat leidt tot meer verkoop. **Robots inzetten is nu ook een manier om ze te trainen.** Dat is een voordeel dat zich opstapelt, en dat elk bedrijf dat automatisering overweegt serieus moet nemen.",
+        "Figure heeft nog geen resultaten gepubliceerd — geen cijfers over hoeveel de robots daadwerkelijk verbeterd zijn. The Loop is nieuw, en afwassen is een smalle taak. De echte test is of deze aanpak werkt voor honderden verschillende huishoudens. Figure gokt van wel. **De vraag die elk bedrijf nu moet stellen: welke robotleverancier heeft op dit moment de meeste lerende robots in gebruik?**"
+      ],
+      "keyFacts": [
+        { "value": "400", "label": "robots die tegelijkertijd trainen in één gebouw" },
+        { "value": "every 5 min", "label": "hoe vaak de vloot haar ervaringen uploadt" },
+        { "value": "Dec 22, 2026", "label": "wanneer Figure AI The Loop aankondigde" }
+      ]
+    },
+    "es": {
+      "title": "Desplegar robots es ahora también la forma de entrenarlos",
+      "summary": "Figure AI construyó una instalación donde 400 robots se enseñan mutuamente compartiendo lo que aprenden cada cinco minutos, mostrando que cuantos más robots despliega una empresa, más rápido mejoran todos.",
+      "body": [
+        "Figure AI acaba de abrir una instalación donde 400 robots humanoides trabajan sin parar, día y noche. Su única tarea: lavar platos y cargar el lavavajillas. No porque Figure necesite platos limpios, sino porque sus robots deben aprender. Cada cinco minutos, los 400 robots suben lo que hicieron bien y lo que salió mal. Figure usa esa experiencia para actualizar su modelo de IA y envía la nueva versión a todos los robots de forma inalámbrica. El ciclo se repite. **El mundo real está reemplazando el laboratorio como el lugar donde los robots aprenden de verdad.**",
+        "Hasta ahora, los robots entrenaban principalmente en simulaciones: mundos virtuales creados en computadoras. El problema es que las simulaciones nunca son perfectas. El jabón salpica. Un plato se resbala. La canasta del lavavajillas se traba. Los robots entrenados solo en simulaciones suelen fallar en cuanto tocan algo real. Al correr robots reales en una tarea real, Figure recopila datos que ningún simulador puede generar. Y como los 400 robots comparten lo que aprenden, **cada error le enseña a toda la flota al mismo tiempo**.",
+        "Aquí es donde la historia se vuelve interesante para los negocios. Figure dice que cuanto más grande sea la flota, más hay para compartir. Eso significa que una empresa con más robots desplegados tendrá robots que mejoran más rápido — lo que los hace más atractivos — lo que lleva a vender y desplegar más. **Desplegar robots es ahora también una forma de entrenarlos.** Es una ventaja que se acumula, y cualquier empresa que piense en automatizar debería tomarla en serio.",
+        "Figure todavía no ha publicado resultados — ningún número sobre cuánto mejoraron realmente los robots. The Loop es nuevo, y lavar platos es una tarea limitada. La prueba real es si este enfoque escala a cientos de hogares distintos. Figure apuesta a que sí. **La pregunta que todo negocio debería hacerse ahora: ¿qué proveedor de robots tiene más robots aprendiendo en este momento?**"
+      ],
+      "keyFacts": [
+        { "value": "400", "label": "robots entrenando simultáneamente en un edificio" },
+        { "value": "every 5 min", "label": "con qué frecuencia la flota sube su experiencia" },
+        { "value": "Dec 22, 2026", "label": "cuando Figure AI anunció The Loop" }
+      ]
+    },
+    "fr": {
+      "title": "Déployer des robots, c'est désormais aussi les entraîner",
+      "summary": "Figure AI a ouvert une installation où 400 robots partagent leurs expériences toutes les cinq minutes, montrant que plus une entreprise déploie de robots, plus ils progressent vite.",
+      "body": [
+        "Figure AI vient d'ouvrir une installation où 400 robots humanoïdes travaillent en continu, jour et nuit. Leur seule tâche : laver la vaisselle et remplir le lave-vaisselle. Non pas parce que Figure a besoin d'assiettes propres, mais pour que ses robots apprennent. Toutes les cinq minutes, les 400 robots envoient ce qu'ils ont réussi et ce qui a échoué. Figure exploite ces données, met à jour son modèle d'IA et envoie la nouvelle version à tous les robots par liaison sans fil. Le cycle recommence. **Le monde réel remplace le laboratoire comme lieu d'apprentissage des robots.**",
+        "Jusqu'ici, les robots s'entraînaient surtout en simulation — des environnements virtuels créés sur ordinateur. Le problème : les simulations ne sont jamais parfaites. Le savon éclabousse. Une assiette glisse. Le panier du lave-vaisselle coince. Les robots entraînés uniquement en simulation échouent souvent dès qu'ils touchent quelque chose de réel. En faisant tourner de vrais robots sur une vraie tâche, Figure collecte des données qu'aucun simulateur ne peut produire. Et comme les 400 robots partagent ce qu'ils apprennent, **chaque erreur forme toute la flotte d'un seul coup**.",
+        "C'est là que l'histoire prend une dimension économique. Figure affirme que plus la flotte est grande, plus il y a à partager. Cela signifie qu'une entreprise avec plus de robots déployés aura des robots qui progressent plus vite — ce qui les rend plus attractifs — ce qui entraîne plus de ventes. **Déployer des robots, c'est désormais aussi une façon de les entraîner.** C'est un avantage qui se cumule, et toute entreprise envisageant l'automatisation devrait le prendre au sérieux.",
+        "Figure n'a pas encore publié de résultats — aucun chiffre sur l'amélioration réelle des robots. The Loop est récent, et laver la vaisselle est une tâche étroite. Le vrai test sera de savoir si cette approche s'adapte à des centaines de foyers différents. Figure parie que oui. **La question que chaque entreprise devrait se poser maintenant : quel fournisseur de robots a le plus de robots en train d'apprendre en ce moment ?**"
+      ],
+      "keyFacts": [
+        { "value": "400", "label": "robots s'entraînant simultanément dans un seul bâtiment" },
+        { "value": "every 5 min", "label": "fréquence à laquelle la flotte envoie ses expériences" },
+        { "value": "Dec 22, 2026", "label": "date à laquelle Figure AI a annoncé The Loop" }
+      ]
+    },
+    "ar": {
+      "title": "نشر الروبوتات بات الطريقة الجديدة لتدريبها",
+      "summary": "بنت شركة Figure AI منشأة يتشارك فيها 400 روبوت ما يتعلمونه كل خمس دقائق، مما يُثبت أن المزيد من الروبوتات المنتشرة يعني تعلّماً أسرع للجميع.",
+      "body": [
+        "افتتحت شركة Figure AI منشأة يعمل فيها 400 روبوت بشري الشكل على مدار الساعة طوال أيام الأسبوع. مهمتهم الوحيدة: غسل الأطباق وتحميل غسالة الأطباق. ليس لأن Figure تحتاج إلى أطباق نظيفة، بل لأن روبوتاتها تحتاج إلى التعلم. كل خمس دقائق، يرفع جميع الروبوتات الـ400 ما أحسنت فيه وما أخفقت فيه. تستخدم Figure تلك التجارب لتحديث نموذجها الذكي، ثم ترسل النسخة الجديدة إلى جميع الروبوتات لاسلكياً. تتكرر الدورة من جديد. **العالم الحقيقي يحلّ محلّ المختبر بوصفه المكان الذي تتعلم فيه الروبوتات.**",
+        "حتى الآن، كانت الروبوتات تتدرب في الغالب داخل محاكاة افتراضية على الحاسوب. المشكلة أن المحاكاة لا تكون دقيقة تماماً أبداً: الصابون يتطاير، طبق يزلّ، سلّة غسالة الأطباق تعلق. كثيراً ما تُخفق الروبوتات المدرَّبة افتراضياً فور ملامستها شيئاً حقيقياً. بتشغيل روبوتات حقيقية على مهمة حقيقية، تجمع Figure بيانات لا يستطيع أي محاكٍ توليدها. ولأن الـ400 روبوت تتشارك ما تتعلمه، **يُعلّم كل خطأ الأسطول بأكمله في آنٍ واحد**.",
+        "هنا تصبح القصة مثيرة للاهتمام من الناحية التجارية أيضاً. تقول Figure إن الأسطول كلما كان أكبر، زاد ما يمكن تبادله. هذا يعني أن الشركة التي تنشر روبوتات أكثر ستمتلك روبوتات تتحسن بوتيرة أسرع، مما يجعلها أكثر جاذبية، مما يقود إلى مزيد من المبيعات. **نشر الروبوتات بات الآن أيضاً طريقة لتدريبها.** هذه ميزة تتراكم وتتضاعف، وينبغي لكل شركة تفكر في الأتمتة أن تأخذها بجدية.",
+        "لم تنشر Figure أي نتائج حتى الآن — لا أرقام عن مقدار تحسّن الروبوتات فعلياً. The Loop حديث، والغسيل مهمة محدودة النطاق. الاختبار الحقيقي هو ما إذا كان هذا النهج يتوسع ليشمل مئات المنازل المختلفة. Figure تراهن على ذلك. **السؤال الذي ينبغي لكل شركة طرحه الآن: أيّ مورّد للروبوتات يمتلك أكبر عدد من الروبوتات التي تتعلم حالياً؟**"
+      ],
+      "keyFacts": [
+        { "value": "400", "label": "روبوت يتدرب في آنٍ واحد داخل مبنى واحد" },
+        { "value": "every 5 min", "label": "كم مرة ترفع الأسطول تجاربها وتُحدَّث النماذج" },
+        { "value": "Dec 22, 2026", "label": "تاريخ إعلان Figure AI عن The Loop" }
+      ]
+    }
+  }
+}
