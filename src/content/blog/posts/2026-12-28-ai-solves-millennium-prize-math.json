@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-28-ai-solves-millennium-prize-math",
+  "date": "2026-12-28",
+  "tags": ["ai", "research"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    { "title": "The Decoder — OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem", "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/" },
+    { "title": "Quanta Magazine — OpenAI claims another Millennium Prize Problem", "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/" }
+  ],
+  "locales": {
+    "en": {
+      "title": "AI cracked a 60-year math puzzle. The ceiling just moved.",
+      "summary": "OpenAI's AI proved a math problem no human had solved in 60 years, which means the boundary of what AI can tackle is no longer where most builders think it is.",
+      "body": [
+        "On December 19, OpenAI announced that its AI had proved the Birch and Swinnerton-Dyer conjecture — a math problem first posed in 1965 that had resisted every attempt by human mathematicians for over 60 years. The proof is 896 pages long and came with 2.1 million lines of computer-verifiable code. MIT mathematician Andrew Sutherland independently confirmed **the formal proof checks out**.",
+        "The BSD conjecture is one of seven 'Millennium Prize Problems' — a set of challenges the Clay Mathematics Institute offered $1 million each to solve in 2000. In the 26 years since, only one had ever been solved by a human. This is the first time an AI has claimed to crack one of them.",
+        "What caught mathematicians' attention most wasn't just the proof — it was the speed. OpenAI's AI went from proving a weaker version of the problem to the stronger version in **six days**. Along the way it developed two entirely new mathematical theories. Mathematician Bartosz Naskręcki called it 'the deepest discovery in number theory in many years.'",
+        "Important caveat: experts say they haven't had time to fully check the 896-page manuscript. The formal code proof has been verified, but the deeper mathematical ideas inside are still being examined. Even so, the direction of travel is clear: **AI is now doing original research**, not just helping with known tasks.",
+        "The practical question for anyone building with AI: what did you rule out as 'too hard for AI'? The boundary of what can be automated keeps moving faster than most people expect. It is worth going back and testing those assumptions — the answer may have changed."
+      ],
+      "keyFacts": [
+        { "value": "896 pages", "label": "length of the AI-generated proof" },
+        { "value": "2.1 million lines", "label": "formal proof verified by MIT" },
+        { "value": "6 days", "label": "from weaker to stronger version" },
+        { "value": "60+ years", "label": "the conjecture had been unsolved" }
+      ]
+    },
+    "de": {
+      "title": "KI knackt ein 60 Jahre altes Mathe-Rätsel. Die Grenze hat sich verschoben.",
+      "summary": "Die KI von OpenAI hat ein Mathe-Problem bewiesen, das kein Mensch in 60 Jahren lösen konnte — was bedeutet, dass die Grenzen von KI nicht mehr dort liegen, wo die meisten Entwickler sie vermuten.",
+      "body": [
+        "Am 19. Dezember gab OpenAI bekannt, dass seine KI die Birch-und-Swinnerton-Dyer-Vermutung bewiesen hat — ein Mathe-Problem aus dem Jahr 1965, das alle menschlichen Mathematiker über 60 Jahre lang vergeblich angegangen haben. Der Beweis umfasst 896 Seiten und wird von 2,1 Millionen Zeilen maschinenprüfbarem Code begleitet. Der MIT-Mathematiker Andrew Sutherland hat unabhängig bestätigt, dass **der formale Beweis korrekt ist**.",
+        "Die BSD-Vermutung ist eines von sieben 'Millennium-Prize-Problemen' — einer Reihe von Aufgaben, für die das Clay Mathematics Institute im Jahr 2000 je eine Million Dollar ausgelobt hat. In den 26 Jahren seitdem hatte kein Mensch mehr als eines gelöst. Es ist das erste Mal, dass eine KI eines davon für sich beansprucht.",
+        "Was Mathematiker am meisten aufhorchen ließ, war nicht nur der Beweis — es war die Geschwindigkeit. Die KI von OpenAI wechselte vom Beweis einer schwächeren Version zur stärkeren Version in **sechs Tagen**. Dabei entwickelte sie zwei völlig neue mathematische Theorien. Der Mathematiker Bartosz Naskręcki nannte es 'die tiefgründigste Entdeckung der Zahlentheorie seit vielen Jahren.'",
+        "Ein wichtiger Vorbehalt: Experten sagen, sie hatten noch keine Zeit, das 896-seitige Manuskript vollständig zu prüfen. Der formale Code-Beweis wurde verifiziert, aber die tieferen mathematischen Ideen werden noch untersucht. Trotzdem ist die Richtung klar: **KI betreibt jetzt eigenständige Forschung** — sie hilft nicht mehr nur bei bekannten Aufgaben.",
+        "Die praktische Frage für alle, die mit KI entwickeln: Was haben Sie als 'zu schwer für KI' ausgeschlossen? Die Grenze des Automatisierbaren verschiebt sich schneller, als die meisten erwarten. Es lohnt sich, diese Annahmen erneut zu testen — die Antwort könnte sich verändert haben."
+      ],
+      "keyFacts": [
+        { "value": "896 pages", "label": "Länge des KI-generierten Beweises" },
+        { "value": "2.1 million lines", "label": "formaler Beweis, von MIT verifiziert" },
+        { "value": "6 days", "label": "von der schwächeren zur stärkeren Version" },
+        { "value": "60+ years", "label": "die Vermutung blieb ungelöst" }
+      ]
+    },
+    "nl": {
+      "title": "AI kraakt 60-jarig wiskundig raadsel. Het plafond heeft zich verlegd.",
+      "summary": "De AI van OpenAI bewees een wiskundig probleem dat geen menselijke wiskundige in 60 jaar had opgelost — wat betekent dat de grenzen van AI niet meer liggen waar de meeste bouwers denken.",
+      "body": [
+        "Op 19 december maakte OpenAI bekend dat zijn AI het Birch en Swinnerton-Dyer vermoeden heeft bewezen — een wiskundig probleem uit 1965 dat menselijke wiskundigen meer dan 60 jaar lang weerstond. Het bewijs telt 896 pagina's en gaat vergezeld van 2,1 miljoen regels door de computer te verifiëren code. MIT-wiskundige Andrew Sutherland bevestigde onafhankelijk dat **het formele bewijs klopt**.",
+        "De BSD-vermoed stelling is een van zeven 'Millennium-prijsproblemen' — uitdagingen waarvoor het Clay Mathematics Institute in 2000 elk één miljoen dollar uitloofde. In de 26 jaar daarna was er slechts één door een mens opgelost. Dit is de eerste keer dat een AI claimt er één te hebben opgelost.",
+        "Wat wiskundigen het meest opviel, was niet alleen het bewijs zelf — het was de snelheid. De AI van OpenAI ging van een bewijs van de zwakkere versie naar de sterkere versie in **zes dagen**. Onderweg ontwikkelde het twee geheel nieuwe wiskundige theorieën. Wiskundige Bartosz Naskręcki noemde het 'de diepste ontdekking in de getaltheorie in vele jaren.'",
+        "Belangrijke kanttekening: experts zeggen dat ze nog geen tijd hebben gehad om het manuscript van 896 pagina's volledig te controleren. Het formele codebewijs is geverifieerd, maar de diepere wiskundige ideeën worden nog onderzocht. Toch is de richting duidelijk: **AI doet nu oorspronkelijk onderzoek**, niet alleen hulp bij bekende taken.",
+        "De praktische vraag voor iedereen die met AI bouwt: wat heb je bestempeld als 'te moeilijk voor AI'? De grens van wat je kunt automatiseren verschuift sneller dan de meeste mensen verwachten. Het is de moeite waard om die aannames opnieuw te testen — het antwoord kan veranderd zijn."
+      ],
+      "keyFacts": [
+        { "value": "896 pages", "label": "lengte van het AI-gegenereerde bewijs" },
+        { "value": "2.1 million lines", "label": "formeel bewijs geverifieerd door MIT" },
+        { "value": "6 days", "label": "van zwakkere naar sterkere versie" },
+        { "value": "60+ years", "label": "de stelling bleef onopgelost" }
+      ]
+    },
+    "es": {
+      "title": "La IA resuelve un enigma matemático de 60 años. El techo acaba de subir.",
+      "summary": "La IA de OpenAI demostró un problema matemático que ningún ser humano había resuelto en 60 años, lo que significa que el límite de lo que la IA puede hacer ya no está donde la mayoría de los creadores piensan.",
+      "body": [
+        "El 19 de diciembre, OpenAI anunció que su IA había demostrado la conjetura de Birch y Swinnerton-Dyer — un problema matemático planteado en 1965 que había resistido todos los intentos de los mejores matemáticos durante más de 60 años. La demostración tiene 896 páginas y viene acompañada de 2,1 millones de líneas de código verificable por ordenador. El matemático del MIT Andrew Sutherland confirmó de forma independiente que **la prueba formal es correcta**.",
+        "La conjetura BSD es uno de los siete 'Problemas del Milenio' — una serie de desafíos por los que el Instituto de Matemáticas Clay ofreció un millón de dólares a quien los resolviera en 2000. En los 26 años transcurridos desde entonces, solo uno había sido resuelto por un humano. Esta es la primera vez que una IA reclama haber resuelto uno de ellos.",
+        "Lo que más llamó la atención de los matemáticos no fue solo la demostración, sino la velocidad. La IA de OpenAI pasó de demostrar una versión débil a la versión más fuerte en **seis días**. En el proceso, desarrolló dos teorías matemáticas completamente nuevas. El matemático Bartosz Naskręcki lo calificó como 'el descubrimiento más profundo en teoría de números en muchos años.'",
+        "Una advertencia importante: los expertos dicen que aún no han tenido tiempo de revisar el manuscrito de 896 páginas en detalle. La prueba formal en código ha sido verificada, pero las ideas matemáticas más profundas siguen siendo examinadas. Aun así, la dirección es clara: **la IA ya hace investigación original**, no solo asiste con tareas conocidas.",
+        "La pregunta práctica para quien desarrolla con IA: ¿qué descartaste como 'demasiado difícil para la IA'? La frontera de lo que se puede automatizar se mueve más rápido de lo que la mayoría espera. Vale la pena volver a probar esas suposiciones — la respuesta puede haber cambiado."
+      ],
+      "keyFacts": [
+        { "value": "896 pages", "label": "longitud de la demostración generada por IA" },
+        { "value": "2.1 million lines", "label": "prueba formal verificada por el MIT" },
+        { "value": "6 days", "label": "de la versión débil a la fuerte" },
+        { "value": "60+ years", "label": "la conjetura permaneció sin resolver" }
+      ]
+    },
+    "fr": {
+      "title": "Une IA résout un problème de maths vieux de 60 ans. Le plafond vient de monter.",
+      "summary": "L'IA d'OpenAI a prouvé un problème mathématique qu'aucun être humain n'avait résolu en 60 ans, ce qui signifie que la frontière de ce que l'IA peut accomplir n'est plus là où la plupart des concepteurs le pensent.",
+      "body": [
+        "Le 19 décembre, OpenAI a annoncé que son IA avait prouvé la conjecture de Birch et Swinnerton-Dyer — un problème mathématique formulé en 1965 qui avait résisté à tous les efforts des meilleurs mathématiciens pendant plus de 60 ans. La preuve fait 896 pages et s'accompagne de 2,1 millions de lignes de code vérifiable par ordinateur. Le mathématicien du MIT Andrew Sutherland a confirmé indépendamment que **la preuve formelle est correcte**.",
+        "La conjecture BSD est l'un des sept 'Problèmes du Millénaire' — des défis pour lesquels l'Institut Clay de Mathématiques a offert un million de dollars à qui les résoudrait en 2000. En 26 ans, un seul avait été résolu par un être humain. C'est la première fois qu'une IA revendique la résolution de l'un d'eux.",
+        "Ce qui a le plus retenu l'attention des mathématiciens, ce n'était pas seulement la preuve — c'était sa rapidité. L'IA d'OpenAI est passée de la preuve d'une version plus faible à la version plus forte en **six jours**. En chemin, elle a développé deux nouvelles théories mathématiques entièrement inédites. Le mathématicien Bartosz Naskręcki a qualifié cela de 'la découverte la plus profonde en théorie des nombres depuis de nombreuses années.'",
+        "Une mise en garde importante : les experts disent qu'ils n'ont pas encore eu le temps d'examiner en détail le manuscrit de 896 pages. La preuve formelle en code a été vérifiée, mais les idées mathématiques plus profondes sont encore en cours d'examen. Malgré tout, la direction est claire : **l'IA mène désormais des recherches originales**, et ne se contente plus d'aider sur des tâches connues.",
+        "La question pratique pour quiconque développe avec l'IA : qu'avez-vous écarté comme 'trop difficile pour l'IA' ? La frontière de ce qui peut être automatisé avance plus vite que la plupart des gens ne l'anticipent. Il vaut la peine de retester ces hypothèses — la réponse a peut-être changé."
+      ],
+      "keyFacts": [
+        { "value": "896 pages", "label": "longueur de la preuve générée par l'IA" },
+        { "value": "2.1 million lines", "label": "preuve formelle vérifiée par le MIT" },
+        { "value": "6 days", "label": "de la version faible à la version forte" },
+        { "value": "60+ years", "label": "la conjecture était restée sans solution" }
+      ]
+    },
+    "ar": {
+      "title": "الذكاء الاصطناعي يحلّ لغزاً رياضياً عمره 60 عاماً. السقف انتقل إلى مكان أعلى.",
+      "summary": "أثبت الذكاء الاصطناعي من OpenAI مسألة رياضية لم يتمكن أي إنسان من حلّها في 60 عاماً، مما يعني أن حدود ما يستطيع الذكاء الاصطناعي التعامل معه لم تعد حيث يعتقد معظم المبنيين.",
+      "body": [
+        "في التاسع عشر من ديسمبر، أعلنت OpenAI أن ذكاءها الاصطناعي أثبت صحة حدسية بيرش وسوينرتون-داير — وهي مسألة رياضية طُرحت عام 1965 وصمدت أمام كل محاولات أمهر علماء الرياضيات لأكثر من 60 عاماً. يقع الإثبات في 896 صفحة، ويرافقه 2.1 مليون سطر من الكود القابل للتحقق آلياً. وقد أكد عالم الرياضيات من معهد MIT أندرو سوثرلاند بشكل مستقل أن **الإثبات الرسمي صحيح**.",
+        "حدسية BSD هي واحدة من سبعة 'مسائل جائزة الألفية' — تحديات عرض معهد كلاي للرياضيات مليون دولار لمن يحلّها عام 2000. في الـ26 عاماً الماضية، لم يحلّ البشر سوى واحدة منها. هذه المرة الأولى التي يدّعي فيها ذكاء اصطناعي حلّ إحداها.",
+        "ما أثار اهتمام علماء الرياضيات أكثر لم يكن الإثبات وحده، بل السرعة. انتقل الذكاء الاصطناعي من OpenAI من إثبات نسخة أضعف إلى النسخة الأقوى في **ستة أيام** فقط. وطوال ذلك، طوّر نظريتين رياضيتين جديدتين بالكامل. ووصف عالم الرياضيات بارتوش ناسكريكي هذا بأنه 'أعمق اكتشاف في نظرية الأعداد منذ سنوات طويلة.'",
+        "تحذير مهم: يقول الخبراء إنهم لم يجدوا بعد الوقت الكافي للتحقق التفصيلي من المخطوطة البالغة 896 صفحة. تم التحقق من الإثبات الرسمي في الكود، لكن الأفكار الرياضية الأعمق لا تزال قيد الفحص. ومع ذلك، الاتجاه واضح: **الذكاء الاصطناعي يُجري الآن بحثاً أصيلاً**، لا يقتصر على المساعدة في المهام المعروفة.",
+        "السؤال العملي لكل من يبني بالذكاء الاصطناعي: ما الذي استبعدته باعتباره 'صعباً جداً على الذكاء الاصطناعي'؟ حدود ما يمكن أتمتته تتحرك أسرع مما يتوقع معظم الناس. من المفيد إعادة اختبار تلك الافتراضات — فالإجابة ربما تغيّرت."
+      ],
+      "keyFacts": [
+        { "value": "896 pages", "label": "طول الإثبات الذي أنتجه الذكاء الاصطناعي" },
+        { "value": "2.1 million lines", "label": "إثبات رسمي تحقق منه MIT" },
+        { "value": "6 days", "label": "من النسخة الأضعف إلى الأقوى" },
+        { "value": "60+ years", "label": "ظلت الحدسية دون حل" }
+      ]
+    }
+  }
+}
