@@ -1,0 +1,109 @@
+{
+  "slug": "2026-12-29-ai-safety-researchers-leaving-pace-quitting",
+  "date": "2026-12-29",
+  "tags": ["ai", "safety"],
+  "pillar": "industry-insights",
+  "sources": [
+    { "title": "QUE.com — At Least 16 Safety Researchers Exit OpenAI, Anthropic, and Google DeepMind in 2026", "url": "https://que.com/at-least-16-safety-researchers-exit-openai-anthropic-and-google-deepmind-in-2026-as-pace-quitting-signals-a-governance-reckoning-for-frontier-ai/" },
+    { "title": "GazeWire — Sixteen AI Safety Staff Exited Top Labs in 2026, Many to Auditors and Advocates", "url": "https://gazewire.com/technology-innovation/ai-and-automation/sixteen-ai-safety-staff-exited-top-labs-in-2026-many-to-auditors-and-advocates" },
+    { "title": "AI Weekly — AI 'Pace-Quitting' Hits OpenAI, Anthropic, DeepMind in 2026", "url": "https://aiweekly.co/alerts/ai-pace-quitting-hits-openai-anthropic-deepmind-in-2026" }
+  ],
+  "locales": {
+    "en": {
+      "title": "What it means when AI safety experts start to leave",
+      "summary": "At least 16 researchers quit the world's top AI labs this year because they think the technology is advancing faster than anyone is making it safe.",
+      "body": [
+        "This year, the companies building the most powerful AI in the world lost 16 of their own safety experts. The researchers left OpenAI, Anthropic, and Google DeepMind — not for better pay or exciting new startups, but because they believed **AI was advancing faster than anyone was making it safe**. The term journalists coined for it: 'pace-quitting.'",
+        "The exits ran from February to December 2026. Mrinank Sharma, who led safeguards research at Anthropic, left in February. Neel Nanda, who ran the Google DeepMind team studying how AI actually works on the inside, left in December. **Most ended up at independent safety auditors** — organizations like METR that test whether AI behaves the way its makers claim — rather than at rival labs. Others went into policy, trying to push governments to set rules.",
+        "The reasons they gave were sharp. Sharma said he 'felt complicit in something that I was not sure was good for the world.' Shaya Zarkesh, another Anthropic researcher, said she no longer felt confident the world was better off because Anthropic existed. Neel Nanda put it plainly: 'We urgently need to slow AI development and speed up safety.' These are not outside critics. **They are the people with the most access to what these systems can — and cannot — do.**",
+        "For anyone building products on top of AI today, the signal is worth taking seriously. The labs are not the only line of defense — you are one too. Test what your AI does when things go unexpectedly. Set clear limits on what it can decide or act on. **Don't assume behavior you saw in a demo holds up in real conditions.** The gap between 'impressive in testing' and 'reliable in production' is exactly where things break."
+      ],
+      "keyFacts": [
+        { "value": "16+", "label": "safety experts who left top AI labs in 2026" },
+        { "value": "3", "label": "AI labs that lost key safety staff" },
+        { "value": "METR", "label": "independent auditor where several researchers landed" },
+        { "value": "pace-quitting", "label": "term for leaving because speed outpaces safety" }
+      ]
+    },
+    "de": {
+      "title": "Was es bedeutet, wenn KI-Sicherheitsexperten gehen",
+      "summary": "Mindestens 16 Forscher haben 2026 die führenden KI-Labore verlassen, weil sie glauben, dass die Technologie schneller voranschreitet als sie sicher gemacht wird.",
+      "body": [
+        "In diesem Jahr verloren die Unternehmen, die die leistungsfähigste KI der Welt entwickeln, 16 ihrer eigenen Sicherheitsexperten. Die Forscher verließen OpenAI, Anthropic und Google DeepMind — nicht für bessere Gehälter oder spannende neue Startups, sondern weil sie glaubten, **KI entwickle sich schneller, als irgendjemand sie sicher macht**. Der Begriff, den Journalisten dafür geprägt haben: 'Pace-Quitting.'",
+        "Die Abgänge zogen sich von Februar bis Dezember 2026 hin. Mrinank Sharma, der bei Anthropic die Sicherheitsforschung leitete, ging als Erster. Neel Nanda, der das Google-DeepMind-Team leitete, das untersucht, wie KI von innen heraus wirklich funktioniert, zog im Dezember nach. **Die meisten landeten bei unabhängigen Sicherheitsprüfern** — Organisationen wie METR, die testen, ob KI sich so verhält, wie ihre Entwickler behaupten — anstatt zu konkurrierenden Laboren zu wechseln. Andere wandten sich der Politik zu und versuchten, Regierungen zu Regelwerken zu bewegen.",
+        "Die Begründungen, die sie nannten, waren unmissverständlich. Sharma sagte, er habe sich 'mitschuldig an etwas gefühlt, von dem ich nicht sicher war, ob es gut für die Welt ist.' Shaya Zarkesh, eine weitere Anthropic-Forscherin, sagte, sie sei nicht mehr überzeugt gewesen, dass die Welt durch Anthropics Existenz besser geworden sei. Neel Nanda brachte es auf den Punkt: 'Wir müssen die KI-Entwicklung dringend verlangsamen und die Arbeit an der Sicherheit beschleunigen.' Das sind keine Kritiker von außen. **Sie sind die Menschen mit dem größten Einblick in das, was diese Systeme können — und was nicht.**",
+        "Für alle, die heute Produkte auf KI aufbauen, lohnt es sich, dieses Signal ernst zu nehmen. Die Labore sind nicht die einzige Verteidigungslinie — man selbst ist es auch. Testet, was eure KI tut, wenn Dinge unerwartet laufen. Setzt klare Grenzen, was sie entscheiden oder tun darf. **Vertraut nicht darauf, dass Verhalten aus der Demo unter echten Bedingungen standhält.** Die Lücke zwischen 'beeindruckend beim Testen' und 'zuverlässig in der Produktion' ist genau die Stelle, wo Dinge schiefgehen."
+      ],
+      "keyFacts": [
+        { "value": "16+", "label": "Sicherheitsexperten, die 2026 führende KI-Labore verließen" },
+        { "value": "3", "label": "KI-Labore, die wichtige Sicherheitsmitarbeiter verloren" },
+        { "value": "METR", "label": "unabhängiger Prüfer, zu dem viele wechselten" },
+        { "value": "pace-quitting", "label": "Begriff für Kündigung, weil Tempo die Sicherheit überholt" }
+      ]
+    },
+    "nl": {
+      "title": "Wat het betekent als AI-veiligheidsexperts vertrekken",
+      "summary": "Minstens 16 onderzoekers verlieten in 2026 de toonaangevende AI-labs, omdat ze denken dat de technologie sneller gaat dan ze veilig wordt gemaakt.",
+      "body": [
+        "Dit jaar verloren de bedrijven die de krachtigste AI ter wereld bouwen zestien van hun eigen veiligheidsexperts. De onderzoekers verlieten OpenAI, Anthropic en Google DeepMind — niet voor een beter salaris of een spannende startup, maar omdat ze geloofden dat **AI sneller vooruitging dan iemand haar veilig maakte**. Journalisten noemen het verschijnsel 'pace-quitting.'",
+        "De vertrekken strekten zich uit van februari tot december 2026. Mrinank Sharma, die bij Anthropic de veiligheidsafdeling leidde, was de eerste die ging. Neel Nanda, die het Google DeepMind-team aanvoerde dat onderzocht hoe AI van binnenuit echt werkt, vertrok in december. **De meesten kwamen terecht bij onafhankelijke veiligheidsbeoordelaars** — organisaties als METR die testen of AI zich gedraagt zoals de makers beweren — in plaats van naar concurrerende labs te gaan. Anderen richtten zich op beleid en probeerden overheden te bewegen tot regelgeving.",
+        "De redenen die ze opgaven waren scherp. Sharma zei dat hij 'medeplichtig voelde aan iets waarvan ik niet zeker was of het goed was voor de wereld.' Shaya Zarkesh, een andere Anthropic-onderzoeker, zei dat ze niet langer het vertrouwen had dat de wereld er beter van werd doordat Anthropic bestond. Neel Nanda was direct: 'We moeten AI-ontwikkeling dringend vertragen en de veiligheidswereld versnellen.' Dit zijn geen buitenstaanders. **Het zijn de mensen met de meeste toegang tot wat deze systemen wel en niet kunnen.**",
+        "Voor iedereen die vandaag producten bouwt op basis van AI, is dit signaal de moeite waard om serieus te nemen. De labs zijn niet de enige verdedigingslinie — jij ook. Test wat je AI doet als dingen onverwacht verlopen. Stel duidelijke grenzen aan wat het mag beslissen of doen. **Neem niet aan dat gedrag uit demo's standhoudt in echte omstandigheden.** De kloof tussen 'indrukwekkend in tests' en 'betrouwbaar in productie' is precies waar het fout gaat."
+      ],
+      "keyFacts": [
+        { "value": "16+", "label": "veiligheidsexperts die in 2026 toplab verlieten" },
+        { "value": "3", "label": "AI-labs die belangrijke veiligheidsstaf verloren" },
+        { "value": "METR", "label": "onafhankelijke auditor waar velen terechtkwamen" },
+        { "value": "pace-quitting", "label": "term voor ontslag omdat snelheid veiligheid overtreft" }
+      ]
+    },
+    "es": {
+      "title": "Qué nos dice que los expertos en seguridad de IA estén marchándose",
+      "summary": "Al menos 16 investigadores abandonaron los principales laboratorios de IA en 2026 porque creen que la tecnología avanza más rápido de lo que nadie la está haciendo segura.",
+      "body": [
+        "Este año, las empresas que construyen la IA más poderosa del mundo perdieron 16 de sus propios expertos en seguridad. Los investigadores dejaron OpenAI, Anthropic y Google DeepMind — no por mejor sueldo ni por startups emocionantes, sino porque creían que **la IA avanzaba más rápido de lo que nadie la estaba haciendo segura**. Los periodistas lo llaman 'pace-quitting.'",
+        "Las salidas se extendieron de febrero a diciembre de 2026. Mrinank Sharma, que lideró la investigación de seguridad en Anthropic, fue el primero en irse. Neel Nanda, que dirigía el equipo de Google DeepMind que estudia cómo funciona la IA por dentro, se fue en diciembre. **La mayoría acabó en auditores independientes de seguridad** — organizaciones como METR que comprueban si la IA se comporta como sus creadores afirman — en lugar de irse a laboratorios rivales. Otros se volcaron en política, intentando que los gobiernos establecieran normas.",
+        "Las razones que dieron fueron contundentes. Sharma dijo que se sentía 'cómplice de algo de lo que no estaba seguro de que fuera bueno para el mundo.' Shaya Zarkesh, otra investigadora de Anthropic, dijo que ya no confiaba en que el mundo fuera mejor porque Anthropic existiera. Neel Nanda fue directo: 'Necesitamos urgentemente ralentizar el desarrollo de la IA y acelerar el trabajo de seguridad.' No son críticos externos. **Son las personas con mayor acceso a lo que estos sistemas pueden y no pueden hacer.**",
+        "Para quien hoy construye productos sobre IA, esta señal merece tomarse en serio. Los laboratorios no son la única línea de defensa — tú también lo eres. Prueba qué hace tu IA cuando las cosas van de forma inesperada. Establece límites claros sobre lo que puede decidir o hacer. **No asumas que el comportamiento que viste en una demo aguanta en condiciones reales.** La brecha entre 'impresionante en pruebas' y 'fiable en producción' es exactamente donde fallan las cosas."
+      ],
+      "keyFacts": [
+        { "value": "16+", "label": "expertos en seguridad que dejaron los principales labs de IA en 2026" },
+        { "value": "3", "label": "laboratorios de IA afectados" },
+        { "value": "METR", "label": "auditor independiente adonde fueron muchos" },
+        { "value": "pace-quitting", "label": "término para renunciar porque la velocidad supera a la seguridad" }
+      ]
+    },
+    "fr": {
+      "title": "Ce que révèle le départ des experts en sécurité de l'IA",
+      "summary": "Au moins 16 chercheurs ont quitté les principaux laboratoires d'IA en 2026, convaincus que la technologie avance plus vite qu'elle n'est rendue sûre.",
+      "body": [
+        "Cette année, les entreprises qui construisent les IA les plus puissantes du monde ont perdu seize de leurs propres experts en sécurité. Ces chercheurs ont quitté OpenAI, Anthropic et Google DeepMind — non pas pour de meilleurs salaires ou une startup prometteuse, mais parce qu'ils estimaient que **l'IA progressait plus vite que quiconque ne la rendait sûre**. Les journalistes ont baptisé ce phénomène le 'pace-quitting.'",
+        "Les départs se sont échelonnés de février à décembre 2026. Mrinank Sharma, qui dirigeait la recherche en sécurité chez Anthropic, est parti en premier. Neel Nanda, à la tête de l'équipe Google DeepMind chargée d'étudier le fonctionnement interne de l'IA, est parti en décembre. **La plupart ont rejoint des auditeurs indépendants** — comme METR, qui vérifient si l'IA se comporte comme ses créateurs l'affirment — plutôt que des laboratoires concurrents. D'autres se sont tournés vers la politique, en poussant les gouvernements à légiférer.",
+        "Les raisons invoquées sont sans détour. Sharma a déclaré se sentir 'complice de quelque chose dont je n'étais pas sûr que c'était bon pour le monde.' Shaya Zarkesh, une autre chercheuse d'Anthropic, a dit ne plus avoir confiance que le monde se portait mieux grâce à l'existence d'Anthropic. Neel Nanda a été direct : 'Nous devons d'urgence ralentir le développement de l'IA et accélérer le travail sur la sécurité.' Ce ne sont pas des critiques extérieurs. **Ce sont les personnes qui avaient le plus accès à ce que ces systèmes peuvent — et ne peuvent pas — faire.**",
+        "Pour quiconque construit aujourd'hui des produits sur l'IA, ce signal mérite d'être pris au sérieux. Les laboratoires ne sont pas la seule ligne de défense — vous en êtes une aussi. Testez ce que fait votre IA quand les choses tournent de façon inattendue. Fixez des limites claires sur ce qu'elle peut décider ou faire. **Ne partez pas du principe que le comportement observé en démo tiendra en conditions réelles.** L'écart entre 'impressionnant en test' et 'fiable en production', c'est précisément là que les choses se brisent."
+      ],
+      "keyFacts": [
+        { "value": "16+", "label": "experts en sécurité ayant quitté les grands laboratoires d'IA en 2026" },
+        { "value": "3", "label": "laboratoires d'IA touchés" },
+        { "value": "METR", "label": "auditeur indépendant où beaucoup ont atterri" },
+        { "value": "pace-quitting", "label": "terme pour quitter parce que la vitesse dépasse la sécurité" }
+      ]
+    },
+    "ar": {
+      "title": "ماذا يعني رحيل خبراء أمان الذكاء الاصطناعي",
+      "summary": "غادر ما لا يقل عن 16 باحثاً كبرى مختبرات الذكاء الاصطناعي عام 2026، معتقدين أن التكنولوجيا تتقدم أسرع مما تُصبح آمنة.",
+      "body": [
+        "خلال هذا العام، فقدت الشركات التي تبني أقوى أنظمة الذكاء الاصطناعي في العالم ستة عشر من خبراء الأمان الخاصين بها. غادر هؤلاء الباحثون OpenAI وAnthropic وGoogle DeepMind — ليس بحثاً عن رواتب أعلى أو شركات ناشئة مثيرة، بل لأنهم آمنوا بأن **الذكاء الاصطناعي يتقدم أسرع مما يجعله أحد آمناً**. أطلق الصحفيون على هذه الظاهرة اسم 'pace-quitting.'",
+        "امتدت المغادرات من فبراير حتى ديسمبر 2026. كان مرينانك شارما، الذي قاد أبحاث الأمان في Anthropic، أول من رحل. وفي ديسمبر، غادر نيل ناندا، الذي كان يقود فريق Google DeepMind المعني بفهم كيفية عمل الذكاء الاصطناعي من الداخل. **معظمهم انتهى بهم المطاف في جهات تدقيق أمنية مستقلة** — مثل METR التي تختبر ما إذا كان الذكاء الاصطناعي يتصرف كما يدّعي صانعوه — بدلاً من الالتحاق بمختبرات منافسة. وتوجه آخرون نحو السياسة ساعين لدفع الحكومات إلى وضع قواعد تنظيمية.",
+        "كانت الأسباب التي أوردوها صريحة. قال شارما إنه شعر بأنه 'متورط في شيء لم أكن متأكداً من أنه جيد للعالم.' أما شايا زاركيش، الباحثة الأخرى في Anthropic، فقالت إنها لم تعد تثق بأن العالم أصبح أفضل بفضل وجود Anthropic. وكان نيل ناندا أكثر مباشرة: 'نحتاج بإلحاح إلى تبطيء تطوير الذكاء الاصطناعي وتسريع العمل على السلامة.' هؤلاء ليسوا منتقدين من خارج الصناعة. **هم الأشخاص الأكثر اطلاعاً على ما تستطيعه هذه الأنظمة وما تعجز عنه.**",
+        "لكل من يبني اليوم منتجات مبنية على الذكاء الاصطناعي، هذه الإشارة تستحق الأخذ بجدية. المختبرات ليست خط الدفاع الوحيد — أنت أيضاً جزء منه. اختبر ما يفعله الذكاء الاصطناعي حين تسير الأمور بشكل غير متوقع. ضع حدوداً واضحة لما يمكنه اتخاذه من قرارات أو تنفيذه من إجراءات. **لا تفترض أن السلوك الذي رأيته في العروض التجريبية سيصمد في الظروف الحقيقية.** الفجوة بين 'مثير للإعجاب في الاختبارات' و'موثوق في الإنتاج' هي بالضبط حيث تفشل الأشياء."
+      ],
+      "keyFacts": [
+        { "value": "16+", "label": "خبير أمان غادر كبرى مختبرات الذكاء الاصطناعي في 2026" },
+        { "value": "3", "label": "مختبرات ذكاء اصطناعي فقدت موظفين رئيسيين في الأمان" },
+        { "value": "METR", "label": "جهة تدقيق مستقلة التحق بها كثيرون" },
+        { "value": "pace-quitting", "label": "مصطلح للاستقالة لأن السرعة تتجاوز الأمان" }
+      ]
+    }
+  }
+}
