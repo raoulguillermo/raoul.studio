@@ -1,0 +1,109 @@
+{
+  "slug": "2026-12-30-1x-neo-home-robot-safety-net",
+  "date": "2026-12-30",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    { "title": "Interesting Engineering — 1X's NEO robot steps off the factory floor for first home deliveries", "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery" },
+    { "title": "The AI Insider — 1X Begins Neo Humanoid Deliveries to Friends and Family, Plans Wider Rollout in 2027", "url": "https://theaiinsider.tech/2026/12/29/1x-begins-neo-humanoid-deliveries-to-friends-and-family-plans-wider-rollout-in-2027/" },
+    { "title": "Super Power Daily — 1X begins limited NEO home robot deliveries and removes remote operation", "url": "https://superpowerdaily.com/posts/1x-begins-limited-neo-home-robot-deliveries-and-removes-remote-operation" }
+  ],
+  "locales": {
+    "en": {
+      "title": "The first real home robot just removed its human safety net",
+      "summary": "1X started delivering its NEO humanoid robot to real homes this week, and the most important part is what the company quietly cut before shipping: the ability for a human to step in when the robot gets stuck.",
+      "body": [
+        "This week, 1X began delivering its NEO humanoid robot to real homes. The first group is small — friends and family of the team in the San Francisco Bay Area. But the moment matters. **A robot is now living in someone's house**, not in a lab or a factory. That is new.",
+        "The bigger story is what 1X removed before shipping. 'Expert Mode' let a company employee take over the robot remotely whenever it got stuck. That was the safety net — the human behind the curtain who kept things working. 1X quietly cut it. **NEO now runs entirely on its own onboard AI**, on a chip inside the robot's head, with no cloud connection and no human backup.",
+        "This matters if you are building anything around robotics. It signals that 1X believes its AI is ready to operate in unpredictable real homes without a human safety net. But early users will hit the robot's limits fast. Whether a task succeeds depends on the room, the lighting, and what you ask. Honestly, NEO is **a capable prototype, not a finished product** — and 1X knows it.",
+        "More than 10,000 people pre-ordered NEO in its first five days. It costs $20,000 upfront or $499 a month — not a mass-market price yet. But AI running on the robot itself means it improves through real use in real homes. If you design software or services for the home, **now is the time to think about what changes when a robot is in the room**."
+      ],
+      "keyFacts": [
+        { "value": "10,000+", "label": "pre-orders in the first five days" },
+        { "value": "$20,000", "label": "upfront price for NEO" },
+        { "value": "$499/mo", "label": "monthly subscription option" },
+        { "value": "Dec 29, 2026", "label": "date of first home deliveries" }
+      ]
+    },
+    "de": {
+      "title": "Der erste echte Haushaltsroboter hat sein menschliches Sicherheitsnetz abgeschafft",
+      "summary": "1X hat diese Woche seinen NEO-Roboter an erste echte Haushalte geliefert — und das Wichtigste daran ist, was das Unternehmen still entfernte: die Möglichkeit, dass ein Mensch eingreift, wenn der Roboter nicht weiterkommt.",
+      "body": [
+        "Diese Woche begann 1X damit, seinen humanoiden Roboter NEO an echte Haushalte auszuliefern. Die erste Gruppe ist klein — Freunde und Familie des Teams in der San Francisco Bay Area. Aber der Moment zählt. **Ein Roboter lebt jetzt im Haus eines echten Menschen**, nicht in einem Labor oder einer Fabrik. Das ist neu.",
+        "Die eigentliche Nachricht ist, was 1X vor dem Versand entfernt hat. Der 'Expert Mode' erlaubte es einem Mitarbeiter, den Roboter aus der Ferne zu übernehmen, wenn er nicht weiterkam. Das war das Sicherheitsnetz. 1X hat es still gestrichen. **NEO läuft jetzt vollständig auf seiner eigenen KI**, einem Chip im Kopf des Roboters — ohne Cloud-Verbindung und ohne menschliche Absicherung.",
+        "Das ist wichtig für alle, die rund um Robotik entwickeln oder bauen. Es signalisiert: 1X glaubt, dass seine KI reif genug ist, um in unvorhersehbaren echten Wohnungen ohne menschliche Aufsicht zu funktionieren. Aber frühe Nutzerinnen und Nutzer werden schnell an die Grenzen des Roboters stoßen. Ob eine Aufgabe klappt, hängt von Raum, Beleuchtung und Anfrage ab. Ehrlich gesagt ist NEO **ein leistungsfähiger Prototyp, kein fertiges Produkt** — und 1X weiß das.",
+        "Mehr als 10.000 Menschen haben NEO in den ersten fünf Tagen vorbestellt. Er kostet 20.000 Dollar einmalig oder 499 Dollar monatlich — noch kein Massenmarktpreis. Aber KI auf dem Gerät selbst bedeutet, dass der Roboter durch echten Einsatz besser wird. Wer Software oder Dienstleistungen für den Haushalt entwickelt, **sollte jetzt darüber nachdenken, was sich ändert, wenn ein Roboter im Raum steht**."
+      ],
+      "keyFacts": [
+        { "value": "10,000+", "label": "Vorbestellungen in den ersten fünf Tagen" },
+        { "value": "$20,000", "label": "Kaufpreis für NEO" },
+        { "value": "$499/mo", "label": "monatliche Abooption" },
+        { "value": "29. Dez. 2026", "label": "Datum der ersten Hauslieferungen" }
+      ]
+    },
+    "nl": {
+      "title": "De eerste echte huisrobot heeft zojuist zijn menselijk vangnet weggegooid",
+      "summary": "1X begon deze week met het bezorgen van zijn NEO-robot aan echte huishoudens, en het meest opvallende was niet de robot zelf — maar wat het bedrijf stilletjes schrapte voor de verzending.",
+      "body": [
+        "Deze week begon 1X met het leveren van zijn humanoïde robot NEO aan echte huishoudens. De eerste groep is klein — vrienden en familie van het team in de San Francisco Bay Area. Maar het moment telt. **Een robot woont nu bij iemand thuis**, niet in een lab of fabriek. Dat is nieuw.",
+        "Het echte nieuws is wat 1X vóór de verzending heeft verwijderd. De 'Expert Mode' stelde een medewerker in staat om de robot op afstand over te nemen als die vastliep. Dat was het vangnet — de mens achter het gordijn. 1X heeft het stilletjes geschrapt. **NEO draait nu volledig op zijn eigen ingebouwde AI**, op een chip in het hoofd van de robot — zonder cloudverbinding en zonder menselijke backup.",
+        "Dit is belangrijk voor iedereen die iets bouwt rond robotica. Het signaleert dat 1X gelooft dat zijn AI klaar is voor onvoorspelbare, echte woningen zonder menselijke achtervang. Maar vroege gebruikers zullen snel tegen de grenzen van de robot aanlopen. Of een taak slaagt, hangt af van de kamer, de verlichting en wat je vraagt. Eerlijk gezegd is NEO **een capabele prototype, geen afgewerkt product** — en 1X weet het.",
+        "Meer dan 10.000 mensen bestelden NEO in de eerste vijf dagen. De prijs is $20.000 ineens of $499 per maand — nog geen massamarktprijs. Maar AI die op het apparaat zelf draait, betekent dat de robot verbetert door echt gebruik in echte huizen. Voor wie software of diensten ontwerpt voor in huis: **nu is het moment om na te denken wat er verandert als er een robot in de kamer staat**."
+      ],
+      "keyFacts": [
+        { "value": "10,000+", "label": "voorbestellingen in de eerste vijf dagen" },
+        { "value": "$20,000", "label": "aankoopprijs voor NEO" },
+        { "value": "$499/mo", "label": "maandelijks abonnement" },
+        { "value": "29 dec. 2026", "label": "datum van eerste thuisleveringen" }
+      ]
+    },
+    "es": {
+      "title": "El primer robot doméstico real acaba de prescindir de su red de seguridad humana",
+      "summary": "1X empezó esta semana a entregar su robot NEO en hogares reales, y lo más importante no fue el robot en sí, sino lo que la empresa eliminó en silencio antes de enviarlo.",
+      "body": [
+        "Esta semana, 1X comenzó a entregar su robot humanoide NEO en hogares reales. El primer grupo es pequeño — amigos y familia del equipo en el área de la bahía de San Francisco. Pero el momento importa. **Un robot vive ahora en la casa de alguien real**, no en un laboratorio ni en una fábrica. Es la primera vez.",
+        "La verdadera noticia es lo que 1X eliminó antes del envío. El 'Expert Mode' permitía que un empleado tomara el control del robot a distancia cuando se atascaba. Esa era la red de seguridad. 1X la eliminó en silencio. **NEO ahora funciona completamente con su propia IA integrada**, en un chip dentro de la cabeza del robot, sin conexión a la nube y sin respaldo humano.",
+        "Esto importa para quienes construyen productos o servicios en torno a la robótica. Significa que 1X confía en que su IA puede operar en hogares reales e impredecibles sin supervisión humana. Pero los primeros usuarios descubrirán rápido los límites del robot. El éxito de una tarea depende de la habitación, la iluminación y lo que se le pide. Dicho con honestidad, NEO es **un prototipo capaz, no un producto terminado** — y 1X lo sabe.",
+        "Más de 10.000 personas reservaron NEO en sus primeros cinco días. Cuesta $20.000 de pago único o $499 al mes, todavía no un precio para el mercado masivo. Pero la IA que corre en el propio dispositivo significa que el robot mejora con el uso real. Si diseñas software o servicios para el hogar, **ahora es el momento de pensar qué cambia cuando hay un robot en la habitación**."
+      ],
+      "keyFacts": [
+        { "value": "10,000+", "label": "reservas en los primeros cinco días" },
+        { "value": "$20,000", "label": "precio de compra de NEO" },
+        { "value": "$499/mo", "label": "opción de suscripción mensual" },
+        { "value": "29 dic. 2026", "label": "fecha de las primeras entregas domiciliarias" }
+      ]
+    },
+    "fr": {
+      "title": "Le premier vrai robot domestique vient de supprimer son filet de sécurité humain",
+      "summary": "1X a commencé cette semaine à livrer son robot NEO dans de vraies maisons, et l'essentiel n'est pas le robot lui-même — c'est ce que la société a discrètement supprimé avant la livraison.",
+      "body": [
+        "Cette semaine, 1X a commencé à livrer son robot humanoïde NEO dans de vrais foyers. Le premier groupe est restreint — des proches de l'équipe dans la région de San Francisco. Mais le moment compte. **Un robot vit désormais chez quelqu'un**, et non dans un laboratoire ou une usine. C'est une première.",
+        "La vraie nouvelle est ce que 1X a retiré avant la livraison. L'« Expert Mode » permettait à un employé de prendre le contrôle du robot à distance quand il se retrouvait bloqué. C'était le filet de sécurité. 1X l'a discrètement supprimé. **NEO fonctionne désormais entièrement sur sa propre IA embarquée**, grâce à une puce dans la tête du robot — sans connexion au cloud, sans intervention humaine.",
+        "C'est important pour quiconque développe des produits ou services autour de la robotique. Cela signifie que 1X est suffisamment confiant dans son IA pour la déployer dans de vraies maisons sans filet humain. Mais les premiers utilisateurs atteindront vite les limites du robot. Le succès d'une tâche dépend de la pièce, de l'éclairage et de ce qu'on lui demande. Honnêtement, NEO est **un prototype capable, pas un produit fini** — et 1X le sait.",
+        "Plus de 10 000 personnes ont précommandé NEO lors de ses cinq premiers jours de vente. Il coûte 20 000 dollars à l'achat ou 499 dollars par mois — pas encore un tarif grand public. Mais une IA embarquée signifie que le robot s'améliore grâce à un usage réel. Si vous concevez des logiciels ou des services pour le domicile, **c'est maintenant qu'il faut réfléchir à ce que change la présence d'un robot dans la pièce**."
+      ],
+      "keyFacts": [
+        { "value": "10,000+", "label": "précommandes dans les cinq premiers jours" },
+        { "value": "$20,000", "label": "prix d'achat de NEO" },
+        { "value": "$499/mo", "label": "option d'abonnement mensuel" },
+        { "value": "29 déc. 2026", "label": "date des premières livraisons à domicile" }
+      ]
+    },
+    "ar": {
+      "title": "أول روبوت منزلي حقيقي يتخلى للتو عن شبكة الأمان البشرية",
+      "summary": "بدأت شركة 1X هذا الأسبوع بتسليم روبوتها NEO إلى منازل حقيقية، والأهم ليس الروبوت نفسه — بل ما أزالته الشركة بهدوء قبيل الشحن.",
+      "body": [
+        "هذا الأسبوع، بدأت 1X بتسليم روبوتها الآلي الإنساني NEO إلى منازل حقيقية. المجموعة الأولى صغيرة — أصدقاء وعائلة أعضاء الفريق في منطقة خليج سان فرانسيسكو. لكن اللحظة مهمة. **روبوت يعيش الآن في منزل شخص حقيقي**، لا في مختبر أو مصنع. هذا جديد تمامًا.",
+        "الخبر الحقيقي هو ما أزالته 1X قبيل الشحن. كانت ميزة «Expert Mode» تتيح لموظف في الشركة السيطرة على الروبوت عن بُعد حين يقع في مأزق. كان ذلك شبكة الأمان البشرية. أزالتها 1X بهدوء. **يعمل NEO الآن بالكامل على ذكائه الاصطناعي المدمج**، عبر شريحة داخل رأسه — دون اتصال بالسحابة ودون تدخل بشري.",
+        "هذا مهم لكل من يبني منتجات أو خدمات حول الروبوتيات. يعني ذلك أن 1X واثقة بأن ذكاءها الاصطناعي جاهز للعمل في منازل حقيقية غير متوقعة دون إشراف بشري. لكن المستخدمين الأوائل سيصطدمون بقدرات الروبوت بسرعة. نجاح المهمة يعتمد على الغرفة والإضاءة وطبيعة الطلب. بصراحة، NEO **نموذج أولي قادر، لا منتج مكتمل** — وتدرك 1X ذلك.",
+        "قدّم أكثر من 10,000 شخص طلبات حجز لـ NEO في أول خمسة أيام. سعره 20,000 دولار دفعة واحدة أو 499 دولار شهريًا — لا يزال بعيدًا عن أسعار السوق الواسعة. لكن الذكاء الاصطناعي المدمج في الجهاز يعني أن الروبوت يتحسّن من خلال الاستخدام الفعلي في منازل حقيقية. إن كنت تصمم برمجيات أو خدمات للمنزل، **فالآن هو الوقت المناسب للتفكير في ما يتغير حين يكون روبوت في الغرفة**."
+      ],
+      "keyFacts": [
+        { "value": "10,000+", "label": "طلبات حجز في أول خمسة أيام" },
+        { "value": "$20,000", "label": "سعر شراء NEO" },
+        { "value": "$499/mo", "label": "خيار الاشتراك الشهري" },
+        { "value": "29 ديس. 2026", "label": "تاريخ أول عمليات التسليم المنزلي" }
+      ]
+    }
+  }
+}
