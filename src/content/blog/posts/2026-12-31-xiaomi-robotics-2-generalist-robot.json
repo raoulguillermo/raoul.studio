@@ -1,0 +1,114 @@
+{
+  "slug": "2026-12-31-xiaomi-robotics-2-generalist-robot",
+  "date": "2026-12-31",
+  "tags": ["ai", "robotics"],
+  "pillar": "ai-in-practice",
+  "sources": [
+    {
+      "title": "Interesting Engineering — Xiaomi robots fold 3,294 boxes in 20-hour factory run powered by new foundation model",
+      "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model"
+    },
+    {
+      "title": "Pandaily — Xiaomi Releases Xiaomi-Robotics-2 Embodied Model After 20-Hour Factory Run",
+      "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "One AI model, any task: why Xiaomi's new robot matters for real-world automation",
+      "summary": "Xiaomi's new AI model lets a single robot handle hundreds of different jobs in places it has never been before — and that changes what automation can actually cost and do.",
+      "body": [
+        "Most robots today are specialists. You train one to do a specific job in a specific place, and that is all it does. Change the room, the object, or the instruction — and it fails. **That is the wall robotics has hit for years.** Xiaomi says its new model, Xiaomi-Robotics-2, breaks through it.",
+        "On December 30, Xiaomi ran two robots through a 20-hour shift at its electric-vehicle factory. They folded 3,294 bins, adjusting their grip in real time when things slipped. The same model, unchanged, also handled home tasks — loading a washing machine, folding clothes, putting them away — for 25 uninterrupted minutes. **One model, two very different environments, no retraining.**",
+        "The numbers behind the demo are worth pausing on. Across 48 tasks the robots had never seen before, Xiaomi-Robotics-2 completed 54.2% of them successfully. More striking: it reached the same level as competing models that had been given five times as much training data — like a student acing an exam after studying one textbook while everyone else needed five. **That data efficiency is the real story.**",
+        "Xiaomi plans to open-source the model and offer it via API (a way to connect to it over the internet), though the weights — the learned part of the model — are not yet public. When they arrive, any team working with robots will be able to test a model that generalises: describe a task in plain language, and the robot tries it, even somewhere it has never been before. The bottleneck shifts from training data to integration. **Watch for the open-source release, then test it in your own environment.**"
+      ],
+      "keyFacts": [
+        { "value": "3,294", "label": "bins folded in a single 20-hour factory shift" },
+        { "value": "200+", "label": "tasks completed without task-specific training" },
+        { "value": "54.2%", "label": "success rate on 48 tasks never seen before" },
+        { "value": "5×", "label": "less training data needed than competing models" }
+      ]
+    },
+    "de": {
+      "title": "Ein KI-Modell, jede Aufgabe: Was Xiaomis neuer Roboter für die Automatisierung bedeutet",
+      "summary": "Xiaomis neues KI-Modell lässt einen Roboter Hunderte verschiedene Aufgaben an Orten erledigen, die er nie zuvor gesehen hat — das verändert, was Automatisierung kosten und leisten kann.",
+      "body": [
+        "Die meisten Roboter sind heute Spezialisten. Man trainiert sie für eine bestimmte Aufgabe an einem bestimmten Ort — und das ist alles, was sie tun. Wechsle den Raum, das Objekt oder die Anweisung — und sie versagen. **Das ist die Mauer, an der die Robotik seit Jahren hängt.** Xiaomi behauptet, sein neues Modell Xiaomi-Robotics-2 überwindet sie.",
+        "Am 30. Dezember ließ Xiaomi zwei Roboter 20 Stunden lang in seiner Elektroauto-Fabrik arbeiten. Sie falteten 3.294 Kartons und passten ihren Griff in Echtzeit an, wenn etwas verrutschte. Dasselbe Modell — unverändert — erledigte danach häusliche Aufgaben: Waschmaschine beladen, Wäsche falten, verstauen — 25 Minuten lang ohne Eingriff von außen. **Ein Modell, zwei völlig verschiedene Umgebungen, kein Nachtrainieren.**",
+        "Die Zahlen hinter der Demo lohnen sich anzuschauen. Bei 48 Aufgaben, die die Roboter noch nie gesehen hatten, schloss Xiaomi-Robotics-2 54,2 Prozent davon erfolgreich ab. Noch beeindruckender: Es erreichte dasselbe Niveau wie Konkurrenzmodelle, die mit fünfmal so vielen Trainingsdaten ausgestattet waren — wie ein Schüler, der eine Prüfung nach einem Lehrbuch besteht, während alle anderen fünf brauchten. **Diese Dateneffizienz ist die eigentliche Nachricht.**",
+        "Xiaomi plant, das Modell als Open Source zu veröffentlichen und per API (eine Schnittstelle, um es über das Internet zu nutzen) anzubieten — die gelernten Modellparameter sind aber noch nicht öffentlich. Sobald sie verfügbar sind, kann jedes Team, das mit Robotern arbeitet, ein Modell testen, das verallgemeinert: Man beschreibt eine Aufgabe in normaler Sprache, und der Roboter probiert es aus — auch dort, wo er noch nie war. Der Engpass verlagert sich vom Trainingsdatensatz auf die Integration. **Beobachte die Open-Source-Veröffentlichung und teste sie dann in deiner eigenen Umgebung.**"
+      ],
+      "keyFacts": [
+        { "value": "3,294", "label": "Kartons in einer 20-Stunden-Schicht gefaltet" },
+        { "value": "200+", "label": "Aufgaben ohne aufgabenspezifisches Training erledigt" },
+        { "value": "54.2%", "label": "Erfolgsquote bei 48 unbekannten Aufgaben" },
+        { "value": "5×", "label": "weniger Trainingsdaten als konkurrierende Modelle nötig" }
+      ]
+    },
+    "nl": {
+      "title": "Één AI-model, elke taak: waarom Xiaomi's nieuwe robot belangrijk is voor automatisering",
+      "summary": "Xiaomi's nieuwe AI-model laat één robot honderden verschillende taken uitvoeren op plekken die hij nooit eerder heeft gezien — en dat verandert wat automatisering kan kosten en bereiken.",
+      "body": [
+        "De meeste robots zijn vandaag specialisten. Je traint er één voor een specifieke taak op een specifieke plek, en dat is wat ze doen. Verander de ruimte, het object of de instructie — en ze falen. **Dat is de muur waarop robotics al jaren stuit.** Xiaomi zegt dat zijn nieuwe model, Xiaomi-Robotics-2, die muur doorbreekt.",
+        "Op 30 december liet Xiaomi twee robots een dienst van 20 uur draaien in zijn elektrische-autofabriek. Ze vouwden 3.294 bakken en pasten hun grip in realtime aan als iets verschoof. Hetzelfde model, ongewijzigd, deed daarna huishoudelijke taken — wasmachine laden, kleding vouwen, opbergen — 25 minuten lang zonder tussenkomst. **Één model, twee heel verschillende omgevingen, geen hertraining.**",
+        "De cijfers achter de demo zijn het waard om bij stil te staan. Bij 48 taken die de robots nooit eerder hadden gezien, voltooide Xiaomi-Robotics-2 54,2% ervan succesvol. Nog opvallender: het haalde hetzelfde niveau als concurrerende modellen die vijf keer zoveel trainingsdata hadden gekregen — als een leerling die een examen haalt na het lezen van één boek terwijl iedereen anders er vijf nodig had. **Die data-efficiëntie is het echte verhaal.**",
+        "Xiaomi is van plan het model open source te maken en aan te bieden via een API (een manier om er via internet verbinding mee te maken), maar de geleerde parameters zijn nog niet publiek beschikbaar. Wanneer ze verschijnen, kan elk team dat met robots werkt een model testen dat generaliseert: beschrijf een taak in gewone taal en de robot probeert het, zelfs op een plek waar hij nog nooit is geweest. De bottleneck verschuift van trainingsdata naar integratie. **Houd de open-source release in de gaten en test het dan in je eigen omgeving.**"
+      ],
+      "keyFacts": [
+        { "value": "3,294", "label": "bakken gevouwen in een fabrieksshift van 20 uur" },
+        { "value": "200+", "label": "taken voltooid zonder taakspecifieke training" },
+        { "value": "54.2%", "label": "slaagpercentage op 48 nooit eerder geziene taken" },
+        { "value": "5×", "label": "minder trainingsdata nodig dan concurrerende modellen" }
+      ]
+    },
+    "es": {
+      "title": "Un modelo de IA, cualquier tarea: por qué el nuevo robot de Xiaomi importa para la automatización real",
+      "summary": "El nuevo modelo de IA de Xiaomi permite a un solo robot realizar cientos de tareas distintas en lugares que nunca ha visto — y eso cambia lo que la automatización puede costar y hacer.",
+      "body": [
+        "La mayoría de los robots de hoy son especialistas. Los entrenas para una tarea específica en un lugar específico, y eso es lo que hacen. Cambia el espacio, el objeto o la instrucción — y fallan. **Ese es el muro en el que lleva años atascada la robótica.** Xiaomi dice que su nuevo modelo, Xiaomi-Robotics-2, lo derriba.",
+        "El 30 de diciembre, Xiaomi puso a dos robots a trabajar durante 20 horas en su fábrica de vehículos eléctricos. Doblaron 3.294 cajas, ajustando su agarre en tiempo real cuando algo se resbalaba. El mismo modelo, sin cambios, también realizó tareas domésticas — cargar la lavadora, doblar ropa, guardarla — durante 25 minutos sin que nadie interviniera. **Un modelo, dos entornos muy distintos, sin reentrenamiento.**",
+        "Los números detrás de la demostración merecen atención. En 48 tareas que los robots nunca habían visto antes, Xiaomi-Robotics-2 completó el 54,2% con éxito. Aún más llamativo: alcanzó el mismo nivel que modelos rivales entrenados con cinco veces más datos — como un estudiante que aprueba un examen con un libro mientras los demás necesitaban cinco. **Esa eficiencia en el uso de datos es la verdadera noticia.**",
+        "Xiaomi planea publicar el modelo como código abierto y ofrecerlo mediante una API (una forma de conectarse a él por internet), aunque los parámetros aprendidos aún no están disponibles públicamente. Cuando lleguen, cualquier equipo que trabaje con robots podrá probar un modelo que generaliza: describes una tarea en lenguaje normal y el robot lo intenta, incluso en un lugar donde nunca ha estado. El cuello de botella pasa de los datos de entrenamiento a la integración. **Cuando llegue la versión de código abierto, pruébala en tu propio entorno.**"
+      ],
+      "keyFacts": [
+        { "value": "3,294", "label": "cajas dobladas en un turno de 20 horas en fábrica" },
+        { "value": "200+", "label": "tareas completadas sin entrenamiento específico" },
+        { "value": "54.2%", "label": "tasa de éxito en 48 tareas nunca vistas antes" },
+        { "value": "5×", "label": "menos datos de entrenamiento que los modelos rivales" }
+      ]
+    },
+    "fr": {
+      "title": "Un seul modèle d'IA, n'importe quelle tâche : pourquoi le nouveau robot de Xiaomi change tout",
+      "summary": "Le nouveau modèle d'IA de Xiaomi permet à un seul robot d'accomplir des centaines de tâches différentes dans des endroits qu'il n'a jamais vus — et cela change ce que l'automatisation peut coûter et produire.",
+      "body": [
+        "La plupart des robots d'aujourd'hui sont des spécialistes. On les entraîne pour une tâche précise dans un lieu précis, et c'est tout ce qu'ils font. Changez la pièce, l'objet ou l'instruction — ils échouent. **C'est le mur auquel se heurte la robotique depuis des années.** Xiaomi affirme que son nouveau modèle, Xiaomi-Robotics-2, le franchit.",
+        "Le 30 décembre, Xiaomi a soumis deux robots à un quart de travail de 20 heures dans son usine de véhicules électriques. Ils ont plié 3 294 bacs, ajustant leur prise en temps réel à chaque glissement. Le même modèle, inchangé, a ensuite accompli des tâches ménagères — charger une machine à laver, plier et ranger des vêtements — pendant 25 minutes sans aucune intervention humaine. **Un seul modèle, deux environnements très différents, aucun réentraînement.**",
+        "Les chiffres derrière la démonstration méritent qu'on s'y arrête. Sur 48 tâches que les robots n'avaient jamais vues, Xiaomi-Robotics-2 en a réussi 54,2 %. Plus frappant encore : il a atteint le même niveau que des modèles concurrents entraînés sur cinq fois plus de données — comme un élève qui décroche son examen avec un seul manuel pendant que les autres en avaient besoin de cinq. **C'est cette efficacité dans l'utilisation des données qui est la vraie information.**",
+        "Xiaomi prévoit de publier le modèle en open source et de le proposer via une API (un moyen de s'y connecter par internet), mais les paramètres appris ne sont pas encore disponibles. Quand ils arriveront, toute équipe travaillant avec des robots pourra tester un modèle capable de généraliser : on décrit une tâche en langage courant, et le robot l'essaie, même dans un environnement qu'il n'a jamais vu. Le goulot d'étranglement passe des données d'entraînement à l'intégration. **Guettez la publication open source, puis testez-la dans votre propre environnement.**"
+      ],
+      "keyFacts": [
+        { "value": "3,294", "label": "bacs pliés en un quart de 20 heures en usine" },
+        { "value": "200+", "label": "tâches accomplies sans formation spécifique" },
+        { "value": "54.2%", "label": "taux de réussite sur 48 tâches inédites" },
+        { "value": "5×", "label": "moins de données d'entraînement que les modèles concurrents" }
+      ]
+    },
+    "ar": {
+      "title": "نموذج ذكاء اصطناعي واحد لأي مهمة: لماذا يهمّ روبوت شاومي الجديد لأتمتة العمل الحقيقي",
+      "summary": "يتيح نموذج الذكاء الاصطناعي الجديد من شاومي لروبوت واحد تنفيذ مئات المهام المختلفة في أماكن لم يزرها قط — وهذا يغير ما يمكن أن تكلفه الأتمتة وما تستطيع تحقيقه.",
+      "body": [
+        "معظم الروبوتات اليوم متخصصة. تُدرِّبها على مهمة محددة في مكان محدد، وهذا كل ما تفعله. غيِّر الغرفة أو الجسم أو التعليمات — وستفشل. **هذا هو الجدار الذي تصطدم به الروبوتات منذ سنوات.** تقول شاومي إن نموذجها الجديد Xiaomi-Robotics-2 يتجاوز هذا الحاجز.",
+        "في الثلاثين من ديسمبر، أشغلت شاومي روبوتين لمدة 20 ساعة متواصلة في مصنع سياراتها الكهربائية. طويا 3,294 صندوقاً وعدّلا قبضتيهما في الوقت الفعلي كلما انزلق شيء. الجديد أن النموذج نفسه — دون أي تعديل — أدى بعدها مهاماً منزلية: تحميل الغسالة، وطي الملابس وترتيبها، لمدة 25 دقيقة دون تدخل بشري. **نموذج واحد، بيئتان مختلفتان تماماً، دون إعادة تدريب.**",
+        "الأرقام وراء العرض التوضيحي تستحق التوقف عندها. في 48 مهمة لم يسبق للروبوتات رؤيتها، أتم Xiaomi-Robotics-2 نسبة 54.2% منها بنجاح. والأكثر إثارةً: وصل إلى نفس مستوى النماذج المنافسة التي دُرِّبت على خمسة أضعاف كمية البيانات — كطالب يجتاز الامتحان بعد دراسة كتاب واحد بينما احتاج الآخرون لخمسة. **هذه الكفاءة في استخدام البيانات هي الخبر الحقيقي.**",
+        "تخطط شاومي لنشر النموذج كمصدر مفتوح وتقديمه عبر واجهة برمجية (API — طريقة للاتصال به عبر الإنترنت)، لكن المعاملات المتعلمة ليست متاحة للعموم بعد. حين تصل، سيتمكن أي فريق يعمل مع الروبوتات من اختبار نموذج قادر على التعميم — تصف المهمة بلغة عادية ويحاول الروبوت تنفيذها، حتى في مكان لم يزره من قبل. ينتقل العائق من بيانات التدريب إلى التكامل. **راقب إصدار المصدر المفتوح ثم اختبره في بيئتك الخاصة.**"
+      ],
+      "keyFacts": [
+        { "value": "3,294", "label": "صندوقاً طُويَ في 20 ساعة بالمصنع" },
+        { "value": "200+", "label": "مهمة مُنجزة دون تدريب مخصص" },
+        { "value": "54.2%", "label": "معدل نجاح في 48 مهمة غير مألوفة" },
+        { "value": "5×", "label": "أقل في بيانات التدريب مقارنةً بالنماذج المنافسة" }
+      ]
+    }
+  }
+}
