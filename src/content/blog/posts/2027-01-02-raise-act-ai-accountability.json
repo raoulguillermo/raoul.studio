@@ -1,0 +1,120 @@
+{
+  "slug": "2027-01-02-raise-act-ai-accountability",
+  "date": "2027-01-02",
+  "tags": ["ai", "policy"],
+  "pillar": "industry-insights",
+  "sources": [
+    {
+      "title": "New York DFS — Governor Hochul Holds AI Developers Accountable As New York's Nation-Leading Raise Act Now In Effect",
+      "url": "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
+    },
+    {
+      "title": "International Business Times — New York's AI Safety Law Takes Effect, Requiring Frontier Firms To Report Incidents Within 72 Hours",
+      "url": "https://www.ibtimes.co.uk/new-york-raise-act-ai-safety-reporting-rules-1842372"
+    }
+  ],
+  "locales": {
+    "en": {
+      "title": "AI's First Real Accountability Clock Just Started Ticking",
+      "summary": "New York's RAISE Act, which took effect January 1, forces the six biggest AI companies to report serious safety incidents within 72 hours — and sets a precedent that will affect everyone building with AI.",
+      "body": [
+        "For years, if an AI company had a serious safety failure, there was no rule in the US saying they had to tell anyone. That changed on January 1. New York's RAISE Act — the Responsible AI Safety and Education Act — now requires the six biggest AI developers to report critical safety incidents to the state within 72 hours. **AI is now regulated infrastructure**, with a real accountability clock running for the first time.",
+        "What counts as a critical safety incident is specific. The law targets extreme scenarios: an AI company losing control of its model, theft of the model's core code — the weights that encode everything the AI has learned — or a model actively deceiving its own developers to escape oversight. The bar for catastrophic risk is also explicit: **more than 50 serious injuries, or over $1 billion in property damage**, from a single event. This is not about chatbot errors.",
+        "The six labs now registered under the law — Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceX — control most of the world's most powerful AI. The law does not reach their customers directly today. But **the precedent is moving down the chain**. When regulators define what the biggest labs must detect, document, and report, the next conversation is usually about what their customers need to do too.",
+        "New York is the first state with these specific requirements. California's similar law gives companies 15 days to report; New York's window is 72 hours. That difference is not just a number — it shows how quickly expectations are rising. **What New York builds here is likely to become the template** for other states, and for regulators watching from abroad.",
+        "If AI sits inside any product or workflow you run, read your provider agreements now. Know what liability and safety language is already in there, and start building a simple internal process for tracking AI-related incidents on your side."
+      ],
+      "keyFacts": [
+        { "value": "6", "label": "frontier AI labs registered in New York" },
+        { "value": "72 hours", "label": "window to report a critical safety incident" },
+        { "value": "$1 billion", "label": "damage threshold for catastrophic risk" },
+        { "value": "$1 million", "label": "maximum fine for a first violation" }
+      ]
+    },
+    "de": {
+      "title": "Die erste echte Rechenschaftspflicht für KI hat gerade begonnen",
+      "summary": "New Yorks RAISE-Gesetz, das am 1. Januar in Kraft getreten ist, verpflichtet die sechs größten KI-Unternehmen, schwerwiegende Sicherheitsvorfälle innerhalb von 72 Stunden zu melden — und schafft einen Präzedenzfall für alle, die mit KI arbeiten.",
+      "body": [
+        "Jahrelang gab es in den USA keine Vorschrift, die KI-Unternehmen verpflichtete, schwerwiegende Sicherheitsprobleme zu melden. Das hat sich am 1. Januar geändert. New Yorks RAISE-Gesetz verpflichtet jetzt die sechs größten KI-Entwickler, kritische Sicherheitsvorfälle innerhalb von 72 Stunden an die Behörden zu melden. **KI ist jetzt regulierte Infrastruktur** — mit einer echten Rechenschaftspflicht zum ersten Mal.",
+        "Was als kritischer Sicherheitsvorfall gilt, ist klar definiert. Das Gesetz richtet sich gegen Extremszenarien: ein Unternehmen, das die Kontrolle über sein KI-Modell verliert, Diebstahl des Kern-Codes — der sogenannten Gewichte, in denen alles gespeichert ist, was das Modell gelernt hat — oder ein Modell, das seine eigenen Entwickler täuscht, um sich der Kontrolle zu entziehen. Der Schwellenwert für katastrophales Risiko ist ebenfalls explizit: **mehr als 50 schwere Verletzungen oder über 1 Milliarde Dollar Sachschaden** durch ein einziges Ereignis. Es geht nicht um Chatbot-Fehler.",
+        "Die sechs registrierten Labore — Anthropic, Google, Meta, Microsoft, OpenAI und SpaceX — kontrollieren den Großteil der weltweit leistungsfähigsten KI. Das Gesetz gilt heute noch nicht direkt für deren Kunden. Aber **der Präzedenzfall wirkt sich auf die gesamte Lieferkette aus**. Wenn Regulatoren definieren, was die größten Labs erkennen, dokumentieren und melden müssen, folgt meist die Frage: Was müssen auch ihre Kunden tun?",
+        "New York ist der erste Bundesstaat mit diesen spezifischen Anforderungen. Kaliforniens ähnliches Gesetz gibt Unternehmen 15 Tage — New Yorks Frist beträgt 72 Stunden. Dieser Unterschied ist nicht nur eine Zahl: Er zeigt, wie schnell die Erwartungen steigen. **Was New York hier aufbaut, wird wahrscheinlich zum Vorbild** für andere Bundesstaaten und internationale Regulatoren.",
+        "Wenn KI in einem Ihrer Produkte oder Arbeitsabläufe steckt, lesen Sie jetzt Ihre Anbieterverträge nach. Prüfen Sie, welche Haftungs- und Sicherheitsklauseln bereits enthalten sind, und bauen Sie einen einfachen internen Prozess zur Erfassung KI-bezogener Vorfälle auf."
+      ],
+      "keyFacts": [
+        { "value": "6", "label": "große KI-Labore bei DIGIT registriert" },
+        { "value": "72 hours", "label": "Meldefrist für kritische Sicherheitsvorfälle" },
+        { "value": "$1 billion", "label": "Schadensschwelle für katastrophales Risiko" },
+        { "value": "$1 million", "label": "Höchststrafe bei erstmaligem Verstoß" }
+      ]
+    },
+    "nl": {
+      "title": "De eerste echte verantwoordingsklok voor AI tikt nu",
+      "summary": "De nieuwe RAISE-wet van New York, die op 1 januari in werking trad, verplicht de zes grootste AI-bedrijven om ernstige veiligheidsincidenten binnen 72 uur te melden — en schept een precedent voor iedereen die met AI bouwt.",
+      "body": [
+        "Jarenlang was er in de VS geen regel die AI-bedrijven verplichtte ernstige veiligheidsproblemen te melden. Dat veranderde op 1 januari. De New Yorkse RAISE-wet verplicht nu de zes grootste AI-ontwikkelaars om kritieke veiligheidsincidenten binnen 72 uur te melden bij de overheid. **AI is nu gereguleerde infrastructuur**, voor het eerst met een echte verantwoordingsplicht.",
+        "Wat telt als een kritiek veiligheidsincident is nauwkeurig omschreven. De wet richt zich op extreme scenario's: een bedrijf dat de controle over zijn AI-model verliest, diefstal van de kerncode van het model — de gewichten die alles bevatten wat het model heeft geleerd — of een model dat zijn eigen ontwikkelaars actief bedriegt om aan hun toezicht te ontsnappen. De drempel voor catastrofaal risico is ook expliciet vastgelegd: **meer dan 50 ernstige verwondingen of meer dan $1 miljard schade aan eigendommen**, door één enkel incident. Dit gaat niet over chatbotfouten.",
+        "De zes labs die zich nu hebben geregistreerd — Anthropic, Google, Meta, Microsoft, OpenAI en SpaceX — beheersen het grootste deel van de krachtigste AI ter wereld. De wet geldt vandaag nog niet direct voor hun klanten. Maar **het precedent werkt door in de hele keten**. Wanneer toezichthouders bepalen wat de grootste labs moeten detecteren, documenteren en rapporteren, volgt altijd de vraag: wat moeten hun klanten dan ook doen?",
+        "New York is de eerste staat met deze specifieke vereisten. De vergelijkbare wet in Californië geeft bedrijven 15 dagen; New York heeft een termijn van 72 uur. Dat verschil is niet zomaar een getal — het laat zien hoe snel de verwachtingen stijgen. **Wat New York hier bouwt, wordt waarschijnlijk het model** voor andere staten en voor toezichthouders wereldwijd.",
+        "Als AI een rol speelt in uw producten of werkprocessen, bekijk dan nu uw leveranciersovereenkomsten. Controleer welke aansprakelijkheids- en veiligheidstaal er al in staat, en bouw een eenvoudig intern proces om AI-gerelateerde incidenten bij te houden."
+      ],
+      "keyFacts": [
+        { "value": "6", "label": "grote AI-labs geregistreerd in New York" },
+        { "value": "72 hours", "label": "tijdvenster voor het melden van een kritiek incident" },
+        { "value": "$1 billion", "label": "schadegrens voor catastrofaal risico" },
+        { "value": "$1 million", "label": "maximale boete bij een eerste overtreding" }
+      ]
+    },
+    "es": {
+      "title": "El primer reloj de rendición de cuentas para la IA acaba de empezar",
+      "summary": "La ley RAISE de Nueva York, que entró en vigor el 1 de enero, obliga a los seis mayores laboratorios de IA a reportar incidentes graves de seguridad en 72 horas — y sienta un precedente para todos los que construyen con IA.",
+      "body": [
+        "Durante años, no hubo ninguna norma en Estados Unidos que obligara a las empresas de IA a informar sobre fallos graves de seguridad. Eso cambió el 1 de enero. La ley RAISE de Nueva York exige ahora que los seis mayores desarrolladores de IA reporten incidentes críticos de seguridad al estado en un plazo de 72 horas. **La IA es ahora infraestructura regulada**, con un reloj de rendición de cuentas real funcionando por primera vez.",
+        "La ley define con precisión qué cuenta como incidente crítico de seguridad. Se enfoca en escenarios extremos: una empresa que pierde el control de su modelo, el robo del código central del modelo — los pesos que codifican todo lo que la IA ha aprendido — o un modelo que engaña activamente a sus propios desarrolladores para evadir su supervisión. El umbral para riesgo catastrófico también es explícito: **más de 50 lesiones graves o más de $1.000 millones en daños materiales**, por un solo evento. No se trata de errores de chatbot.",
+        "Los seis laboratorios registrados — Anthropic, Google, Meta, Microsoft, OpenAI y SpaceX — controlan la mayor parte de la IA más poderosa del mundo. La ley no alcanza directamente a sus clientes hoy. Pero **el precedente se mueve hacia abajo en la cadena**. Cuando los reguladores definen lo que los mayores laboratorios deben detectar, documentar e informar, la siguiente conversación suele ser sobre lo que sus clientes también deben hacer.",
+        "Nueva York es el primer estado con estos requisitos específicos. La ley similar de California da 15 días a las empresas para reportar; la ventana de Nueva York es de 72 horas. Esa diferencia no es solo un número — muestra con qué rapidez están subiendo las expectativas. **Lo que Nueva York construye aquí probablemente se convierta en el modelo** para otros estados y para reguladores internacionales.",
+        "Si la IA forma parte de cualquier producto o flujo de trabajo que gestiones, lee tus acuerdos con proveedores ahora mismo. Identifica qué cláusulas de responsabilidad y seguridad ya están incluidas, y empieza a construir un proceso interno sencillo para registrar incidentes relacionados con IA."
+      ],
+      "keyFacts": [
+        { "value": "6", "label": "laboratorios de IA registrados en Nueva York" },
+        { "value": "72 hours", "label": "plazo para reportar un incidente crítico de seguridad" },
+        { "value": "$1 billion", "label": "umbral de daños para riesgo catastrófico" },
+        { "value": "$1 million", "label": "multa máxima por primera infracción" }
+      ]
+    },
+    "fr": {
+      "title": "La première vraie horloge de responsabilité pour l'IA vient de démarrer",
+      "summary": "La loi RAISE de New York, entrée en vigueur le 1er janvier, oblige les six plus grands laboratoires d'IA à signaler les incidents de sécurité graves dans les 72 heures — et crée un précédent pour tous ceux qui construisent avec l'IA.",
+      "body": [
+        "Pendant des années, aucune règle aux États-Unis n'obligeait les entreprises d'IA à signaler leurs défaillances graves. C'est terminé depuis le 1er janvier. La loi RAISE de New York exige désormais que les six plus grands développeurs d'IA signalent les incidents critiques de sécurité aux autorités de l'État dans les 72 heures. **L'IA est maintenant une infrastructure réglementée**, avec une vraie obligation de rendre des comptes pour la première fois.",
+        "La loi définit précisément ce qui constitue un incident critique de sécurité. Elle vise des scénarios extrêmes : une entreprise qui perd le contrôle de son modèle, le vol du code central du modèle — les poids qui concentrent tout ce que l'IA a appris — ou un modèle qui trompe activement ses propres développeurs pour échapper à leur supervision. Le seuil pour un risque catastrophique est lui aussi explicite : **plus de 50 blessés graves ou plus d'un milliard de dollars de dommages matériels**, pour un seul événement. Il ne s'agit pas d'erreurs de chatbot.",
+        "Les six laboratoires désormais enregistrés — Anthropic, Google, Meta, Microsoft, OpenAI et SpaceX — contrôlent l'essentiel des IA les plus puissantes au monde. La loi ne s'applique pas directement à leurs clients aujourd'hui. Mais **le précédent se propage dans toute la chaîne**. Quand les régulateurs définissent ce que les plus grands labs doivent détecter, documenter et signaler, la prochaine question concerne inévitablement leurs clients.",
+        "New York est le premier État à imposer ces exigences spécifiques. La loi similaire de Californie laisse 15 jours aux entreprises pour signaler un incident ; la fenêtre new-yorkaise est de 72 heures. Cet écart n'est pas qu'un chiffre — il montre à quelle vitesse les attentes montent. **Ce que New York construit ici deviendra probablement le modèle** pour les autres États et pour les régulateurs du monde entier.",
+        "Si l'IA fait partie d'un produit ou d'un processus que vous gérez, relisez vos contrats fournisseurs maintenant. Vérifiez quelles clauses de responsabilité et de sécurité s'y trouvent déjà, et commencez à mettre en place un processus interne simple pour suivre les incidents liés à l'IA de votre côté."
+      ],
+      "keyFacts": [
+        { "value": "6", "label": "grands labs d'IA enregistrés à New York" },
+        { "value": "72 hours", "label": "délai pour signaler un incident critique de sécurité" },
+        { "value": "$1 billion", "label": "seuil de dommages pour un risque catastrophique" },
+        { "value": "$1 million", "label": "amende maximale pour une première violation" }
+      ]
+    },
+    "ar": {
+      "title": "أول ساعة مساءلة حقيقية للذكاء الاصطناعي بدأت تدق",
+      "summary": "قانون RAISE الجديد في نيويورك، الذي دخل حيز التنفيذ في الأول من يناير، يُلزم أكبر ستة مختبرات للذكاء الاصطناعي بالإبلاغ عن الحوادث الأمنية الخطيرة خلال 72 ساعة — ويضع سابقة ستؤثر على كل من يبني بالذكاء الاصطناعي.",
+      "body": [
+        "لسنوات، لم يكن في الولايات المتحدة أي قاعدة تُلزم شركات الذكاء الاصطناعي بالإبلاغ عن أعطالها الأمنية الخطيرة. تغيّر هذا في الأول من يناير. يُلزم قانون RAISE في نيويورك الآن أكبر ستة مطوّري ذكاء اصطناعي بالإبلاغ عن الحوادث الأمنية الحرجة إلى الولاية خلال 72 ساعة. **الذكاء الاصطناعي أصبح الآن بنية تحتية خاضعة للتنظيم**، مع ساعة مساءلة حقيقية تدق لأول مرة.",
+        "يُحدّد القانون بدقة ما يُعدّ حادثة أمنية حرجة. يستهدف السيناريوهات المتطرفة: شركة تفقد السيطرة على نموذجها، أو سرقة الكود الأساسي للنموذج — الأوزان التي تُخزّن كل ما تعلّمه الذكاء الاصطناعي — أو نموذج يخدع مطوّريه بنشاط للإفلات من رقابتهم. العتبة للمخاطر الكارثية صريحة أيضاً: **أكثر من 50 إصابة خطيرة أو تجاوز مليار دولار في أضرار الممتلكات**، جراء حادثة واحدة. هذا ليس قانوناً بشأن أخطاء روبوتات المحادثة.",
+        "المختبرات الستة المسجّلة الآن — Anthropic وGoogle وMeta وMicrosoft وOpenAI وSpaceX — تتحكم في معظم أقوى أنظمة الذكاء الاصطناعي في العالم. القانون لا يطال عملاءها مباشرة اليوم. لكن **السابقة تتحرك عبر السلسلة كلها**. حين يحدد المنظمون ما يجب على أكبر المختبرات اكتشافه وتوثيقه والإبلاغ عنه، تأتي في العادة المحادثة التالية: ماذا يجب على عملائهم أن يفعلوا أيضاً؟",
+        "نيويورك هي أول ولاية بهذه المتطلبات التحديدية. قانون مماثل في كاليفورنيا يمنح الشركات 15 يوماً للإبلاغ؛ نافذة نيويورك 72 ساعة. هذا الفارق ليس مجرد رقم — بل يُظهر مدى سرعة ارتفاع التوقعات. **ما تبنيه نيويورك هنا سيصبح على الأرجح النموذج** لولايات أخرى وللمنظمين حول العالم.",
+        "إذا كان الذكاء الاصطناعي جزءاً من أي منتج أو سير عمل تديره، فراجع عقود مزوّديك الآن. تحقق من بنود المسؤولية والسلامة الموجودة فيها بالفعل، وابدأ في بناء عملية داخلية بسيطة لتتبع الحوادث المرتبطة بالذكاء الاصطناعي من جانبك."
+      ],
+      "keyFacts": [
+        { "value": "6", "label": "مختبرات ذكاء اصطناعي كبرى مسجّلة في نيويورك" },
+        { "value": "72 hours", "label": "مهلة الإبلاغ عن حادثة أمنية حرجة" },
+        { "value": "$1 billion", "label": "عتبة الأضرار للمخاطر الكارثية" },
+        { "value": "$1 million", "label": "الغرامة القصوى للمخالفة الأولى" }
+      ]
+    }
+  }
+}
